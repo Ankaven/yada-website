@@ -237,8 +237,9 @@ function build() {
   written.push(write('sitemap.xml', buildSitemap(ctx, routes)));
   written.push(write('robots.txt', robotsTxt(ctx)));
   written.push(write('site.webmanifest', webmanifest(ctx)));
-  written.push(write('_headers', headersFile()));
-  written.push(write('_redirects', redirectsFile()));
+  // Pages-only files _headers / _redirects are intentionally NOT emitted:
+  // the site is hosted on Cloudflare Workers, where wrangler tries to parse
+  // _redirects and fails. Security headers + canonical redirects live in worker.js.
 
   // Assets
   copyDir(ASSETS, path.join(DIST, 'assets'));
