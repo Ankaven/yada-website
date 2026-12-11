@@ -12,16 +12,18 @@
   .boot__box { max-width: 520px; background: #fff; border: 1px solid #ebe3d8; border-radius: 20px; padding: 36px 32px; box-shadow: 0 12px 32px rgba(60,45,25,.10); }
   .boot__box h1 { font-size: 1.3rem; margin: 0 0 10px; }
   .boot__box p { color: #6f7b87; font-size: .95rem; line-height: 1.65; margin: 0 0 14px; }
-  .boot__box code { background: #f4ede3; padding: 2px 7px; border-radius: 5px; font-size: .88rem; }
   #bootMsg.err { color: #a85c38; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .82rem; word-break: break-word; }
 </style>
 </head>
 <body>
-<div class="boot" id="bootWrap">
-  <div class="boot__box">
-    <h1>YADA website admin</h1>
-    <p id="bootMsg">Loading the content editor…</p>
-    <p id="bootHint">If this message stays on screen, the editor script failed to load. Reload the page.</p>
+<!-- Decap CMS mounts into #nc-root and replaces its contents on init. -->
+<div id="nc-root">
+  <div class="boot">
+    <div class="boot__box">
+      <h1>YADA website admin</h1>
+      <p id="bootMsg">Loading the content editor…</p>
+      <p>If this message stays on screen, the editor script failed to load. Reload the page.</p>
+    </div>
   </div>
 </div>
 <script>
