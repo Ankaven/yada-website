@@ -19,11 +19,12 @@
 <div class="boot">
   <div class="boot__box">
     <h1>YADA website admin</h1>
-    <p>Loading the content editor…</p>
-    <p>If this message stays on screen, the editor script failed to load. Check your network connection and reload the page.</p>
+    <p id="bootMsg">Loading the content editor…</p>
+    <p>If this message stays on screen, the editor script failed to load. Reload the page.</p>
   </div>
 </div>
-<!-- Decap CMS (formerly Netlify CMS). Pinned version, loaded from a CDN. -->
-<script src="https://unpkg.com/decap-cms@^3.1.2/dist/decap-cms.js"></script>
+<!-- Decap CMS (formerly Netlify CMS). Vendored locally so the admin works
+     without depending on an overseas CDN (unpkg is unreliable from China). -->
+<script src="../assets/js/decap-cms.js" onerror="document.getElementById('bootMsg') &amp;&amp; (document.getElementById('bootMsg').textContent='Editor script failed to load. Reload the page.')"></script>
 </body>
 </html>
