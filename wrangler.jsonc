@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "yada-website",
+  // Workers serves the prebuilt static site from dist/.
+  "main": "worker.js",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // Let the Worker run first so it can add security headers and handle redirects.
+    "run_worker_first": true,
+    // Serve dist/404.html with a 404 status for unmatched paths.
+    "not_found_handling": "404-page",
+    // foo.html served without trailing slash, folder indexes with one.
+    "html_handling": "auto-trailing-slash"
+  },
+  "observability": {
+    "enabled": false
+  }
+}
