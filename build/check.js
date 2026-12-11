@@ -212,8 +212,14 @@ if (!fs.existsSync(sitemapPath)) {
 }
 
 if (!fs.existsSync(path.join(DIST, 'robots.txt'))) fail('robots.txt missing');
-if (!fs.existsSync(path.join(DIST, '_headers'))) warn('_headers missing (Cloudflare Pages headers not applied)');
-if (!fs.existsSync(path.join(DIST, '_redirects'))) warn('_redirects missing');
+// Hosted on Cloudflare Workers: security headers and canonical redirects are
+// handled in worker.js, so Pages-style _headers / _redirects are not emitted.
+if (!fs.existsSync(path.join(DIST, '_headers')) && !fs.existsSync(path.join(ROOT, 'wrangler.jsonc'))) {
+  warn('_headers missing (Cloudflare Pages headers not applied)');
+}
+if (!fs.existsSync(path.join(DIST, '_redirects')) && !fs.existsSync(path.join(ROOT, 'wrangler.jsonc'))) {
+  warn('_redirects missing');
+}
 
 /* ---------- admin must be excluded from indexing ---------- */
 
