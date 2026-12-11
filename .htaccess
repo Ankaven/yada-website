@@ -1,0 +1,66 @@
+# YADA Oral Care — Apache configuration
+# Upload this file together with the site to your web root.
+
+# ---------- Force HTTPS and canonical host ----------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Redirect http -> https
+  RewriteCond %{HTTPS} off
+  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Redirect non-www -> www (matches the canonical URLs in the pages)
+  RewriteCond %{HTTP_HOST} ^jyyada\.com$ [NC]
+  RewriteRule ^(.*)$ https://www.jyyada.com/$1 [L,R=301]
+
+  # Serve the 404 page
+  ErrorDocument 404 /404.html
+</IfModule>
+
+# ---------- Compression ----------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/json
+  AddOutputFilterByType DEFLATE application/xml image/svg+xml
+</IfModule>
+
+# ---------- Caching ----------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Long-lived assets
+  <FilesMatch "\.(css|js|jpg|jpeg|png|webp|svg|ico)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # HTML should always be revalidated
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  # Basic security headers
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# ---------- MIME types ----------
+<IfModule mod_mime.c>
+  AddType image/svg+xml .svg
+  AddType application/manifest+json .webmanifest
+  AddType text/xml .xml
+</IfModule>
+
+# ---------- Block access to source originals and build scripts ----------
+<FilesMatch "^(robots\.txt|sitemap\.xml|site\.webmanifest|\.htaccess)$">
+  Allow from all
+</FilesMatch>
+RedirectMatch 404 ^/(tools|assets/img/_originals)/

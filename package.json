@@ -1,0 +1,15 @@
+{
+  "name": "yada-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "YADA Oral Care B2B website — content-driven static build with Decap CMS admin",
+  "scripts": {
+    "build": "node build/build.js",
+    "check": "node build/check.js",
+    "serve": "node build/serve.js"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "marked": "^15.0.0"
+  }
+}

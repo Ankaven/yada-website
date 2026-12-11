@@ -1,0 +1,46 @@
+---
+title: Mouthwash
+slug: mouthwash
+order: "6"
+tag: Rinse
+category: Oral care
+image: product-mouthwash.jpg
+image_alt: Two clear mouthwash bottles with blank labels and a measuring cap
+summary: Alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.
+seo_title: Mouthwash — Private Label &amp; OEM Manufacturer | YADA
+seo_description: "Private label mouthwash from Shenzhen: alcohol-free, fluoride, cosmetic and herbal formulations in bottles from 100 ml travel to 1000 ml family and clinic sizes."
+intro: Liquid oral care rounds out a range and lifts basket value. We supply alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.
+highlights:
+  - Alcohol-free, fluoride, cosmetic and herbal formulations
+  - Bottle sizes from 100 ml travel to 1000 ml family and clinic
+  - Printed label or direct print, with market-specific panels
+specs:
+  - label: Formulations
+    value: Alcohol-free, fluoride, cosmetic and herbal options
+  - label: Flavours
+    value: Mint, spearmint, mild or custom
+  - label: Bottles
+    value: Common sizes from 100 ml travel to 1000 ml family and clinic
+  - label: Closure
+    value: Flip cap, screw cap, measuring cup
+  - label: Labelling
+    value: Printed label or direct print; ingredient and warning panels per market
+  - label: Branding
+    value: Private label, OEM/ODM, or YADA brand
+customisation:
+  - Formulation and active ingredients
+  - Flavour and colour
+  - Bottle size, shape and material
+  - Closure type
+  - Label design and multilingual panels
+related_post: ""
+---
+
+
+## What buyers usually ask us first
+
+**"Alcohol or alcohol-free?"** Alcohol-free is now the default expectation in most markets, and it is easier to position for family and children's use. Alcohol-based formulations still have a place in some markets and for a "strong" positioning.
+
+**"What does liquid add to my range?"** Basket value and range completeness. Mouthwash pairs naturally with floss and brushes, and bundles containing all three move slower-moving inventory without discounting.
+
+**"What are the labelling risks?"** Ingredient lists, warnings and any fluoride claims are market-specific. Plan the artwork with the regulations in front of you rather than after the first print run.

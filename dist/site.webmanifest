@@ -1,0 +1,23 @@
+{
+  "name": "YADA Oral Care",
+  "short_name": "YADA",
+  "description": "Oral care products for brands, distributors and dental clinics worldwide. Private label, OEM/ODM and our own YADA range, shipped from Shenzhen, China.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1287ff",
+  "icons": [
+    {
+      "src": "/assets/img/logo-mark.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

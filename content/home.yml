@@ -1,0 +1,114 @@
+# ---------------------------------------------------------------------------
+# Homepage copy — edited from /admin (Homepage)
+# ---------------------------------------------------------------------------
+
+hero:
+  badge: "Shenzhen, China · B2B Oral Care Supply"
+  title: "Oral care products built for brands that sell worldwide"
+  description: "From private-label dental floss to teeth whitening strips and clinic consumables, YADA helps distributors, retail brands and dental suppliers source consistent quality — with the customisation, documentation and export support a B2B buyer actually needs."
+  primary_cta: "Request a Quote"
+  secondary_cta: "Explore Products"
+  panel_title: "What we do"
+  panel_items:
+    - "Private label & OEM/ODM production for your own brand"
+    - "Our own YADA brand range, ready for distribution"
+    - "Custom floss material, flavour, wax, colour and packaging"
+    - "CE and RoHS documentation available on request"
+    - "Export handling, shipping and after-sales support"
+
+stats:
+  - num: "2023"
+    label: "Founded in Shenzhen"
+  - num: "OEM / ODM"
+    label: "Private label & own brand"
+  - num: "CE · RoHS"
+    label: "Compliance documents on request"
+  - num: "Worldwide"
+    label: "B2B export & distribution"
+
+products_section:
+  eyebrow: "Main products"
+  title: "A focused oral care range, one accountable partner"
+  description: "We keep the range tight on purpose. Every category below can be supplied under your brand, in your packaging, or from our YADA range."
+
+capabilities:
+  eyebrow: "Why buyers work with us"
+  title: "Supply chain depth without the trading-company distance"
+  description: "We sit between brand owners and production, and we take responsibility for what happens in between: specification, sampling, packaging, inspection and shipping."
+  items:
+    - icon: shield
+      title: "Private label & OEM/ODM"
+      text: "Your brand on the product, the pack and the carton. We work from your artwork, or help you develop it from a brief."
+    - icon: flask
+      title: "Custom specification"
+      text: "Floss material, denier, wax, flavour, colour, bristle pattern, strip fit — defined with you before production, not after."
+    - icon: box
+      title: "Packaging & artwork"
+      text: "Blister cards, pouches, folding cartons, display boxes and master cartons, prepared for the retail standards of your market."
+    - icon: search
+      title: "Inspection before shipment"
+      text: "Incoming material checks, in-line inspection and pre-shipment verification, with photos and reports shared before you pay the balance."
+    - icon: doc
+      title: "Compliance documentation"
+      text: "CE and RoHS documentation, material data and test reports supplied with your order so customs and retail onboarding go smoothly."
+    - icon: truck
+      title: "Export & logistics"
+      text: "EXW, FOB, CIF or door-to-door. We coordinate freight, documents and lead times, and we tell you the real status — not the optimistic one."
+
+quality:
+  eyebrow: "Quality control"
+  title: "Quality is a process, not a slogan"
+  lead: "Oral care products go into people's mouths every day. That is why we treat specification control and traceability as the core of the job, not a marketing line."
+  points:
+    - "Specification agreed in writing before production starts"
+    - "Raw material and packaging checks on arrival"
+    - "In-line inspection during production runs"
+    - "Pre-shipment verification with photos and a written report"
+    - "Batch traceability from material lot to carton label"
+
+certifications:
+  eyebrow: "Certifications & compliance"
+  title: "Documented, not just claimed"
+  description: "Certificates and test reports are provided with your order or on request during onboarding. If your market needs additional registrations, tell us early — we will tell you honestly what we can support."
+  items:
+    - badge: "CE"
+      title: "CE marking"
+      text: "Applicable product categories are supplied with CE conformity documentation. Declarations and supporting files available on request."
+    - badge: "RoHS"
+      title: "RoHS compliance"
+      text: "Restriction of hazardous substances compliance for applicable materials and components, with test reports available on request."
+    - badge: "QC"
+      title: "Inspection reports"
+      text: "Pre-shipment inspection reports with photographs, issued per shipment so you can release goods with confidence."
+    - badge: "DOC"
+      title: "Export documentation"
+      text: "Commercial invoice, packing list, certificate of origin and other export paperwork prepared for your customs broker."
+
+process:
+  eyebrow: "How it works"
+  title: "From brief to shipment in four steps"
+  description: "A simple, predictable process — with a named contact and clear checkpoints at every stage."
+  steps:
+    - num: "01"
+      title: "Send your brief"
+      text: "Product, target market, packaging format, quantity and any compliance requirements. A rough idea is enough to start."
+    - num: "02"
+      title: "Quote & samples"
+      text: "We confirm specification, MOQ, lead time and pricing, then prepare samples so you can judge the product in your own hands."
+    - num: "03"
+      title: "Artwork & approval"
+      text: "Packaging artwork is proofed and signed off before printing. Nothing goes to press without your written approval."
+    - num: "04"
+      title: "Production & shipment"
+      text: "Production is inspected, documented and shipped on the agreed terms, with status updates you can rely on."
+
+blog_section:
+  eyebrow: "From the blog"
+  title: "Practical reading for oral care buyers"
+  description: "Guides on materials, compliance, private label sourcing and the founder story behind YADA."
+
+cta:
+  title: "Tell us what you are sourcing"
+  description: "Send a product, a target market and a rough quantity. You will get a clear answer on feasibility, specification and next steps."
+  primary: "Start an enquiry"
+  secondary: "Email wendy@jyyada.com"

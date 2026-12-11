@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Desktop-width layout preview (dev helper)</title>
+<style>
+  body { margin: 0; background: #333; font: 14px/1.4 sans-serif; color: #fff; }
+  p { margin: 6px 12px; }
+  iframe { width: 1440px; height: 1800px; border: 0; transform: scale(0.36); transform-origin: top left; display: block; background: #fff; }
+</style>
+</head>
+<body>
+<p>Dev helper: renders a page at 1440px width, scaled to fit. Use ?page=dist/index.html</p>
+<iframe id="f" src="../dist/index.html"></iframe>
+<script>
+  var page = new URLSearchParams(location.search).get('page');
+  if (page) { document.getElementById('f').src = '../' + page; }
+</script>
+</body>
+</html>

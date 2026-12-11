@@ -1,0 +1,242 @@
+#!/usr/bin/env node
+/* ==========================================================================
+   YADA — post-build site check
+
+   Verifies the generated dist/ folder: broken links, missing images, missing
+   anchors, duplicate ids, SEO fields, structured data, sitemap coverage.
+
+   Usage:  npm run check
+   ========================================================================== */
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const DIST = path.join(ROOT, 'dist');
+
+const problems = [];
+const warnings = [];
+
+function fail(msg) { problems.push(msg); }
+function warn(msg) { warnings.push(msg); }
+
+/* ---------- collect files ---------- */
+
+function walk(dir, out) {
+  if (!fs.existsSync(dir)) return out;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(p, out);
+    else out.push(p);
+  }
+  return out;
+}
+
+if (!fs.existsSync(DIST)) {
+  console.error('dist/ not found — run "npm run build" first.');
+  process.exit(1);
+}
+
+const allFiles = walk(DIST, []);
+const htmlFiles = allFiles.filter((f) => f.endsWith('.html'));
+
+/* ---------- tiny HTML helpers ---------- */
+
+function attrs(tag) {
+  const map = {};
+  const re = /([a-zA-Z-]+)\s*=\s*"([^"]*)"/g;
+  let m;
+  while ((m = re.exec(tag))) map[m[1].toLowerCase()] = m[2];
+  return map;
+}
+
+function tagsOf(html, name) {
+  const out = [];
+  const re = new RegExp('<' + name + '\\b[^>]*>', 'gi');
+  let m;
+  while ((m = re.exec(html))) out.push(m[0]);
+  return out;
+}
+
+function textBetween(html, open, close) {
+  const a = html.indexOf(open);
+  if (a === -1) return null;
+  const b = html.indexOf(close, a + open.length);
+  if (b === -1) return null;
+  return html.slice(a + open.length, b);
+}
+
+/* ---------- per-file checks ---------- */
+
+const pageData = {};
+
+for (const file of htmlFiles) {
+  const rel = path.relative(DIST, file).replace(/\\/g, '/');
+  const html = fs.readFileSync(file, 'utf8');
+  const dir = path.dirname(file);
+  pageData[rel] = { html, dir };
+
+  // The admin page is an application shell, not a content page.
+  if (rel.startsWith('admin/')) continue;
+
+  /* --- title & description --- */
+  const title = textBetween(html, '<title>', '</title>');
+  if (!title || !title.trim()) fail(rel + ': missing <title>');
+  else if (title.trim().length > 65) warn(rel + ': title is ' + title.trim().length + ' chars (aim for ≤60)');
+  else if (title.trim().length < 20) warn(rel + ': title is only ' + title.trim().length + ' chars');
+
+  const descMatch = html.match(/<meta name="description" content="([^"]*)"/);
+  if (!descMatch) fail(rel + ': missing meta description');
+  else if (!rel.startsWith('admin/')) {
+    const len = descMatch[1].length;
+    if (len > 170) warn(rel + ': description is ' + len + ' chars (aim for ≤160)');
+    if (len < 60) warn(rel + ': description is only ' + len + ' chars');
+  }
+
+  /* --- canonical --- */
+  if (!/<link rel="canonical" href="https?:\/\//.test(html)) fail(rel + ': missing canonical link');
+
+  /* --- Open Graph --- */
+  ['og:title', 'og:description', 'og:url', 'og:image'].forEach((key) => {
+    if (!html.includes('property="' + key + '"')) fail(rel + ': missing ' + key);
+  });
+
+  /* --- one H1 only --- */
+  const h1s = (html.match(/<h1[\s>]/g) || []).length;
+  if (h1s === 0) fail(rel + ': no <h1>');
+  if (h1s > 1) fail(rel + ': ' + h1s + ' <h1> elements (should be exactly 1)');
+
+  /* --- images --- */
+  tagsOf(html, 'img').forEach((tag) => {
+    const a = attrs(tag);
+    if (!a.src) { fail(rel + ': <img> without src'); return; }
+    if (!a.alt) fail(rel + ': <img src="' + a.src + '"> without alt text');
+    if (a.src.startsWith('data:') || /^https?:/.test(a.src)) return;
+    const target = path.resolve(dir, a.src.split('?')[0]);
+    if (!fs.existsSync(target)) fail(rel + ': broken image -> ' + a.src);
+    if (!a.width || !a.height) warn(rel + ': <img src="' + a.src + '"> without width/height (causes layout shift)');
+    // Above-the-fold images (header logo, hero, cover) must NOT be lazy-loaded.
+    const aboveFold = /brand__logo/.test(tag) && !/logo-white/.test(a.src);
+    if (!a.loading && !aboveFold && !/fetchpriority/.test(tag)) {
+      warn(rel + ': <img src="' + a.src + '"> without loading="lazy"');
+    }
+  });
+
+  /* --- links --- */
+  tagsOf(html, 'a').forEach((tag) => {
+    const a = attrs(tag);
+    const href = a.href;
+    if (!href) { fail(rel + ': <a> without href'); return; }
+    if (/^(mailto:|tel:|javascript:|#)/.test(href)) {
+      if (href === '#') warn(rel + ': <a href="#"> is a dead link');
+      return;
+    }
+    if (/^https?:/.test(href)) {
+      if (!/rel="[^"]*noopener/.test(tag) && a.target === '_blank') {
+        fail(rel + ': external link with target="_blank" but no rel="noopener": ' + href);
+      }
+      return;
+    }
+    // internal
+    const [filePart, hash] = href.split('#');
+    const target = path.resolve(dir, filePart);
+    if (!fs.existsSync(target)) {
+      fail(rel + ': broken link -> ' + href);
+      return;
+    }
+    if (hash) {
+      const targetRel = path.relative(DIST, target).replace(/\\/g, '/');
+      const targetHtml = pageData[targetRel]
+        ? pageData[targetRel].html
+        : (fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : '');
+      if (!targetHtml.includes('id="' + hash + '"')) {
+        fail(rel + ': anchor not found -> ' + href);
+      }
+    }
+  });
+
+  /* --- duplicate ids --- */
+  const ids = [];
+  const idRe = /\sid="([^"]+)"/g;
+  let m;
+  while ((m = idRe.exec(html))) ids.push(m[1]);
+  const seen = {};
+  ids.forEach((id) => {
+    if (seen[id]) fail(rel + ': duplicate id "' + id + '"');
+    seen[id] = true;
+  });
+
+  /* --- JSON-LD parses --- */
+  const ldRe = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g;
+  while ((m = ldRe.exec(html))) {
+    try {
+      const parsed = JSON.parse(m[1]);
+      if (!parsed['@context']) fail(rel + ': JSON-LD block without @context');
+    } catch (err) {
+      fail(rel + ': invalid JSON-LD — ' + err.message);
+    }
+  }
+
+  /* --- external resources should not be fetched at render --- */
+  if (/<script[^>]+src="https?:/.test(html) && !rel.startsWith('admin/')) {
+    warn(rel + ': loads a script from an external domain');
+  }
+
+  /* --- accessibility basics --- */
+  if (!/<html lang="/.test(html)) fail(rel + ': <html> without lang attribute');
+  if (!html.includes('Skip to main content') && !rel.startsWith('admin/')) {
+    warn(rel + ': no skip link');
+  }
+}
+
+/* ---------- sitemap & robots ---------- */
+
+const sitemapPath = path.join(DIST, 'sitemap.xml');
+if (!fs.existsSync(sitemapPath)) {
+  fail('sitemap.xml missing');
+} else {
+  const sitemap = fs.readFileSync(sitemapPath, 'utf8');
+  const locs = [];
+  const re = /<loc>([^<]+)<\/loc>/g;
+  let m;
+  while ((m = re.exec(sitemap))) locs.push(m[1]);
+
+  const expected = htmlFiles
+    .map((f) => path.relative(DIST, f).replace(/\\/g, '/'))
+    .filter((rel) => rel !== '404.html' && !rel.startsWith('admin/'));
+
+  expected.forEach((rel) => {
+    const url = rel === 'index.html' ? '' : rel;
+    const match = locs.some((loc) => loc.endsWith('/' + url) || loc.endsWith('/' + url.replace(/\.html$/, '')));
+    if (!match) fail('sitemap.xml: missing entry for ' + rel);
+  });
+}
+
+if (!fs.existsSync(path.join(DIST, 'robots.txt'))) fail('robots.txt missing');
+if (!fs.existsSync(path.join(DIST, '_headers'))) warn('_headers missing (Cloudflare Pages headers not applied)');
+if (!fs.existsSync(path.join(DIST, '_redirects'))) warn('_redirects missing');
+
+/* ---------- admin must be excluded from indexing ---------- */
+
+const adminConfig = path.join(DIST, 'admin', 'config.yml');
+if (!fs.existsSync(adminConfig)) {
+  warn('admin/config.yml not found — the CMS will not load');
+} else {
+  const cfg = fs.readFileSync(adminConfig, 'utf8');
+  if (/YOUR-GITHUB-USER/.test(cfg) || /YOUR-OAUTH-WORKER/.test(cfg)) {
+    warn('admin/config.yml still has placeholder values (repo / base_url) — see deploy/oauth-worker.js');
+  }
+}
+
+/* ---------- report ---------- */
+
+console.log('Checked ' + htmlFiles.length + ' HTML files in dist/');
+if (warnings.length) {
+  console.log('\nWarnings (' + warnings.length + '):');
+  warnings.forEach((w) => console.log('  ! ' + w));
+}
+if (problems.length) {
+  console.log('\nProblems (' + problems.length + '):');
+  problems.forEach((p) => console.log('  x ' + p));
+  process.exit(1);
+}
+console.log('\nNo problems found.');

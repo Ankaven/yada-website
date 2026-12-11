@@ -1,0 +1,6 @@
+# YADA Oral Care — https://www.jyyada.com/
+User-agent: *
+Allow: /
+Disallow: /assets/img/_originals/
+
+Sitemap: https://www.jyyada.com/sitemap.xml

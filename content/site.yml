@@ -1,0 +1,50 @@
+# ---------------------------------------------------------------------------
+# Site-wide settings — edited from /admin (Website settings)
+# Everything here is shared by every page: header, footer, contact, schema.org
+# ---------------------------------------------------------------------------
+
+site:
+  url: "https://www.jyyada.com"
+  brand: "YADA"
+  brand_full: "YADA Oral Care"
+  brand_tag: "Oral Care"
+  theme_color: "#1287ff"
+
+company:
+  legal_name: "Shenzhen JiaYu Medical Technology Co., Ltd."
+  founded: "2023"
+  city: "Shenzhen"
+  country: "China"
+  short_description: "Oral care products for brands, distributors and dental clinics worldwide. Private label, OEM/ODM and our own YADA range, shipped from Shenzhen, China."
+  schema_description: "Oral care products supplier serving B2B buyers worldwide: dental floss, floss picks, interdental brushes, teeth whitening strips, toothbrushes, mouthwash and clinic consumables."
+
+contact:
+  address_lines:
+    - "Building A2, 3A21, Fuhai Industrial Park"
+    - "Fuyong Community, Fuyong Street"
+    - "Shenzhen, 518100, China"
+  address_full: "Building A2, 3A21, Fuhai Industrial Park, Fuyong Community, Fuyong Street, Shenzhen, 518100, China"
+  street_address: "Building A2, 3A21, Fuhai Industrial Park, Fuyong Community, Fuyong Street"
+  postal_code: "518100"
+  phone_office: "+86 0755 2789 1050"
+  phone_office_href: "tel:+8675527891050"
+  phone_office_schema: "+86-755-27891050"
+  phone_mobile: "+86 134 2135 0239"
+  phone_mobile_href: "tel:+8613421350239"
+  phone_mobile_schema: "+86-134-2135-0239"
+  whatsapp_number: "8613421350239"
+  email: "wendy@jyyada.com"
+  hours: "Monday – Friday, 09:00 – 18:00 (China Standard Time, UTC+8)"
+
+social:
+  facebook: "https://www.facebook.com/JYYADA?locale=zh_CN"
+  whatsapp: "https://wa.me/8613421350239"
+  # Add more later, e.g. linkedin: "https://www.linkedin.com/company/..."
+
+map:
+  embed_src: "https://maps.google.com/maps?q=Building%20A2%2C%20Fuhai%20Industrial%20Park%2C%20Fuyong%20Community%2C%20Fuyong%20Street%2C%20Shenzhen%2C%20518100%2C%20China&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  open_url: "https://www.google.com/maps/search/?api=1&query=Building+A2%2C+Fuhai+Industrial+Park%2C+Fuyong+Community%2C+Fuyong+Street%2C+Shenzhen%2C+518100%2C+China"
+
+seo:
+  default_image: "assets/img/hero.jpg"
+  twitter_card: "summary_large_image"

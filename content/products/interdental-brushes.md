@@ -1,0 +1,46 @@
+---
+title: Interdental Brushes
+slug: interdental-brushes
+order: "3"
+tag: Interdental
+category: Oral care
+image: product-interdental.jpg
+image_alt: Interdental brushes in assorted sizes with clear caps
+summary: Straight and angled brushes across a full size range, with hygienic caps and colour-coded sizing for retail clarity.
+seo_title: Interdental Brushes — Private Label OEM | YADA
+seo_description: "Private label interdental brushes from Shenzhen: full size range, straight or angled, colour-coded sizing, hygienic caps, in blister, pouch or mixed-size multipack."
+intro: Recommended by dental professionals for wider spaces, bridges and orthodontic work. We supply a complete size range with colour coding that makes selection easy at shelf level.
+highlights:
+  - Full size range with colour coding for shelf clarity
+  - Straight, angled and flexible-neck constructions
+  - Hygienic travel caps and mixed-size multipacks
+specs:
+  - label: Shapes
+    value: Straight, angled, flexible neck
+  - label: Sizes
+    value: Full range from fine to extra-wide, colour-coded
+  - label: Bristles
+    value: Soft nylon filaments on stainless or coated wire
+  - label: Handle
+    value: Ergonomic grip, optional travel cap
+  - label: Packaging
+    value: Blister card, pouch, box, mixed-size multipack
+  - label: Branding
+    value: Private label, OEM/ODM, or YADA brand
+customisation:
+  - Size range and colour coding scheme
+  - Wire coating and bristle density
+  - Handle shape and grip
+  - Cap design
+  - Pack configuration and sizing chart
+related_post: ""
+---
+
+
+## What buyers usually ask us first
+
+**"Do I need the full size range?"** For pharmacy and dental channels, yes — a partial range reads as incomplete and loses the professional recommendation. For mass retail, a curated three- or four-size range with a clear sizing chart often performs better than eight sizes that confuse the shopper.
+
+**"How do customers know which size they need?"** Colour coding plus an on-pack sizing chart. This is the single most useful thing you can put on the pack, and it reduces returns.
+
+**"Should the wire be coated?"** Coated wire is gentler on gums and on restorations, and is the expected standard in most markets. Uncoated is cheaper but harder to position.

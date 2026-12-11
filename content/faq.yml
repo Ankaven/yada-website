@@ -1,0 +1,18 @@
+# FAQ entries — edited from /admin (FAQ)
+# Used on the contact page and in FAQPage structured data.
+
+items:
+  - q: "Are you a manufacturer or a trading company?"
+    a: "We do both. We produce our own YADA brand range and run private label / OEM / ODM programmes for other brands, managing specification, quality control, packaging and export in-house. That means one accountable partner instead of a chain of subcontractors."
+  - q: "What is your minimum order quantity?"
+    a: "MOQ depends on the product, packaging format and level of customisation. We confirm the realistic MOQ with your quotation rather than quoting a figure we cannot actually meet."
+  - q: "Can I get samples before ordering?"
+    a: "Yes — samples can be arranged for most categories. Sample and courier arrangements are confirmed when you send your brief, so tell us which products and markets you are considering."
+  - q: "What is your lead time?"
+    a: "Lead time depends on the product, order quantity and packaging complexity, and is confirmed in your quotation. Artwork approval is normally the starting point for the production clock, so the faster artwork is finalised, the faster the order moves."
+  - q: "Which shipping terms do you support?"
+    a: "We work with EXW, FOB, CIF and door-to-door arrangements. We coordinate freight, export documentation and status updates so your customs broker has what they need."
+  - q: "Can you supply compliance documents for my market?"
+    a: "CE and RoHS documentation and supporting test reports are available on request. If your market needs additional registrations or labelling standards, tell us at enquiry stage and we will confirm clearly what we can support."
+  - q: "How do I start a private label project?"
+    a: "Send a brief: product, target market, packaging format, approximate quantity and any compliance requirements. We come back with specification options, MOQ, lead time and pricing, then move to samples and artwork."

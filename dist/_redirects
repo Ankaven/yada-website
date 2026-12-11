@@ -1,0 +1,12 @@
+# Canonical host: force www
+http://jyyada.com/*  https://www.jyyada.com/:splat  301
+https://jyyada.com/*  https://www.jyyada.com/:splat  301
+
+# Legacy anchor URLs from the previous single-page product list
+/products.html#dental-floss       /products/dental-floss.html       301
+/products.html#floss-picks        /products/floss-picks.html        301
+/products.html#interdental-brushes /products/interdental-brushes.html 301
+/products.html#whitening-strips   /products/whitening-strips.html   301
+/products.html#toothbrushes       /products/toothbrushes.html       301
+/products.html#mouthwash          /products/mouthwash.html          301
+/products.html#clinic-consumables /products/clinic-consumables.html 301
