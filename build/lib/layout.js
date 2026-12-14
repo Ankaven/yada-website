@@ -75,7 +75,16 @@ function head(opts) {
     '<link rel="icon" href="' + prefix + 'assets/favicon-32.png" sizes="32x32">\n' +
     '<link rel="apple-touch-icon" href="' + prefix + 'assets/apple-touch-icon.png">\n' +
     '<link rel="manifest" href="' + prefix + 'site.webmanifest">\n' +
-    '<meta name="theme-color" content="' + esc(site.theme_color) + '">\n\n' +
+    '<meta name="theme-color" content="' + esc(site.theme_color) + '">\n' +
+    // Yandex Webmaster ownership check (added 2026-12-14).
+    '<meta name="yandex-verification" content="afcc5289268a57bd">\n' +
+    // Tell search engines what this page is and where the English original lives.
+    // hreflang is self-referential because the site is English-only for now; it
+    // still helps Yandex/Google classify the page as English rather than guessing
+    // from content, which matters for a .com with a Chinese-registered owner.
+    '<meta http-equiv="content-language" content="en">\n' +
+    '<link rel="alternate" hreflang="en" href="' + esc(canonical) + '">\n' +
+    '<link rel="alternate" hreflang="x-default" href="' + esc(canonical) + '">\n\n' +
     '<meta property="og:type" content="' + (opts.ogType || 'website') + '">\n' +
     '<meta property="og:site_name" content="' + esc(site.brand_full) + '">\n' +
     '<meta property="og:title" content="' + esc(opts.ogTitle || opts.title) + '">\n' +
@@ -342,7 +351,12 @@ function websiteLd(ctx) {
     '@id': base + '/#website',
     url: base + '/',
     name: ctx.site.brand_full,
-    publisher: { '@id': base + '/#organization' },
+    publisher: {
+      '@type': 'Organization',
+      '@id': base + '/#organization',
+      name: ctx.company.legal_name,
+      url: base + '/'
+    },
     inLanguage: 'en'
   };
 }
