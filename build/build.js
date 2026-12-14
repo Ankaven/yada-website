@@ -78,6 +78,18 @@ function loadContext() {
 
 /* ---------- sitemap ---------- */
 
+/** Normalise any date-ish value to W3C date (YYYY-MM-DD) for sitemap lastmod. */
+function formatW3CDate(value) {
+  if (!value) return '';
+  if (typeof value === 'string') {
+    const s = value.trim();
+    if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+  }
+  const d = value instanceof Date ? value : new Date(value);
+  if (isNaN(d.getTime())) return '';
+  return d.toISOString().slice(0, 10);
+}
+
 function buildSitemap(ctx, routes) {
   const base = ctx.site.url.replace(/\/$/, '');
   const today = new Date().toISOString().slice(0, 10);
@@ -87,7 +99,10 @@ function buildSitemap(ctx, routes) {
     .filter((r) => !r.noindex)
     .map((r) => {
       const loc = base + '/' + r.path;
-      const lastmod = r.lastmod || today;
+      // lastmod must be W3C datetime (YYYY-MM-DD). Blog posts carry a JS Date
+      // (toString() -> "Wed Sep 16 2026 08:00:00 GMT+0800 ..."), which Google
+      // Search Console rejects as "invalid date" — normalise every value here.
+      const lastmod = formatW3CDate(r.lastmod) || today;
       const priority = r.priority || (r.path === '' ? '1.0' : '0.8');
       const changefreq = r.changefreq || 'monthly';
 
