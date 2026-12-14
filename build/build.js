@@ -113,7 +113,14 @@ function robotsTxt(ctx) {
   return (
     'User-agent: *\n' +
     'Allow: /\n' +
-    'Disallow: /admin/\n\n' +
+    'Disallow: /admin/\n' +
+    'Disallow: /assets/img/_originals/\n\n' +
+    // Yandex-only directive, ignored by Google and Bing.
+    // Clean-param stops Yandex from indexing tracking-param variants as
+    // duplicates of the clean URL. (Host is deliberately omitted: Yandex
+    // deprecated it for HTTPS sites, and www/non-www is already handled by
+    // the 301 plus the canonical tag.)
+    'Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid\n\n' +
     'Sitemap: ' + base + '/sitemap.xml\n'
   );
 }
