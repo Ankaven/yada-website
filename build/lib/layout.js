@@ -46,7 +46,7 @@ function brandBlock(site, prefix, footer) {
   const logo = footer ? 'logo-white.png' : 'logo.png';
   return (
     '<a class="brand" href="' + prefix + 'index.html" aria-label="' + esc(site.brand_full) + ' — home">' +
-    '<img class="brand__logo" src="' + prefix + 'assets/img/' + logo + '" alt="' + esc(site.brand) + '" width="909" height="243"' + (footer ? ' loading="lazy"' : '') + '>' +
+    '<span class="brand__logo-wrap"><img class="brand__logo" src="' + prefix + 'assets/img/' + logo + '" alt="' + esc(site.brand) + '" width="909" height="243"' + (footer ? ' loading="lazy"' : '') + '><span class="brand__r" aria-hidden="true">®</span></span>' +
     '<span class="brand__divider" aria-hidden="true"></span>' +
     '<span class="brand__tag">' + esc(site.brand_tag) + '</span>' +
     '</a>'
