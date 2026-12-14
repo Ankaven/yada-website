@@ -7,7 +7,7 @@ category: Oral care
 image: product-floss.jpg
 image_alt: White dental floss spool with a length of floss drawn out
 summary: Nylon, PTFE, UHMWPE and expanding floss. Waxed or unwaxed, flavoured or plain, in spools, boxes or travel cases.
-seo_title: Dental Floss — Private Label &amp; OEM Manufacturer | YADA
+seo_title: Dental Floss — Private Label & OEM Manufacturer | YADA
 seo_description: "Private label dental floss from Shenzhen: nylon, PTFE, UHMWPE and expanding floss, waxed or unwaxed, flavoured or plain, in spool, box or travel case formats."
 intro: Our core category and the one we customise most often. We supply everyday nylon floss through to premium PTFE and expanding floss, in the format your channel expects — from pocket spools for retail to bulk reels for clinic and hotel programmes.
 highlights:

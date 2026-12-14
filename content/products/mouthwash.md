@@ -7,7 +7,7 @@ category: Oral care
 image: product-mouthwash.jpg
 image_alt: Two clear mouthwash bottles with blank labels and a measuring cap
 summary: Alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.
-seo_title: Mouthwash — Private Label &amp; OEM Manufacturer | YADA
+seo_title: Mouthwash — Private Label & OEM Manufacturer | YADA
 seo_description: "Private label mouthwash from Shenzhen: alcohol-free, fluoride, cosmetic and herbal formulations in bottles from 100 ml travel to 1000 ml family and clinic sizes."
 intro: Liquid oral care rounds out a range and lifts basket value. We supply alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.
 highlights:

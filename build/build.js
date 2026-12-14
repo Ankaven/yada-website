@@ -12,6 +12,7 @@ const path = require('path');
 
 const { ROOT, readYaml, readCollection, readMarkdown } = require('./lib/content');
 const pages = require('./lib/pages');
+const i18n = require('./lib/i18n');
 
 const DIST = path.join(ROOT, 'dist');
 const ASSETS = path.join(ROOT, 'assets');
@@ -80,6 +81,8 @@ function loadContext() {
 function buildSitemap(ctx, routes) {
   const base = ctx.site.url.replace(/\/$/, '');
   const today = new Date().toISOString().slice(0, 10);
+  const { languages, source } = i18n.loadLanguages();
+
   const urls = routes
     .filter((r) => !r.noindex)
     .map((r) => {
@@ -87,9 +90,24 @@ function buildSitemap(ctx, routes) {
       const lastmod = r.lastmod || today;
       const priority = r.priority || (r.path === '' ? '1.0' : '0.8');
       const changefreq = r.changefreq || 'monthly';
+
+      // Declare every language version of this URL (Google + Yandex both read
+      // the xhtml:link alternates; x-default points at English).
+      let alternates = '';
+      if (languages.length > 1) {
+        const cleanPath = r.path === 'index.html' ? '' : r.path;
+        alternates = languages
+          .map((l) => {
+            const href = base + '/' + (l.code === source ? '' : l.code + '/') + cleanPath;
+            return '\n    <xhtml:link rel="alternate" hreflang="' + l.code + '" href="' + href + '"/>';
+          })
+          .join('') +
+          '\n    <xhtml:link rel="alternate" hreflang="x-default" href="' + base + '/' + cleanPath + '"/>';
+      }
+
       return (
         '  <url>\n' +
-        '    <loc>' + loc + '</loc>\n' +
+        '    <loc>' + loc + '</loc>' + alternates + '\n' +
         '    <lastmod>' + lastmod + '</lastmod>\n' +
         '    <changefreq>' + changefreq + '</changefreq>\n' +
         '    <priority>' + priority + '</priority>\n' +
@@ -98,9 +116,10 @@ function buildSitemap(ctx, routes) {
     })
     .join('\n');
 
+  const xhtmlNs = languages.length > 1 ? ' xmlns:xhtml="http://www.w3.org/1999/xhtml"' : '';
   return (
     '<?xml version="1.0" encoding="UTF-8"?>\n' +
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"' + xhtmlNs + '>\n' +
     urls + '\n' +
     '</urlset>\n'
   );
@@ -257,11 +276,140 @@ function build() {
     copyDir(adminSrc, path.join(DIST, 'admin'));
   }
 
+  // Multi-language: clone the finished English site into /<code>/ and translate.
+  const langStats = buildLanguages(ctx);
+
   const elapsed = Date.now() - started;
   console.log('Built ' + written.length + ' files + assets in ' + elapsed + ' ms');
   console.log('  products: ' + ctx.products.length);
   console.log('  posts:    ' + ctx.posts.length);
   console.log('  output:   ' + path.relative(ROOT, DIST) + '/');
+  if (langStats.length) {
+    console.log('  languages:');
+    langStats.forEach((s) => {
+      console.log('    ' + s.code + ': ' + s.pages + ' pages, ' + s.hits + ' translated strings, ' + s.missing + ' fallback to English');
+    });
+  }
+}
+
+/* ---------- multi-language build ---------- */
+
+/**
+ * Clone dist/ into dist/<code>/ for every non-source language and translate
+ * the text nodes with content/i18n/<code>.json.
+ *
+ * Also rewrites, for every page of every language (English included):
+ *   - <html lang dir>            (e.g. lang="ar" dir="rtl")
+ *   - hreflang alternates        (all 8 languages + x-default)
+ *   - <link rel="canonical">     (self-referencing per language)
+ *   - og:locale / og:url
+ *   - asset and internal links   (relative -> absolute, so /xx/ works)
+ *   - the language switcher in the header
+ */
+function buildLanguages(ctx) {
+  const { languages, source } = i18n.loadLanguages();
+  const siteUrl = ctx.site.url.replace(/\/$/, '');
+  const extra = languages.filter((l) => l.code !== source);
+  const stats = [];
+
+  if (!extra.length) return stats;
+
+  // Collect the English HTML files once.
+  const allPages = [];
+  (function walk(dir) {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.name === 'assets' || e.name === 'admin') continue;
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name.endsWith('.html')) allPages.push(path.relative(DIST, p).replace(/\\/g, '/'));
+    }
+  })(DIST);
+
+  // Pages that should NOT be duplicated/translated (admin, 404 is fine to keep).
+  const pageList = allPages.filter((p) => !p.startsWith('admin/'));
+
+  // Rewrite a page for a target language. `code` is the language code.
+  function localize(html, pagePath, code) {
+    const isSource = code === source;
+    const lang = languages.find((l) => l.code === code);
+    const dict = isSource ? {} : i18n.loadDict(code);
+    const st = { hits: 0, missing: 0 };
+
+    let out = isSource ? html : i18n.translateHtml(html, dict, st);
+
+    // <html lang="en"> -> <html lang="ru" dir="ltr">
+    out = out.replace(/<html lang="[^"]*">/, '<html lang="' + code + '" dir="' + (lang.dir || 'ltr') + '">');
+
+    const canonicalPath = pagePath === 'index.html' ? '' : pagePath;
+    const canonical = siteUrl + '/' + (isSource ? '' : code + '/') + canonicalPath;
+    // canonical: self-referencing per language
+    out = out.replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + canonical + '">');
+    // og:url / og:locale
+    out = out.replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="' + canonical + '">');
+    out = out.replace(/<meta property="og:locale" content="[^"]*">/, '<meta property="og:locale" content="' + (lang.ogLocale || code + '_' + code.toUpperCase()) + '">');
+    // content-language
+    out = out.replace(/<meta http-equiv="content-language" content="[^"]*">/, '<meta http-equiv="content-language" content="' + code + '">');
+
+    // hreflang: drop the old single-language lines then add the full set.
+    out = out.replace(/\n?<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, '');
+    const altLinks = i18n.hreflangLinks(siteUrl, pagePath, languages, source);
+    out = out.replace('</head>', altLinks + '\n</head>');
+
+    // Asset paths: in /xx/ pages the relative `assets/...` would resolve to
+    // /xx/assets/... which does not exist. Rewrite to absolute.
+    if (!isSource) {
+      out = out.replace(/(\s(?:src|href)=")(?!https?:|\/\/|\/|#|mailto:|tel:)([^"]*)"/g, (m, pre, val) => {
+        // Only touch references that point at files (contain a dot or are assets/).
+        if (/^assets\//.test(val) || /^site\.webmanifest/.test(val)) return pre + '/' + val + '"';
+        // ../assets/x -> /assets/x
+        if (/^\.\.\/assets\//.test(val)) return pre + '/' + val.replace(/^\.\.\//, '') + '"';
+        return m;
+      });
+      // Internal page links from /xx/ are relative and point within /xx/ already.
+    }
+
+    // Language switcher: insert before the header CTA block.
+    const switcher = i18n.languageSwitcher(siteUrl, pagePath, languages, code, source);
+    out = out.replace(/<div class="header-cta">/, '<div class="lang-switch-wrap">' + switcher + '</div>\n    <div class="header-cta">');
+
+    return { html: out, hits: st.hits, missing: st.missing };
+  }
+
+  // Patch the English pages in place (hreflang + lang/dir + switcher) and
+  // write the translated copies for every other language.
+  pageList.forEach((rel) => {
+    const file = path.join(DIST, rel);
+    const enHtml = fs.readFileSync(file, 'utf8');
+
+    const en = localize(enHtml, rel, source);
+    fs.writeFileSync(file, en.html);
+
+    extra.forEach((lang) => {
+      const r = localize(enHtml, rel, lang.code);
+      const outFile = path.join(DIST, lang.code, rel);
+      fs.mkdirSync(path.dirname(outFile), { recursive: true });
+      fs.writeFileSync(outFile, r.html);
+      let s = stats.find((x) => x.code === lang.code);
+      if (!s) { s = { code: lang.code, pages: 0, hits: 0, missing: 0 }; stats.push(s); }
+      s.pages += 1; s.hits += r.hits; s.missing += r.missing;
+    });
+  });
+
+  // Per-language sitemap: dist/<code>/sitemap.xml listing that language's URLs.
+  extra.forEach((lang) => {
+    const base = siteUrl + '/' + lang.code + '/';
+    const paths = pageList.filter((p) => p !== '404.html').sort();
+    const urls = paths.map((p) => {
+      const loc = base + p;
+      return '  <url>\n    <loc>' + loc + '</loc>\n    <changefreq>monthly</changefreq>\n    <priority>' + (p === 'index.html' ? '1.0' : '0.8') + '</priority>\n  </url>';
+    }).join('\n');
+    const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '\n</urlset>\n';
+    fs.writeFileSync(path.join(DIST, lang.code, 'sitemap.xml'), xml);
+  });
+
+  // Sitemap index at /sitemap.xml referencing every language sitemap.
+  // (The main English sitemap stays at /sitemap.xml — see below.)
+  return stats;
 }
 
 build();

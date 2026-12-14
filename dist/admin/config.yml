@@ -13,10 +13,14 @@
 
 backend:
   name: github
-  repo: YOUR-GITHUB-USER/YOUR-REPO
+  repo: Ankaven/yada-website
   branch: main
-  base_url: https://YOUR-OAUTH-WORKER.workers.dev
+  base_url: https://yada-cms-auth.15429502.workers.dev
   auth_endpoint: auth
+
+# Admin interface language. Decap CMS ships a built-in Simplified Chinese
+# locale ("zh"); the field labels below can be translated separately.
+locale: zh
 
 # Show the "View site" / "Edit" links in the editor.
 site_url: https://www.jyyada.com
@@ -35,8 +39,8 @@ collections:
 
   # ---------------- Products (one file per category) ----------------
   - name: products
-    label: Products
-    label_singular: Product
+    label: "产品"
+    label_singular: "产品"
     folder: content/products
     create: true
     slug: "{{slug}}"
@@ -45,38 +49,38 @@ collections:
     summary: "{{title}} — {{tag}}"
     sortable_fields: [order, title]
     fields:
-      - { label: "Product name", name: title, widget: string }
-      - { label: "URL slug (lowercase, hyphens)", name: slug, widget: string, hint: "Used in the page address, e.g. dental-floss" }
-      - { label: "Display order", name: order, widget: number, value_type: int, default: 10 }
-      - { label: "Short tag", name: tag, widget: string, hint: "Small label above the title, e.g. Floss" }
-      - { label: "Category", name: category, widget: select, options: ["Oral care", "Dental supplies"] }
-      - { label: "Product image", name: image, widget: image, hint: "Upload to assets/img. Square or 4:3 works best." }
-      - { label: "Image alt text", name: image_alt, widget: string, hint: "Describe the image for screen readers and Google" }
-      - { label: "Card summary", name: summary, widget: text, hint: "One or two sentences shown on the product cards" }
-      - { label: "SEO title", name: seo_title, widget: string, hint: "Shown as the Google result headline. Aim for 50–60 characters." }
-      - { label: "SEO description", name: seo_description, widget: text, hint: "Shown under the headline in Google. Aim for 140–160 characters." }
-      - { label: "Introduction", name: intro, widget: text, hint: "Opening paragraph at the top of the product page" }
-      - label: "Key highlights"
+      - { label: "产品名称", name: title, widget: string }
+      - { label: "URL 别名（小写、连字符）", name: slug, widget: string, hint: "用于页面地址，例如 dental-floss" }
+      - { label: "显示顺序", name: order, widget: number, value_type: int, default: 10 }
+      - { label: "短标签", name: tag, widget: string, hint: "标题上方的小标签，例如「Floss」" }
+      - { label: "分类", name: category, widget: select, options: ["Oral care", "Dental supplies"] }
+      - { label: "产品图片", name: image, widget: image, hint: "上传到 assets/img，正方形或 4:3 比例最佳" }
+      - { label: "图片替代文字", name: image_alt, widget: string, hint: "描述图片内容，供屏幕阅读器和 Google 使用" }
+      - { label: "卡片摘要", name: summary, widget: text, hint: "产品卡片上显示的一两句话" }
+      - { label: "SEO 标题", name: seo_title, widget: string, hint: "显示为 Google 搜索结果标题，建议 50–60 个字符" }
+      - { label: "SEO 描述", name: seo_description, widget: text, hint: "显示在 Google 标题下方，建议 140–160 个字符" }
+      - { label: "产品简介", name: intro, widget: text, hint: "产品页顶部的开篇段落" }
+      - label: "核心卖点"
         name: highlights
         widget: list
-        field: { label: Point, name: point, widget: string }
-      - label: "Specifications"
+        field: { label: "要点", name: point, widget: string }
+      - label: "规格参数"
         name: specs
         widget: list
         fields:
-          - { label: "Label", name: label, widget: string, hint: "e.g. Materials" }
-          - { label: "Value", name: value, widget: text }
-      - label: "What can be customised"
+          - { label: "标签", name: label, widget: string, hint: "例如：材质" }
+          - { label: "值", name: value, widget: text }
+      - label: "可定制项"
         name: customisation
         widget: list
-        field: { label: Option, name: option, widget: string }
-      - { label: "Related blog post (slug, optional)", name: related_post, widget: string, required: false, hint: "e.g. dental-floss-materials-guide" }
-      - { label: "Buyer notes (page body)", name: body, widget: markdown, hint: "The questions buyers ask, shown near the bottom of the page" }
+        field: { label: "选项", name: option, widget: string }
+      - { label: "关联博客文章（slug，可选）", name: related_post, widget: string, required: false, hint: "例如：dental-floss-materials-guide" }
+      - { label: "买家问答（页面正文）", name: body, widget: markdown, hint: "买家常问的问题，显示在页面底部" }
 
   # ---------------- Blog posts ----------------
   - name: blog
-    label: Blog
-    label_singular: Blog post
+    label: "博客"
+    label_singular: "博客文章"
     folder: content/blog
     create: true
     slug: "{{slug}}"
@@ -85,231 +89,231 @@ collections:
     summary: "{{title}} — {{date}}"
     sortable_fields: [date, title]
     fields:
-      - { label: "Article title", name: title, widget: string }
-      - { label: "URL slug (lowercase, hyphens)", name: slug, widget: string }
-      - { label: "Category", name: category, widget: select, options: ["Founder story", "Sourcing guide", "Compliance", "Category planning", "Process"] }
-      - { label: "Publish date", name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
-      - { label: "Reading time", name: read_time, widget: string, default: "5 min read" }
-      - { label: "Cover image", name: cover, widget: image }
-      - { label: "Cover alt text", name: cover_alt, widget: string }
-      - { label: "Cover width (px)", name: cover_w, widget: number, value_type: int, default: 900 }
-      - { label: "Cover height (px)", name: cover_h, widget: number, value_type: int, default: 813 }
-      - { label: "SEO title", name: seo_title, widget: string, hint: "50–60 characters" }
-      - { label: "SEO description", name: seo_description, widget: text, hint: "140–160 characters" }
-      - { label: "Article body", name: body, widget: markdown }
+      - { label: "文章标题", name: title, widget: string }
+      - { label: "URL 别名（小写、连字符）", name: slug, widget: string }
+      - { label: "分类", name: category, widget: select, options: ["Founder story", "Sourcing guide", "Compliance", "Category planning", "Process"] }
+      - { label: "发布日期", name: date, widget: datetime, format: "YYYY-MM-DD", time_format: false }
+      - { label: "阅读时长", name: read_time, widget: string, default: "5 min read" }
+      - { label: "封面图片", name: cover, widget: image }
+      - { label: "封面替代文字", name: cover_alt, widget: string }
+      - { label: "封面宽度（像素）", name: cover_w, widget: number, value_type: int, default: 900 }
+      - { label: "封面高度（像素）", name: cover_h, widget: number, value_type: int, default: 813 }
+      - { label: "SEO 标题", name: seo_title, widget: string, hint: "50–60 个字符" }
+      - { label: "SEO 描述", name: seo_description, widget: text, hint: "140–160 个字符" }
+      - { label: "文章正文", name: body, widget: markdown }
 
   # ---------------- Website settings (single file) ----------------
   - name: settings
-    label: "Website settings"
+    label: "网站设置"
     files:
       - name: site
-        label: "Company & contact"
+        label: "公司与联系方式"
         file: content/site.yml
         fields:
-          - label: "Site"
+          - label: "站点"
             name: site
             widget: object
             fields:
-              - { label: "Website address", name: url, widget: string, hint: "Include https://, no trailing slash" }
-              - { label: "Brand (short)", name: brand, widget: string }
-              - { label: "Brand (full)", name: brand_full, widget: string }
-              - { label: "Tagline next to logo", name: brand_tag, widget: string }
-              - { label: "Browser bar colour", name: theme_color, widget: string, default: "#1287ff" }
-          - label: "Company"
+              - { label: "网站地址", name: url, widget: string, hint: "包含 https://，不要末尾斜杠" }
+              - { label: "品牌（简称）", name: brand, widget: string }
+              - { label: "品牌（全称）", name: brand_full, widget: string }
+              - { label: "Logo 旁标语", name: brand_tag, widget: string }
+              - { label: "浏览器顶栏颜色", name: theme_color, widget: string, default: "#1287ff" }
+          - label: "公司"
             name: company
             widget: object
             fields:
-              - { label: "Legal name", name: legal_name, widget: string }
-              - { label: "Founded", name: founded, widget: string }
-              - { label: "City", name: city, widget: string }
-              - { label: "Country", name: country, widget: string }
-              - { label: "Short description (footer)", name: short_description, widget: text }
-              - { label: "Description for Google", name: schema_description, widget: text }
-          - label: "Contact"
+              - { label: "法定名称", name: legal_name, widget: string }
+              - { label: "成立年份", name: founded, widget: string }
+              - { label: "城市", name: city, widget: string }
+              - { label: "国家", name: country, widget: string }
+              - { label: "简短描述（页脚）", name: short_description, widget: text }
+              - { label: "Google 用的描述", name: schema_description, widget: text }
+          - label: "联系方式"
             name: contact
             widget: object
             fields:
-              - label: "Address lines"
+              - label: "地址行"
                 name: address_lines
                 widget: list
-                field: { label: Line, name: line, widget: string }
-              - { label: "Full address (one line)", name: address_full, widget: string }
-              - { label: "Street address", name: street_address, widget: string }
-              - { label: "Postal code", name: postal_code, widget: string }
-              - { label: "Office phone (display)", name: phone_office, widget: string }
-              - { label: "Office phone link", name: phone_office_href, widget: string, hint: "e.g. tel:+8675527891050" }
-              - { label: "Office phone (schema)", name: phone_office_schema, widget: string, hint: "e.g. +86-755-27891050" }
-              - { label: "Mobile phone (display)", name: phone_mobile, widget: string }
-              - { label: "Mobile phone link", name: phone_mobile_href, widget: string }
-              - { label: "Mobile phone (schema)", name: phone_mobile_schema, widget: string }
-              - { label: "WhatsApp number (digits only)", name: whatsapp_number, widget: string }
-              - { label: "Email", name: email, widget: string }
-              - { label: "Working hours", name: hours, widget: string }
-          - label: "Social links"
+                field: { label: "行", name: line, widget: string }
+              - { label: "完整地址（一行）", name: address_full, widget: string }
+              - { label: "街道地址", name: street_address, widget: string }
+              - { label: "邮编", name: postal_code, widget: string }
+              - { label: "座机（显示）", name: phone_office, widget: string }
+              - { label: "座机链接", name: phone_office_href, widget: string, hint: "例如：tel:+8675527891050" }
+              - { label: "座机（结构化数据）", name: phone_office_schema, widget: string, hint: "例如：+86-755-27891050" }
+              - { label: "手机（显示）", name: phone_mobile, widget: string }
+              - { label: "手机链接", name: phone_mobile_href, widget: string }
+              - { label: "手机（结构化数据）", name: phone_mobile_schema, widget: string }
+              - { label: "WhatsApp 号码（纯数字）", name: whatsapp_number, widget: string }
+              - { label: "邮箱", name: email, widget: string }
+              - { label: "工作时间", name: hours, widget: string }
+          - label: "社交链接"
             name: social
             widget: object
             fields:
-              - { label: "Facebook page", name: facebook, widget: string, required: false }
-              - { label: "WhatsApp link", name: whatsapp, widget: string, required: false }
-              - { label: "LinkedIn page", name: linkedin, widget: string, required: false, hint: "Leave empty until you have a page" }
-          - label: "Map"
+              - { label: "Facebook 主页", name: facebook, widget: string, required: false }
+              - { label: "WhatsApp 链接", name: whatsapp, widget: string, required: false }
+              - { label: "LinkedIn 主页", name: linkedin, widget: string, required: false, hint: "没有主页时留空" }
+          - label: "地图"
             name: map
             widget: object
             fields:
-              - { label: "Google Maps embed address", name: embed_src, widget: string }
-              - { label: "Open in Google Maps link", name: open_url, widget: string }
+              - { label: "Google 地图嵌入地址", name: embed_src, widget: string }
+              - { label: "在 Google 地图打开的链接", name: open_url, widget: string }
 
   # ---------------- Homepage copy ----------------
   - name: home
-    label: "Homepage"
+    label: "首页"
     files:
       - name: home
-        label: "Homepage content"
+        label: "首页内容"
         file: content/home.yml
         fields:
-          - label: "Hero banner"
+          - label: "首屏横幅"
             name: hero
             widget: object
             fields:
-              - { label: "Small badge", name: badge, widget: string }
-              - { label: "Headline", name: title, widget: string }
-              - { label: "Description", name: description, widget: text }
-              - { label: "Primary button text", name: primary_cta, widget: string }
-              - { label: "Secondary button text", name: secondary_cta, widget: string }
-              - { label: "Panel heading", name: panel_title, widget: string }
-              - label: "Panel bullet points"
+              - { label: "小标签", name: badge, widget: string }
+              - { label: "主标题", name: title, widget: string }
+              - { label: "描述", name: description, widget: text }
+              - { label: "主按钮文字", name: primary_cta, widget: string }
+              - { label: "次按钮文字", name: secondary_cta, widget: string }
+              - { label: "面板标题", name: panel_title, widget: string }
+              - label: "面板要点"
                 name: panel_items
                 widget: list
-                field: { label: Point, name: point, widget: string }
-          - label: "Key facts bar"
+                field: { label: "要点", name: point, widget: string }
+          - label: "关键数据栏"
             name: stats
             widget: list
             fields:
-              - { label: "Big number / word", name: num, widget: string }
-              - { label: "Label", name: label, widget: string }
-          - label: "Products section"
+              - { label: "大数字 / 关键词", name: num, widget: string }
+              - { label: "标签", name: label, widget: string }
+          - label: "产品区"
             name: products_section
             widget: object
             fields:
-              - { label: "Eyebrow", name: eyebrow, widget: string }
-              - { label: "Heading", name: title, widget: string }
-              - { label: "Description", name: description, widget: text }
-          - label: "Why buyers work with us"
+              - { label: "眉题", name: eyebrow, widget: string }
+              - { label: "标题", name: title, widget: string }
+              - { label: "描述", name: description, widget: text }
+          - label: "客户选择我们的理由"
             name: capabilities
             widget: object
             fields:
-              - { label: "Eyebrow", name: eyebrow, widget: string }
-              - { label: "Heading", name: title, widget: string }
-              - { label: "Description", name: description, widget: text }
-              - label: "Items"
+              - { label: "眉题", name: eyebrow, widget: string }
+              - { label: "标题", name: title, widget: string }
+              - { label: "描述", name: description, widget: text }
+              - label: "条目"
                 name: items
                 widget: list
                 fields:
-                  - { label: "Icon", name: icon, widget: select, options: [shield, flask, box, search, doc, truck, eye, people, layers, spark] }
-                  - { label: "Title", name: title, widget: string }
-                  - { label: "Text", name: text, widget: text }
-          - label: "Quality section"
+                  - { label: "图标", name: icon, widget: select, options: [shield, flask, box, search, doc, truck, eye, people, layers, spark] }
+                  - { label: "标题", name: title, widget: string }
+                  - { label: "正文", name: text, widget: text }
+          - label: "质量区"
             name: quality
             widget: object
             fields:
-              - { label: "Eyebrow", name: eyebrow, widget: string }
-              - { label: "Heading", name: title, widget: string }
-              - { label: "Lead paragraph", name: lead, widget: text }
-              - label: "Bullet points"
+              - { label: "眉题", name: eyebrow, widget: string }
+              - { label: "标题", name: title, widget: string }
+              - { label: "引导段落", name: lead, widget: text }
+              - label: "要点列表"
                 name: points
                 widget: list
-                field: { label: Point, name: point, widget: string }
-          - label: "Certifications"
+                field: { label: "要点", name: point, widget: string }
+          - label: "认证"
             name: certifications
             widget: object
             fields:
-              - { label: "Eyebrow", name: eyebrow, widget: string }
-              - { label: "Heading", name: title, widget: string }
-              - { label: "Description", name: description, widget: text }
-              - label: "Items"
+              - { label: "眉题", name: eyebrow, widget: string }
+              - { label: "标题", name: title, widget: string }
+              - { label: "描述", name: description, widget: text }
+              - label: "条目"
                 name: items
                 widget: list
                 fields:
-                  - { label: "Badge text", name: badge, widget: string, hint: "Short, e.g. CE" }
-                  - { label: "Title", name: title, widget: string }
-                  - { label: "Text", name: text, widget: text }
-          - label: "Process"
+                  - { label: "徽标文字", name: badge, widget: string, hint: "简短，例如 CE" }
+                  - { label: "标题", name: title, widget: string }
+                  - { label: "正文", name: text, widget: text }
+          - label: "流程"
             name: process
             widget: object
             fields:
-              - { label: "Eyebrow", name: eyebrow, widget: string }
-              - { label: "Heading", name: title, widget: string }
-              - { label: "Description", name: description, widget: text }
-              - label: "Steps"
+              - { label: "眉题", name: eyebrow, widget: string }
+              - { label: "标题", name: title, widget: string }
+              - { label: "描述", name: description, widget: text }
+              - label: "步骤"
                 name: steps
                 widget: list
                 fields:
-                  - { label: "Step number", name: num, widget: string }
-                  - { label: "Title", name: title, widget: string }
-                  - { label: "Text", name: text, widget: text }
-          - label: "Blog section"
+                  - { label: "步骤编号", name: num, widget: string }
+                  - { label: "标题", name: title, widget: string }
+                  - { label: "正文", name: text, widget: text }
+          - label: "博客区"
             name: blog_section
             widget: object
             fields:
-              - { label: "Eyebrow", name: eyebrow, widget: string }
-              - { label: "Heading", name: title, widget: string }
-              - { label: "Description", name: description, widget: text }
-          - label: "Closing call to action"
+              - { label: "眉题", name: eyebrow, widget: string }
+              - { label: "标题", name: title, widget: string }
+              - { label: "描述", name: description, widget: text }
+          - label: "结尾行动号召"
             name: cta
             widget: object
             fields:
-              - { label: "Heading", name: title, widget: string }
-              - { label: "Description", name: description, widget: text }
-              - { label: "Primary button", name: primary, widget: string }
-              - { label: "Secondary button", name: secondary, widget: string }
+              - { label: "标题", name: title, widget: string }
+              - { label: "描述", name: description, widget: text }
+              - { label: "主按钮", name: primary, widget: string }
+              - { label: "次按钮", name: secondary, widget: string }
 
   # ---------------- FAQ ----------------
   - name: faq
-    label: "FAQ"
+    label: "常见问题"
     files:
       - name: faq
-        label: "Frequently asked questions"
+        label: "常见问题"
         file: content/faq.yml
         fields:
-          - label: "Questions"
+          - label: "问题列表"
             name: items
             widget: list
             fields:
-              - { label: "Question", name: q, widget: string }
-              - { label: "Answer", name: a, widget: text }
+              - { label: "问题", name: q, widget: string }
+              - { label: "答案", name: a, widget: text }
 
   # ---------------- Pages ----------------
   - name: pages
-    label: "Pages"
+    label: "页面"
     files:
       - name: quality
-        label: "Quality & Compliance"
+        label: "质量与合规"
         file: content/pages/quality.md
         fields:
-          - { label: "Page title", name: title, widget: string }
-          - { label: "URL slug", name: slug, widget: string }
-          - { label: "SEO title", name: seo_title, widget: string }
-          - { label: "SEO description", name: seo_description, widget: text }
-          - { label: "Banner heading", name: hero_title, widget: string }
-          - { label: "Banner description", name: hero_description, widget: text }
-          - { label: "Page body", name: body, widget: markdown }
+          - { label: "页面标题", name: title, widget: string }
+          - { label: "URL 别名", name: slug, widget: string }
+          - { label: "SEO 标题", name: seo_title, widget: string }
+          - { label: "SEO 描述", name: seo_description, widget: text }
+          - { label: "横幅标题", name: hero_title, widget: string }
+          - { label: "横幅描述", name: hero_description, widget: text }
+          - { label: "页面正文", name: body, widget: markdown }
       - name: privacy
-        label: "Privacy Policy"
+        label: "隐私政策"
         file: content/pages/privacy.md
         fields:
-          - { label: "Page title", name: title, widget: string }
-          - { label: "URL slug", name: slug, widget: string }
-          - { label: "Banner note", name: hero_description, widget: string }
-          - { label: "SEO title", name: seo_title, widget: string }
-          - { label: "SEO description", name: seo_description, widget: text }
-          - { label: "Page body", name: body, widget: markdown }
+          - { label: "页面标题", name: title, widget: string }
+          - { label: "URL 别名", name: slug, widget: string }
+          - { label: "横幅说明", name: hero_description, widget: string }
+          - { label: "SEO 标题", name: seo_title, widget: string }
+          - { label: "SEO 描述", name: seo_description, widget: text }
+          - { label: "页面正文", name: body, widget: markdown }
       - name: terms
-        label: "Terms of Use"
+        label: "使用条款"
         file: content/pages/terms.md
         fields:
-          - { label: "Page title", name: title, widget: string }
-          - { label: "URL slug", name: slug, widget: string }
-          - { label: "Banner note", name: hero_description, widget: string }
-          - { label: "SEO title", name: seo_title, widget: string }
-          - { label: "SEO description", name: seo_description, widget: text }
-          - { label: "Page body", name: body, widget: markdown }
+          - { label: "页面标题", name: title, widget: string }
+          - { label: "URL 别名", name: slug, widget: string }
+          - { label: "横幅说明", name: hero_description, widget: string }
+          - { label: "SEO 标题", name: seo_title, widget: string }
+          - { label: "SEO 描述", name: seo_description, widget: text }
+          - { label: "页面正文", name: body, widget: markdown }
