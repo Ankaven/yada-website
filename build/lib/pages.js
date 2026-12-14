@@ -352,7 +352,12 @@ function productDetail(ctx, product) {
     description: d.seo_description || d.summary,
     image: [base + '/assets/img/' + d.image],
     brand: { '@type': 'Brand', name: site.brand },
-    manufacturer: { '@id': base + '/#organization' },
+        manufacturer: {
+      '@type': 'Organization',
+      '@id': base + '/#organization',
+      name: ctx.company.legal_name,
+      url: base + '/'
+    },
     url: base + '/products/' + d.slug + '.html'
   };
 
@@ -508,7 +513,12 @@ function quality(ctx) {
     name: d.title,
     url: site.url.replace(/\/$/, '') + '/quality.html',
     description: d.seo_description,
-    about: { '@id': site.url.replace(/\/$/, '') + '/#organization' }
+        about: {
+      '@type': 'Organization',
+      '@id': site.url.replace(/\/$/, '') + '/#organization',
+      name: ctx.company.legal_name,
+      url: site.url.replace(/\/$/, '') + '/'
+        }
   };
 
   return (
