@@ -65,6 +65,11 @@ function translateString(text, dict, stats) {
   const trimmed = raw.trim();
   if (!trimmed) return raw;
 
+  // Language names in the switcher and the "🌐 Lang" button label must stay
+  // as they are — never translated.
+  if (/^(English|Русский|Español|Français|Deutsch|العربية|日本語|ไทย|한국어)$/.test(trimmed)) return raw;
+  if (/^🌐 /.test(trimmed)) return raw;
+
   // Preserve leading/trailing whitespace so the HTML stays well-formed.
   const lead = raw.slice(0, raw.indexOf(trimmed));
   const tail = raw.slice(raw.indexOf(trimmed) + trimmed.length);
