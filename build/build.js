@@ -20,7 +20,28 @@ const ASSETS = path.join(ROOT, 'assets');
 /* ---------- helpers ---------- */
 
 function rmrf(target) {
-  if (fs.existsSync(target)) fs.rmSync(target, { recursive: true, force: true });
+  if (!fs.existsSync(target)) return;
+  try {
+    fs.rmSync(target, { recursive: true, force: true });
+    return;
+  } catch (e) {
+    // On Windows the dist folder (or a file in it) can be held open by an
+    // editor / preview panel; deleting the folder itself then fails with
+    // "Some operations were aborted". Fall back to emptying it in place.
+  }
+  try {
+    for (const entry of fs.readdirSync(target, { withFileTypes: true })) {
+      const p = path.join(target, entry.name);
+      if (entry.isDirectory()) {
+        rmrf(p);
+        try { fs.rmdirSync(p); } catch (e2) { /* already gone or locked */ }
+      } else {
+        try { fs.unlinkSync(p); } catch (e2) { /* locked file, overwrite later */ }
+      }
+    }
+  } catch (e) {
+    // best effort — subsequent writes will overwrite files anyway
+  }
 }
 
 function write(rel, content) {

@@ -545,7 +545,7 @@ function about(ctx) {
     '  ' + L.pageHero({
       crumbs: [{ label: 'Home', href: 'index.html' }, { label: 'About' }],
       title: 'Built by someone who spent years looking at patients\' teeth',
-      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + '. We were founded in ' + ctx.company.founded + ' in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth, not just the box.'
+      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + '. We were founded in ' + ctx.company.founded + ' in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.'
     }) +
     '\n  <section class="section">\n' +
     '    <div class="container split">\n' +

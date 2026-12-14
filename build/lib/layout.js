@@ -53,6 +53,21 @@ function brandBlock(site, prefix, footer) {
   );
 }
 
+/** Cache-busting query for the stylesheet, derived from its mtime. */
+let _cssVersion = null;
+function cssVersion() {
+  if (_cssVersion !== null) return _cssVersion;
+  try {
+    const fs = require('fs');
+    const path = require('path');
+    const p = path.resolve(__dirname, '..', '..', 'assets', 'css', 'style.css');
+    _cssVersion = String(fs.statSync(p).mtimeMs).slice(0, 13);
+  } catch (e) {
+    _cssVersion = '';
+  }
+  return _cssVersion;
+}
+
 /** Document head. `depth` = 0 for root pages, 1 for /blog/ and /products/ subfolders. */
 function head(opts) {
   const site = opts.site;
@@ -98,7 +113,7 @@ function head(opts) {
     '<meta name="twitter:title" content="' + esc(opts.ogTitle || opts.title) + '">\n' +
     '<meta name="twitter:description" content="' + esc(opts.description) + '">\n' +
     '<meta name="twitter:image" content="' + esc(ogImage) + '">\n\n' +
-    '<link rel="stylesheet" href="' + prefix + 'assets/css/style.css">\n\n' +
+    '<link rel="stylesheet" href="' + prefix + 'assets/css/style.css?v=' + cssVersion() + '">\n\n' +
     jsonLd + '\n' +
     '</head>\n'
   );
@@ -215,7 +230,7 @@ function footer(ctx, depth) {
     '    <button class="btn btn--outline btn--sm" type="button" data-cookie-choice="essential">Essential only</button>\n' +
     '  </div>\n' +
     '</div>\n\n' +
-    '<script src="' + prefix + 'assets/js/main.js" defer></script>\n' +
+    '<script src="' + prefix + 'assets/js/main.js?v=' + cssVersion() + '" defer></script>\n' +
     '</body>\n</html>\n'
   );
 }
