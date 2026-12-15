@@ -178,8 +178,98 @@ function robotsTxt(ctx) {
     // deprecated it for HTTPS sites, and www/non-www is already handled by
     // the 301 plus the canonical tag.)
     'Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid\n\n' +
-    'Sitemap: ' + base + '/sitemap.xml\n'
+    'Sitemap: ' + base + '/sitemap.xml\n' +
+    '\n# AI crawlers: a plain-markdown map of this site is at /llms.txt\n'
   );
+}
+
+/**
+ * llms.txt — a plain-markdown map of the site for AI crawlers and answer
+ * engines (llmstxt.org). Built from the same content collections as the
+ * pages, so the facts can never drift from what the site says.
+ */
+function llmsTxt(ctx) {
+  const base = ctx.site.url.replace(/\/$/, '');
+  const c = ctx.company;
+  const lines = [];
+
+  lines.push('# ' + ctx.site.brand_full);
+  lines.push('');
+  lines.push('> ' + ctx.company.schema_description);
+  lines.push('');
+  lines.push(
+    c.legal_name +
+      ' (brand: ' +
+      ctx.site.brand +
+      ') is a B2B oral care manufacturer and supplier in ' +
+      c.city +
+      ', ' +
+      c.country +
+      ', founded in ' +
+      c.founded +
+      '. It makes private label / OEM / ODM oral care products and its own YADA brand range for retail brands, distributors and dental clinics worldwide.'
+  );
+  lines.push('');
+  lines.push('## Key facts');
+  lines.push('');
+  lines.push('- Legal name: ' + c.legal_name);
+  lines.push('- Brand: ' + ctx.site.brand + ' (YADA Oral Care)');
+  lines.push('- Founded: ' + c.founded + ', ' + c.city + ', ' + c.country);
+  lines.push('- Business model: private label, OEM/ODM and own-brand wholesale (B2B only)');
+  lines.push('- Products: ' + ctx.products.map((p) => p.data.title).join(', '));
+  lines.push('- Compliance documentation: CE and RoHS documentation and test reports, available on request');
+  lines.push('- Shipping terms: EXW, FOB, CIF and door-to-door');
+  lines.push('- Contact: ' + ctx.contact.email + ' · ' + ctx.contact.phone_office + ' (' + ctx.contact.hours + ')');
+  lines.push('- Address: ' + ctx.contact.address_full);
+  lines.push('');
+  lines.push('## Main pages');
+  lines.push('');
+  lines.push('- [Home](' + base + '/): overview, what we do, product range and manufacturing capabilities');
+  lines.push('- [Products](' + base + '/products): all product categories with specifications and packaging options');
+  lines.push('- [Quality & Compliance](' + base + '/quality): four-stage quality control, CE and RoHS documentation');
+  lines.push('- [About](' + base + '/about): company background, founder and approach');
+  lines.push('- [Contact / Request a Quote](' + base + '/contact): enquiry form, sample requests and FAQ');
+  lines.push('- [Blog](' + base + '/blog): sourcing guides for importers and brand buyers');
+  lines.push('');
+
+  lines.push('## Products');
+  lines.push('');
+  ctx.products.forEach((p) => {
+    lines.push('- [' + p.data.title + '](' + base + '/products/' + p.data.slug + '): ' + (p.data.summary || '').replace(/\s+/g, ' ').trim());
+  });
+  lines.push('');
+
+  lines.push('## Blog (sourcing guides)');
+  lines.push('');
+  ctx.posts.forEach((p) => {
+    lines.push('- [' + p.data.title + '](' + base + '/blog/' + p.data.slug + '): ' + (p.data.seo_description || p.data.summary || '').replace(/\s+/g, ' ').trim());
+  });
+  lines.push('');
+
+  if (ctx.faqs && ctx.faqs.length) {
+    lines.push('## FAQ');
+    lines.push('');
+    ctx.faqs.forEach((f) => {
+      lines.push('- Q: ' + f.q);
+      lines.push('  A: ' + f.a);
+    });
+    lines.push('');
+  }
+
+  lines.push('## Languages');
+  lines.push('');
+  lines.push('This site is English at the root, with translated versions for Russian, Spanish, French, German, Arabic, Japanese, Thai and Korean.');
+  lines.push('Alternate-language versions are served under /ru/, /es/, /fr/, /de/, /ar/, /ja/, /th/ and /ko/ (for example ' + base + '/ru/products).');
+  lines.push('');
+
+  lines.push('## Optional');
+  lines.push('');
+  lines.push('- [Sitemap](' + base + '/sitemap.xml)');
+  lines.push('- [Privacy Policy](' + base + '/privacy)');
+  lines.push('- [Terms of Use](' + base + '/terms)');
+  lines.push('');
+
+  return lines.join('\n');
 }
 
 function webmanifest(ctx) {
@@ -303,6 +393,7 @@ function build() {
   // IndexNow key: Bing/Yandex/Seznam/Naver read this file at /<key>.txt to
   // trust URL submissions sent to api.indexnow.org (no account needed).
   written.push(write('mu8yehvti75d6kpy6moovoeplp5trtx0.txt', 'mu8yehvti75d6kpy6moovoeplp5trtx0'));
+  written.push(write('llms.txt', llmsTxt(ctx)));
   written.push(write('site.webmanifest', webmanifest(ctx)));
   // Pages-only files _headers / _redirects are intentionally NOT emitted:
   // the site is hosted on Cloudflare Workers, where wrangler tries to parse

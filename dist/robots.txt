@@ -6,3 +6,5 @@ Disallow: /assets/img/_originals/
 Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid
 
 Sitemap: https://www.jyyada.com/sitemap.xml
+
+# AI crawlers: a plain-markdown map of this site is at /llms.txt
