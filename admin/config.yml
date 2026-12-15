@@ -162,6 +162,12 @@ collections:
             fields:
               - { label: "Google 地图嵌入地址", name: embed_src, widget: string }
               - { label: "在 Google 地图打开的链接", name: open_url, widget: string }
+          - label: "SEO 设置"
+            name: seo
+            widget: object
+            fields:
+              - { label: "默认分享图", name: default_image, widget: string, hint: "例如 assets/img/hero.jpg" }
+              - { label: "Twitter 卡片类型", name: twitter_card, widget: string, hint: "summary_large_image 或 summary" }
 
   # ---------------- Homepage copy ----------------
   - name: home
