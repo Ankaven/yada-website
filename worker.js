@@ -20,6 +20,144 @@ const LEGACY = {
   '/products.html#clinic-consumables': '/products/clinic-consumables.html',
 };
 
+// ---------------------------------------------------------------------------
+// Enquiry form endpoint
+//
+// POST /api/enquiry  { name, company, email, country, product, volume, message }
+// The static form used to open the visitor's own mail app via mailto:, which
+// silently loses enquiries from people without a configured mail client (web
+// Gmail, many phones). The Worker now accepts the submission and sends it to
+// the sales inbox through Resend.
+//
+// Secrets (Cloudflare dashboard -> Workers & Pages -> yada-website -> Settings
+// -> Variables and Secrets):
+//   RESEND_API_KEY   re_xxx  (Resend API key, "Sending access")
+//   ENQUIRY_TO       optional, defaults to wendy@jyyada.com
+//   ENQUIRY_FROM     optional, defaults to "YADA Website <website@jyyada.com>"
+//                     (must be on a domain verified in Resend)
+// ---------------------------------------------------------------------------
+const ENQUIRY_TO_DEFAULT = 'wendy@jyyada.com';
+const ENQUIRY_FROM_DEFAULT = 'YADA Website <website@jyyada.com>';
+
+function jsonResponse(body, status) {
+  return new Response(JSON.stringify(body), {
+    status: status || 200,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store',
+    },
+  });
+}
+
+function escapeHtml(s) {
+  return String(s == null ? '' : s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+async function handleEnquiry(request, env) {
+  if (request.method !== 'POST') {
+    return jsonResponse({ ok: false, error: 'method not allowed' }, 405);
+  }
+
+  let data;
+  try {
+    data = await request.json();
+  } catch (e) {
+    return jsonResponse({ ok: false, error: 'invalid json' }, 400);
+  }
+
+  const clean = (v, max) => String(v == null ? '' : v).trim().slice(0, max || 500);
+  const name = clean(data.name, 120);
+  const company = clean(data.company, 160);
+  const email = clean(data.email, 200);
+  const country = clean(data.country, 120);
+  const product = clean(data.product, 160);
+  const volume = clean(data.volume, 120);
+  const message = clean(data.message, 5000);
+
+  // Same rules as the browser-side validators.
+  if (name.length < 2 || company.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || message.length < 10) {
+    return jsonResponse({ ok: false, error: 'missing or invalid fields' }, 400);
+  }
+
+  // Simple honeypot: bots fill every field.
+  if (clean(data.website, 200)) {
+    return jsonResponse({ ok: true });
+  }
+
+  const apiKey = env && env.RESEND_API_KEY;
+  if (!apiKey) {
+    return jsonResponse({ ok: false, error: 'email service not configured' }, 503);
+  }
+
+  const to = (env && env.ENQUIRY_TO) || ENQUIRY_TO_DEFAULT;
+  const from = (env && env.ENQUIRY_FROM) || ENQUIRY_FROM_DEFAULT;
+
+  const rows = [
+    ['Name', name],
+    ['Company', company],
+    ['Email', email],
+    ['Country / Market', country || '-'],
+    ['Product interest', product || '-'],
+    ['Estimated order volume', volume || '-'],
+  ];
+  const html =
+    '<h2>New enquiry from jyyada.com</h2>' +
+    '<table cellpadding="6" style="border-collapse:collapse;font-family:Arial,sans-serif;font-size:14px">' +
+    rows
+      .map(
+        (r) =>
+          '<tr><td style="border:1px solid #ddd;background:#f7f7f7;font-weight:bold">' +
+          escapeHtml(r[0]) +
+          '</td><td style="border:1px solid #ddd">' +
+          escapeHtml(r[1]) +
+          '</td></tr>'
+      )
+      .join('') +
+    '</table>' +
+    '<p style="font-family:Arial,sans-serif;font-size:14px"><strong>Message:</strong><br>' +
+    escapeHtml(message).replace(/\r?\n/g, '<br>') +
+    '</p>';
+
+  const text =
+    rows.map((r) => r[0] + ': ' + r[1]).join('\n') + '\n\nMessage:\n' + message;
+
+  const subject = 'Website enquiry — ' + company + ' (' + name + ')';
+
+  try {
+    const res = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {
+        Authorization: 'Bearer ' + apiKey,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        from: from,
+        to: [to],
+        reply_to: email,
+        subject: subject,
+        text: text,
+        html: html,
+      }),
+    });
+
+    if (!res.ok) {
+      let detail = '';
+      try {
+        detail = await res.text();
+      } catch (e) { /* ignore */ }
+      return jsonResponse({ ok: false, error: 'email provider error', detail: detail.slice(0, 300) }, 502);
+    }
+
+    return jsonResponse({ ok: true });
+  } catch (e) {
+    return jsonResponse({ ok: false, error: 'network error' }, 502);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -28,6 +166,11 @@ export default {
     if (url.hostname === 'jyyada.com') {
       url.hostname = 'www.jyyada.com';
       return Response.redirect(url.toString(), 301);
+    }
+
+    // Enquiry form submission (handled before the static assets).
+    if (url.pathname === '/api/enquiry') {
+      return handleEnquiry(request, env);
     }
 
     // Browsers never send the URL fragment to the server, so legacy #anchors

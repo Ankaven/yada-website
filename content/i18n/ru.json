@@ -406,7 +406,6 @@
   "What are you looking for?": "Что вы ищете?",
   "Send enquiry": "Отправить запрос",
   "Email directly instead": "Вместо этого напишите прямо по электронной почте",
-  "Submitting opens your email client with the details pre-filled, addressed to": "После нажатия кнопки «Отправить» откроется ваш почтовый клиент с предварительно заполненными данными, адресованными",
   ". We never share your details with third parties — see our": ". Мы никогда не передаем ваши данные третьим лицам — см. нашу",
   "Location": "Местоположение",
   "Find us in Shenzhen": "Найдите нас в Шэньчжэне",
@@ -863,5 +862,6 @@
   "These Terms and any dispute arising out of or in connection with them are governed by the laws of the People&#39;s Republic of China, without regard to conflict-of-law rules. The courts of Shenzhen, Guangdong Province, China have exclusive jurisdiction, unless mandatory consumer protection law in your country provides otherwise.": "Настоящие Условия, а также любые споры, возникающие из них или в связи с ними, регулируются законодательством Китайской Народной Республики без учета норм коллизионного права. Исключительную юрисдикцию имеют суды города Шэньчжэня, провинции Гуандун, Китай, если иное не предусмотрено императивными нормами законодательства о защите прав потребителей вашей страны.",
   "13. Contact": "13. Контакты",
   "Questions about these Terms can be sent to:": "Вопросы по поводу настоящих Условий можно направлять по адресу:",
-  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA — это бренд средств по уходу за полостью рта компании Shenzhen JiaYu Medical Technology Co., Ltd. Наша компания была основана в 2023 году в Шэньчжэне, и в основе ее создания лежало простое убеждение: продукты, которыми люди пользуются каждый день, должны разрабатываться теми, кто понимает, что такое ротовая полость"
+  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA — это бренд средств по уходу за полостью рта компании Shenzhen JiaYu Medical Technology Co., Ltd. Наша компания была основана в 2023 году в Шэньчжэне, и в основе ее создания лежало простое убеждение: продукты, которыми люди пользуются каждый день, должны разрабатываться теми, кто понимает, что такое ротовая полость",
+  "Your enquiry goes straight to": "Ваш запрос будет отправлен напрямую на"
 }

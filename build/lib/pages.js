@@ -954,7 +954,8 @@ function contact(ctx) {
     '            <button class="btn btn--primary" type="submit">Send enquiry</button>\n' +
     '            <a class="btn btn--outline" href="mailto:' + esc(c.email) + '">Email directly instead</a>\n' +
     '          </div>\n\n' +
-    '          <p class="form-note">Submitting opens your email client with the details pre-filled, addressed to <strong>' + esc(c.email) + '</strong>. We never share your details with third parties — see our <a href="privacy.html">Privacy Policy</a>.</p>\n' +
+    '          <div style="display:none" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>\n\n' +
+    '          <p class="form-note">Your enquiry goes straight to <strong>' + esc(c.email) + '</strong> and we reply within one business day. We never share your details with third parties — see our <a href="privacy.html">Privacy Policy</a>.</p>\n' +
     '          <div class="form-status" data-form-status role="status" aria-live="polite"></div>\n' +
     '        </form>\n' +
     '      </div>\n' +

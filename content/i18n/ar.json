@@ -401,7 +401,6 @@
   "What are you looking for?": "ما الذي تبحث عنه؟",
   "Send enquiry": "إرسال استفسار",
   "Email directly instead": "أرسل بريدًا إلكترونيًّا مباشرةً بدلاً من ذلك",
-  "Submitting opens your email client with the details pre-filled, addressed to": "يؤدي النقر على «إرسال» إلى فتح برنامج البريد الإلكتروني الخاص بك مع ملء التفاصيل مسبقًا، موجهة إلى",
   ". We never share your details with third parties — see our": ". لا نشارك بياناتك أبدًا مع أطراف ثالثة — انظر",
   "Location": "الموقع",
   "Find us in Shenzhen": "تجدونا في شينزين",
@@ -860,5 +859,6 @@
   "These Terms and any dispute arising out of or in connection with them are governed by the laws of the People&#39;s Republic of China, without regard to conflict-of-law rules. The courts of Shenzhen, Guangdong Province, China have exclusive jurisdiction, unless mandatory consumer protection law in your country provides otherwise.": "تخضع هذه الشروط وأي نزاع ينشأ عنها أو يتعلق بها لقوانين جمهورية الصين الشعبية، دون مراعاة قواعد تنازع القوانين. وتتمتع محاكم شينزين، بمقاطعة قوانغدونغ، الصين، بالاختصاص القضائي الحصري، ما لم ينص قانون حماية المستهلك الإلزامي في بلدك على خلاف ذلك.",
   "13. Contact": "13. الاتصال",
   "Questions about these Terms can be sent to:": "يمكن إرسال أي أسئلة بشأن هذه الشروط إلى:",
-  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA هي العلامة التجارية للعناية بالفم التابعة لشركة شينزين جيايو للتكنولوجيا الطبية المحدودة. تأسست شركتنا في عام 2023 في شينزين انطلاقًا من قناعة بسيطة: إن المنتجات التي يستخدمها الناس يوميًا يجب أن يصممها أشخاص يفهمون طبيعة الفم، وليس مجرد تصميم العبوة."
+  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA هي العلامة التجارية للعناية بالفم التابعة لشركة شينزين جيايو للتكنولوجيا الطبية المحدودة. تأسست شركتنا في عام 2023 في شينزين انطلاقًا من قناعة بسيطة: إن المنتجات التي يستخدمها الناس يوميًا يجب أن يصممها أشخاص يفهمون طبيعة الفم، وليس مجرد تصميم العبوة.",
+  "Your enquiry goes straight to": "يُرسَل استفسارك مباشرةً إلى"
 }

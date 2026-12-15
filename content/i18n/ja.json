@@ -401,7 +401,6 @@
   "What are you looking for?": "何をお探しですか？",
   "Send enquiry": "お問い合わせを送信する",
   "Email directly instead": "その代わりに、直接メールを送ってください",
-  "Submitting opens your email client with the details pre-filled, addressed to": "送信すると、詳細が事前に入力された状態でメールクライアントが開き、宛先には",
   ". We never share your details with third parties — see our": ". 当社はお客様の個人情報を第三者に提供することは一切ありません。詳しくは当社の",
   "Location": "場所",
   "Find us in Shenzhen": "深センでの当社所在地",
@@ -860,5 +859,6 @@
   "These Terms and any dispute arising out of or in connection with them are governed by the laws of the People&#39;s Republic of China, without regard to conflict-of-law rules. The courts of Shenzhen, Guangdong Province, China have exclusive jurisdiction, unless mandatory consumer protection law in your country provides otherwise.": "本規約および本規約に起因または関連して生じるいかなる紛争についても、法の抵触に関する規定にかかわらず、中華人民共和国の法律に準拠するものとします。お客様の国における強制的な消費者保護法に別段の定めがある場合を除き、中国広東省深セン市の裁判所が専属管轄権を有するものとします。",
   "13. Contact": "13. お問い合わせ",
   "Questions about these Terms can be sent to:": "本利用規約に関するご質問は、以下の宛先までお送りください：",
-  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADAは、深セン嘉裕医療技術有限公司が展開するオーラルケアブランドです。当社は2023年に深センで設立されました。その設立の背景には、「人々が毎日使う製品は、口の中を深く理解している人々によってデザインされるべきだ」というシンプルな信念がありました。"
+  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADAは、深セン嘉裕医療技術有限公司が展開するオーラルケアブランドです。当社は2023年に深センで設立されました。その設立の背景には、「人々が毎日使う製品は、口の中を深く理解している人々によってデザインされるべきだ」というシンプルな信念がありました。",
+  "Your enquiry goes straight to": "お問い合わせは直接以下に送信されます："
 }

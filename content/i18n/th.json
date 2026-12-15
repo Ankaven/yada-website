@@ -401,7 +401,6 @@
   "What are you looking for?": "คุณกำลังหาอะไรอยู่ครับ?",
   "Send enquiry": "ส่งคำสอบถาม",
   "Email directly instead": "ส่งอีเมลโดยตรงแทน",
-  "Submitting opens your email client with the details pre-filled, addressed to": "เมื่อคลิก \"ส่ง\" โปรแกรมอีเมลของคุณจะเปิดขึ้นโดยมีข้อมูลถูกกรอกไว้ล่วงหน้า และส่งถึง",
   ". We never share your details with third parties — see our": ". เราไม่เคยแบ่งปันข้อมูลส่วนตัวของคุณกับฝ่ายที่สาม — ดูนโยบายของเรา",
   "Location": "สถานที่",
   "Find us in Shenzhen": "มาพบเราที่เมืองเซินเจิ้น",
@@ -860,5 +859,6 @@
   "These Terms and any dispute arising out of or in connection with them are governed by the laws of the People&#39;s Republic of China, without regard to conflict-of-law rules. The courts of Shenzhen, Guangdong Province, China have exclusive jurisdiction, unless mandatory consumer protection law in your country provides otherwise.": "ข้อกำหนดเหล่า���ี้และข้อพิพาทใด ๆ ที่เกิดขึ้นจากหรือเกี่ยวข้องกับข้อกำหนดดังกล่าว จะอยู่ภายใต้การบังคับใช้ของกฎหมายแห่งสาธารณรัฐประชาชนจีน โดยไม่คำนึงถึงหลักการขัดกันของกฎหมาย ศาลในเมืองเซินเจิ้น จังหวัดกวางตุ้ง ประเทศจีน มีอำนาจพิจารณาคดีแต่เพียงผู้เดียว เว้นแต่กฎหมายคุ้มครองผู้บริโภคที่บังคับใช้ในประเทศของท่านจะกำหนดไว้เป็นอย่างอื่น",
   "13. Contact": "13. ติดต่อ",
   "Questions about these Terms can be sent to:": "หากมีคำถามเกี่ยวกับเงื่อนไขเหล่านี้ สามารถส่งมาได้ที่:",
-  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA เป็นแบรนด์ผลิตภัณฑ์ดูแลช่องปากของบริษัท Shenzhen JiaYu Medical Technology Co., Ltd. บริษัทของเราได้รับการก่อตั้งขึ้นในปี 2023 ที่เมืองเซินเจิ้น ด้วยความเชื่อมั่นที่เรียบง่ายว่า: ผลิตภัณฑ์ที่ผู้คนใช้ทุกวันควรได้รับการออกแบบโดยผู้ที่เข้าใจช่องปากอย่างแท้จริง ไม่ใช่เพียงแต่บรรจุภัณฑ์เท่านั้น"
+  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA เป็นแบรนด์ผลิตภัณฑ์ดูแลช่องปากของบริษัท Shenzhen JiaYu Medical Technology Co., Ltd. บริษัทของเราได้รับการก่อตั้งขึ้นในปี 2023 ที่เมืองเซินเจิ้น ด้วยความเชื่อมั่นที่เรียบง่ายว่า: ผลิตภัณฑ์ที่ผู้คนใช้ทุกวันควรได้รับการออกแบบโดยผู้ที่เข้าใจช่องปากอย่างแท้จริง ไม่ใช่เพียงแต่บรรจุภัณฑ์เท่านั้น",
+  "Your enquiry goes straight to": "คำถามของคุณจะถูกส่งตรงไปที่"
 }

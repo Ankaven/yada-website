@@ -401,7 +401,6 @@
   "What are you looking for?": "Was suchst du?",
   "Send enquiry": "Anfrage senden",
   "Email directly instead": "Schreiben Sie stattdessen direkt eine E-Mail",
-  "Submitting opens your email client with the details pre-filled, addressed to": "Durch das Absenden wird Ihr E-Mail-Programm geöffnet, wobei die Angaben bereits ausgefüllt sind und die E-Mail an folgende Adresse gesendet wird:",
   ". We never share your details with third parties — see our": ". Wir geben Ihre Daten niemals an Dritte weiter – siehe unsere",
   "Location": "Standort",
   "Find us in Shenzhen": "So finden Sie uns in Shenzhen",
@@ -860,5 +859,6 @@
   "These Terms and any dispute arising out of or in connection with them are governed by the laws of the People&#39;s Republic of China, without regard to conflict-of-law rules. The courts of Shenzhen, Guangdong Province, China have exclusive jurisdiction, unless mandatory consumer protection law in your country provides otherwise.": "Diese Bedingungen sowie alle Streitigkeiten, die sich aus ihnen oder im Zusammenhang mit ihnen ergeben, unterliegen dem Recht der Volksrepublik China unter Ausschluss der Kollisionsnormen. Die Gerichte in Shenzhen, Provinz Guangdong, China, sind ausschließlich zuständig, sofern das zwingende Verbraucherschutzrecht Ihres Landes nichts anderes vorsieht.",
   "13. Contact": "13. Kontakt",
   "Questions about these Terms can be sent to:": "Fragen zu diesen Nutzungsbedingungen können an folgende Adresse gerichtet werden:",
-  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA ist die Mundpflege-Marke der Shenzhen JiaYu Medical Technology Co., Ltd. Wir wurden 2023 in Shenzhen mit einer einfachen Überzeugung gegründet: Produkte, die Menschen täglich verwenden, sollten von Menschen entwickelt werden, die sich mit dem Mund auskennen – und nicht nur mit der Verpackung."
+  "YADA is the oral care brand of Shenzhen JiaYu Medical Technology Co., Ltd.. We were founded in 2023 in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.": "YADA ist die Mundpflege-Marke der Shenzhen JiaYu Medical Technology Co., Ltd. Wir wurden 2023 in Shenzhen mit einer einfachen Überzeugung gegründet: Produkte, die Menschen täglich verwenden, sollten von Menschen entwickelt werden, die sich mit dem Mund auskennen – und nicht nur mit der Verpackung.",
+  "Your enquiry goes straight to": "Ihre Anfrage wird direkt gesendet an"
 }

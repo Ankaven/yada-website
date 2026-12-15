@@ -127,6 +127,8 @@
       }
 
       var get = function (n) { return (form.elements[n] && form.elements[n].value || '').trim(); };
+
+      // Build the mailto: fallback first — used when the API is unreachable.
       var lines = [
         'Name: ' + get('name'),
         'Company: ' + get('company'),
@@ -138,18 +140,57 @@
         'Enquiry:',
         get('message')
       ];
-
       var subject = 'Enquiry from ' + (get('company') || get('name')) + ' — YADA Oral Care';
       var href = 'mailto:wendy@jyyada.com?subject=' + encodeURIComponent(subject) +
         '&body=' + encodeURIComponent(lines.join('\r\n'));
 
+      var payload = {
+        name: get('name'),
+        company: get('company'),
+        email: get('email'),
+        country: get('country'),
+        product: get('product'),
+        volume: get('volume'),
+        message: get('message'),
+        website: get('website') // honeypot, must stay empty
+      };
+
+      var submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) submitBtn.disabled = true;
       if (status) {
-        status.className = 'form-status is-ok';
-        status.textContent = 'Your email client is opening with the enquiry pre-filled. If nothing happens, please email wendy@jyyada.com directly.';
+        status.className = 'form-status';
+        status.textContent = 'Sending your enquiry…';
       }
 
-      window.location.href = href;
-      form.reset();
+      fetch('/api/enquiry', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+        .then(function (data) {
+          if (data && data.ok) {
+            if (status) {
+              status.className = 'form-status is-ok';
+              status.textContent = 'Thank you — your enquiry has been sent. We usually reply within one business day.';
+            }
+            form.reset();
+          } else {
+            throw new Error('api');
+          }
+        })
+        .catch(function () {
+          // API unreachable or provider error — fall back to the mail client.
+          if (status) {
+            status.className = 'form-status is-ok';
+            status.textContent = 'Your email client is opening with the enquiry pre-filled. If nothing happens, please email wendy@jyyada.com directly.';
+          }
+          window.location.href = href;
+          form.reset();
+        })
+        .finally(function () {
+          if (submitBtn) submitBtn.disabled = false;
+        });
     });
   }
 
