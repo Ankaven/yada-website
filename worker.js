@@ -33,6 +33,15 @@ export default {
     // Browsers never send the URL fragment to the server, so legacy #anchors
     // cannot be detected server-side. Keep the map above for reference only.
 
+    // /news was never a page on this site, but Bing indexed it under the old
+    // site title. Send it to the news-like content (the blog) with a 301 so
+    // the stale URL stops 404-ing and its signals merge into /blog.
+    if (url.pathname === '/news' || url.pathname === '/news/') {
+      const target = new URL('/blog', url.origin);
+      target.search = url.search;
+      return Response.redirect(target.toString(), 301);
+    }
+
     const response = await env.ASSETS.fetch(request);
     // Clone so headers are mutable (asset responses are immutable).
     const headers = new Headers(response.headers);
