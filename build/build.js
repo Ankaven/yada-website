@@ -171,6 +171,7 @@ function robotsTxt(ctx) {
     'User-agent: *\n' +
     'Allow: /\n' +
     'Disallow: /admin/\n' +
+    'Disallow: /api/\n' +
     'Disallow: /assets/img/_originals/\n\n' +
     // Yandex-only directive, ignored by Google and Bing.
     // Clean-param stops Yandex from indexing tracking-param variants as

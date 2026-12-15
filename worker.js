@@ -57,9 +57,41 @@ function escapeHtml(s) {
     .replace(/"/g, '&quot;');
 }
 
+// Simple in-memory rate limit (per Worker isolate).
+// Blunt but effective against form-spam bots: at most 5 submissions per IP
+// per 10 minutes. Resets when the isolate restarts — fine for a B2B form.
+const RATE_LIMIT_MAX = 5;
+const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
+const rateBuckets = new Map();
+
+function isRateLimited(ip) {
+  const now = Date.now();
+  let bucket = rateBuckets.get(ip);
+  if (!bucket || now - bucket.start > RATE_LIMIT_WINDOW_MS) {
+    bucket = { start: now, count: 0 };
+    rateBuckets.set(ip, bucket);
+  }
+  bucket.count += 1;
+  if (rateBuckets.size > 5000) rateBuckets.clear(); // guard against unbounded growth
+  return bucket.count > RATE_LIMIT_MAX;
+}
+
 async function handleEnquiry(request, env) {
   if (request.method !== 'POST') {
     return jsonResponse({ ok: false, error: 'method not allowed' }, 405);
+  }
+
+  // Only accept submissions that come from our own pages
+  // (blocks random scripts posting directly from other sites).
+  const origin = request.headers.get('Origin') || '';
+  const allowedOrigin = (env && env.ENQUIRY_ORIGIN) || 'https://www.jyyada.com';
+  if (origin && origin !== allowedOrigin) {
+    return jsonResponse({ ok: false, error: 'forbidden origin' }, 403);
+  }
+
+  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  if (isRateLimited(ip)) {
+    return jsonResponse({ ok: false, error: 'too many requests' }, 429);
   }
 
   let data;
