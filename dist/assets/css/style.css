@@ -194,7 +194,7 @@ p:last-child { margin-bottom: 0; }
 .brand:hover { color: var(--ink-950); }
 .brand__logo { height: 34px; width: auto; flex: none; display: block; }
 .brand__logo-wrap { position: relative; display: inline-flex; flex: none; }
-.brand__r { position: absolute; top: -2px; right: -10px; font-size: .68rem; font-weight: 700; line-height: 1; color: var(--ink-700); }
+.brand__r { position: absolute; top: -6px; right: -14px; font-size: .86rem; font-weight: 700; line-height: 1; color: var(--ink-700); }
 .site-footer .brand__r { color: #a9b4c0; }
 .brand__divider { width: 1px; height: 26px; background: var(--line-strong); flex: none; }
 .brand__tag { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-500); font-weight: 600; line-height: 1.2; }

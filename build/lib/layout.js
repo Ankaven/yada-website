@@ -68,12 +68,22 @@ function cssVersion() {
   return _cssVersion;
 }
 
+/** Turn a build path ("about.html", "products/dental-floss.html", "index.html")
+ *  into the URL the site actually serves. Cloudflare drops the .html suffix
+ *  and 307-redirects the old form, so every SEO URL must be the clean one. */
+function cleanUrlPath(path) {
+  let p = String(path || '');
+  if (p === 'index.html') return '';
+  p = p.replace(/\.html$/, '');
+  return p;
+}
+
 /** Document head. `depth` = 0 for root pages, 1 for /blog/ and /products/ subfolders. */
 function head(opts) {
   const site = opts.site;
   const depth = opts.depth || 0;
   const prefix = depth ? '../' : '';
-  const canonical = site.url.replace(/\/$/, '') + '/' + opts.path;
+  const canonical = site.url.replace(/\/$/, '') + '/' + cleanUrlPath(opts.path);
   const ogImage = site.url.replace(/\/$/, '') + '/' + (opts.image || 'assets/img/hero.jpg');
   const jsonLd = (opts.jsonLd || [])
     .map((block) => '<script type="application/ld+json">\n' + JSON.stringify(block, null, 2) + '\n</script>')

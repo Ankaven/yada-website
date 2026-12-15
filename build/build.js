@@ -119,7 +119,10 @@ function buildSitemap(ctx, routes) {
   const urls = routes
     .filter((r) => !r.noindex)
     .map((r) => {
-      const loc = base + '/' + r.path;
+      // Cloudflare serves clean URLs and 307s *.html, so every <loc> and
+      // xhtml:link href must be the suffix-less form.
+      const clean = r.path === 'index.html' ? '' : r.path.replace(/\.html$/, '');
+      const loc = base + '/' + clean;
       // lastmod must be W3C datetime (YYYY-MM-DD). Blog posts carry a JS Date
       // (toString() -> "Wed Sep 16 2026 08:00:00 GMT+0800 ..."), which Google
       // Search Console rejects as "invalid date" — normalise every value here.
@@ -131,14 +134,13 @@ function buildSitemap(ctx, routes) {
       // the xhtml:link alternates; x-default points at English).
       let alternates = '';
       if (languages.length > 1) {
-        const cleanPath = r.path === 'index.html' ? '' : r.path;
         alternates = languages
           .map((l) => {
-            const href = base + '/' + (l.code === source ? '' : l.code + '/') + cleanPath;
+            const href = base + '/' + (l.code === source ? '' : l.code + '/') + clean;
             return '\n    <xhtml:link rel="alternate" hreflang="' + l.code + '" href="' + href + '"/>';
           })
           .join('') +
-          '\n    <xhtml:link rel="alternate" hreflang="x-default" href="' + base + '/' + cleanPath + '"/>';
+          '\n    <xhtml:link rel="alternate" hreflang="x-default" href="' + base + '/' + clean + '"/>';
       }
 
       return (
@@ -376,7 +378,7 @@ function buildLanguages(ctx) {
     // <html lang="en"> -> <html lang="ru" dir="ltr">
     out = out.replace(/<html lang="[^"]*">/, '<html lang="' + code + '" dir="' + (lang.dir || 'ltr') + '">');
 
-    const canonicalPath = pagePath === 'index.html' ? '' : pagePath;
+    const canonicalPath = pagePath === 'index.html' ? '' : pagePath.replace(/\.html$/, '');
     const canonical = siteUrl + '/' + (isSource ? '' : code + '/') + canonicalPath;
     // canonical: self-referencing per language
     out = out.replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + canonical + '">');
@@ -436,7 +438,8 @@ function buildLanguages(ctx) {
     const base = siteUrl + '/' + lang.code + '/';
     const paths = pageList.filter((p) => p !== '404.html').sort();
     const urls = paths.map((p) => {
-      const loc = base + p;
+      const clean = p === 'index.html' ? '' : p.replace(/\.html$/, '');
+      const loc = base + clean;
       return '  <url>\n    <loc>' + loc + '</loc>\n    <changefreq>monthly</changefreq>\n    <priority>' + (p === 'index.html' ? '1.0' : '0.8') + '</priority>\n  </url>';
     }).join('\n');
     const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '\n</urlset>\n';

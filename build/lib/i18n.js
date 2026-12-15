@@ -132,9 +132,11 @@ function translateHtml(html, dict, stats) {
   return out.join('');
 }
 
-/** Normalise a page path: "index.html" at any level becomes "" / "<lang>/". */
+/** Normalise a page path: "index.html" at any level becomes "" / "<lang>/",
+ *  and every other page drops its ".html" suffix because Cloudflare 307s the
+ *  old form to the clean URL. */
 function cleanPath(code, pagePath, source) {
-  const p = pagePath === 'index.html' ? '' : pagePath;
+  let p = pagePath === 'index.html' ? '' : pagePath.replace(/\.html$/, '');
   if (code === source) return p;
   return code + '/' + p;
 }
