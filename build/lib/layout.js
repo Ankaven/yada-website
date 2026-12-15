@@ -124,6 +124,18 @@ function head(opts) {
     '<meta name="twitter:description" content="' + esc(opts.description) + '">\n' +
     '<meta name="twitter:image" content="' + esc(ogImage) + '">\n\n' +
     '<link rel="stylesheet" href="' + prefix + 'assets/css/style.css?v=' + cssVersion() + '">\n\n' +
+    // Google tag (gtag.js): GA4 measurement + Google Ads conversion tracking.
+    // Skipped on noindex pages (404, admin) so they never pollute the data.
+    (opts.noindex ? '' :
+      '<!-- Google tag (gtag.js) -->\n' +
+      '<script async src="https://www.googletagmanager.com/gtag/js?id=G-0CQRVPZ954"></script>\n' +
+      '<script>\n' +
+      '  window.dataLayer = window.dataLayer || [];\n' +
+      '  function gtag(){dataLayer.push(arguments);}\n' +
+      "  gtag('js', new Date());\n" +
+      "  gtag('config', 'G-0CQRVPZ954');\n" +
+      "  gtag('config', 'AW-7098486115');\n" +
+      '</script>\n\n') +
     jsonLd + '\n' +
     '</head>\n'
   );
