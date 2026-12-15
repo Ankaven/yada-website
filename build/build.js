@@ -300,6 +300,9 @@ function build() {
   // Config files
   written.push(write('sitemap.xml', buildSitemap(ctx, routes)));
   written.push(write('robots.txt', robotsTxt(ctx)));
+  // IndexNow key: Bing/Yandex/Seznam/Naver read this file at /<key>.txt to
+  // trust URL submissions sent to api.indexnow.org (no account needed).
+  written.push(write('mu8yehvti75d6kpy6moovoeplp5trtx0.txt', 'mu8yehvti75d6kpy6moovoeplp5trtx0'));
   written.push(write('site.webmanifest', webmanifest(ctx)));
   // Pages-only files _headers / _redirects are intentionally NOT emitted:
   // the site is hosted on Cloudflare Workers, where wrangler tries to parse
