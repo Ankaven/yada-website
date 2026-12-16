@@ -1,5 +1,6 @@
 ---
 title: Mouthwash
+h1: Private Label Mouthwash — OEM Manufacturer & Wholesale
 slug: mouthwash
 order: "6"
 tag: Rinse
