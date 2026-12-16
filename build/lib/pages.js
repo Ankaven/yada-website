@@ -195,8 +195,8 @@ function home(ctx) {
     L.head({
       site: site,
       path: '',
-      title: site.brand_full + ' | Dental Floss & Whitening Strips OEM/ODM',
-      description: 'Oral care supplier for B2B buyers: dental floss, floss picks, interdental brushes, whitening strips and clinic consumables. Private label, OEM/ODM, export from Shenzhen.',
+      title: 'Private Label Dental Floss & Whitening Strips Manufacturer | YADA OEM/ODM',
+      description: 'YADA is a private label oral care manufacturer in Shenzhen: OEM dental floss, floss picks, whitening strips, toothbrushes and clinic consumables. Request a quote or samples.',
       image: 'assets/img/hero.jpg',
       jsonLd: [L.organizationLd(ctx), L.websiteLd(ctx)]
     }) +
