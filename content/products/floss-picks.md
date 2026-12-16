@@ -7,8 +7,8 @@ category: Oral care
 image: product-floss-picks.jpg
 image_alt: Dental floss picks in white and mint green
 summary: Single-line, dual-line and serrated-tail picks with ergonomic handles, in bag, box, blister or bulk packing.
-seo_title: Floss Picks — Private Label & OEM Manufacturer | YADA
-seo_description: "Private label dental floss picks from Shenzhen: single-line, dual-line and serrated-tail picks with custom handles, colours and pack counts from 30 to 200 pieces."
+seo_title: Dental Floss Picks Wholesale — Private Label OEM Supplier | YADA
+seo_description: "Wholesale dental floss picks from a Shenzhen manufacturer: single-line, dual-line and serrated-tail picks, custom handle colours, pack counts and private label packaging. Request a quote."
 intro: The fastest-growing format in many markets because it removes the technique barrier of string floss. We supply single-line and dual-line picks, with optional serrated tails that double as a food remover.
 highlights:
   - Single-line, dual-line and serrated-tail structures
