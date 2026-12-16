@@ -1,5 +1,5 @@
 ---
-title: Teeth Whitening Strips Compliance Checklist for Retail Buyers (CGMP/CE) | YADA
+title: "Teeth Whitening Strips Compliance Checklist for Retail Buyers (CGMP/CE) | YADA"
 slug: teeth-whitening-strips-compliance
 category: Compliance
 date: 2026-10-21T00:00:00.000Z
