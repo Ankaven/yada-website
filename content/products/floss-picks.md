@@ -35,7 +35,8 @@ customisation:
   - Pack count and pack format
   - Multipack and travel formats
 related_post: floss-picks-vs-string-floss
-faqs:/n  - q: "Is the handle or the floss line more important for floss picks?"
+faqs:
+  - q: "Is the handle or the floss line more important for floss picks?"
     a: "The handle. It is what the customer holds, and a flimsy or awkward handle undermines the whole product regardless of the filament."
   - q: "Do floss picks cannibalise string floss sales?"
     a: "In practice they serve different moments — picks for the bag, car and desk drawer, string floss for the habitual user at home. Ranges that carry both usually outperform ranges that carry one."
