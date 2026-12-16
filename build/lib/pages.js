@@ -362,6 +362,13 @@ function productDetail(ctx, product) {
   };
   if (d.sku) productLd.sku = d.sku;
   if (d.brand) productLd.brand.name = d.brand;
+  productLd.offers = {
+    '@type': 'Offer',
+    url: base + '/products/' + d.slug + '.html',
+    availability: 'https://schema.org/MadeToOrder',
+    priceCurrency: 'USD',
+    seller: { '@type': 'Organization', '@id': base + '/#organization', name: ctx.company.legal_name }
+  };
 
   const faqLd = (d.faqs && d.faqs.length)
     ? {
