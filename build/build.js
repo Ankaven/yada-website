@@ -180,7 +180,23 @@ function robotsTxt(ctx) {
     // the 301 plus the canonical tag.)
     'Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid\n\n' +
     'Sitemap: ' + base + '/sitemap.xml\n' +
-    '\n# AI crawlers: a plain-markdown map of this site is at /llms.txt\n'
+    '\n# AI crawlers: a plain-markdown map of this site is at /llms.txt\n' +
+    '\n# Explicit allowances for international search and AI crawlers\n' +
+    'User-agent: QwantBot\nAllow: /\n' +
+    'User-agent: coccocbot\nAllow: /\n' +
+    'User-agent: SeznamBot\nAllow: /\n' +
+    'User-agent: Yeti\nAllow: /\n' +
+    'User-agent: Daum\nAllow: /\n' +
+    'User-agent: AhrefsBot\nAllow: /\n' +
+    'User-agent: GPTBot\nAllow: /\n' +
+    'User-agent: OAI-SearchBot\nAllow: /\n' +
+    'User-agent: PerplexityBot\nAllow: /\n' +
+    'User-agent: ClaudeBot\nAllow: /\n' +
+    'User-agent: Google-Extended\nAllow: /\n' +
+    'User-agent: CCBot\nAllow: /\n' +
+    'User-agent: Applebot\nAllow: /\n' +
+    'User-agent: Bingbot\nAllow: /\n' +
+    'User-agent: YandexBot\nAllow: /\n'
   );
 }
 
