@@ -461,14 +461,14 @@ function build() {
   // Product detail pages
   ctx.products.forEach((product) => {
     written.push(write('products/' + product.data.slug + '.html', pages.productDetail(ctx, product)));
-    routes.push({ path: 'products/' + product.data.slug + '.html', priority: '0.8', changefreq: 'monthly' });
+    routes.push({ path: 'products/' + product.data.slug, priority: '0.8', changefreq: 'monthly' });
   });
 
   // Blog posts
   ctx.posts.forEach((post, i) => {
     written.push(write('blog/' + post.data.slug + '.html', pages.blogPost(ctx, post, i)));
     routes.push({
-      path: 'blog/' + post.data.slug + '.html',
+      path: 'blog/' + post.data.slug,
       priority: '0.7',
       lastmod: post.data.date,
       changefreq: 'yearly'
