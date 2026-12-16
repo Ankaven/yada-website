@@ -1,5 +1,6 @@
 ---
 title: Dental Clinic Consumables
+h1: Dental Clinic Consumables — Wholesale & OEM Supply
 slug: clinic-consumables
 order: "7"
 tag: Clinic
