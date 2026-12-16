@@ -360,6 +360,8 @@ function productDetail(ctx, product) {
     },
     url: base + '/products/' + d.slug + '.html'
   };
+  if (d.sku) productLd.sku = d.sku;
+  if (d.brand) productLd.brand.name = d.brand;
 
   const faqLd = (d.faqs && d.faqs.length)
     ? {
