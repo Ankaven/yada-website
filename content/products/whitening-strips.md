@@ -1,4 +1,5 @@
 ---
+sku: "YADA-WS-001"
 title: Teeth Whitening Strips
 h1: Teeth Whitening Strips — Private Label OEM Manufacturer
 slug: whitening-strips
