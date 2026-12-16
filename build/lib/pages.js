@@ -361,6 +361,18 @@ function productDetail(ctx, product) {
     url: base + '/products/' + d.slug + '.html'
   };
 
+  const faqLd = (d.faqs && d.faqs.length)
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: d.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a }
+        }))
+      }
+    : null;
+
   const body =
     '  ' + L.pageHero({
       crumbs: [
@@ -469,11 +481,12 @@ function productDetail(ctx, product) {
       image: 'assets/img/' + d.image,
       jsonLd: [
         productLd,
+        faqLd,
         L.breadcrumbLd(ctx, [
           { label: 'Products', href: 'products.html' },
           { label: d.title, href: 'products/' + d.slug + '.html' }
         ])
-      ]
+      ].filter(Boolean)
     }) +
     L.header(site, 'products', 1) +
     body +
