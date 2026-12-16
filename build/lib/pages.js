@@ -367,12 +367,14 @@ function productDetail(ctx, product) {
     url: base + '/products/' + d.slug + '.html',
     availability: 'https://schema.org/InStock',
     priceCurrency: 'USD',
+    price: '0.00',
+    priceValidUntil: '2027-12-31',
+    description: 'Price on request — B2B private label / OEM quotation (MOQ, specification and lead time confirmed per enquiry).',
     priceSpecification: {
       '@type': 'PriceSpecification',
-      price: '0',
+      price: '0.00',
       priceCurrency: 'USD',
-      valueAddedTaxIncluded: false,
-      description: 'Price on request — B2B private label / OEM quotation (MOQ, specification and lead time confirmed per enquiry).'
+      valueAddedTaxIncluded: false
     },
     seller: { '@type': 'Organization', '@id': base + '/#organization', name: ctx.company.legal_name }
   };
