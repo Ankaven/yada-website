@@ -33,7 +33,8 @@ customisation:
   - Private labelling on pouch and carton
   - Standing order scheduling
 related_post: ""
-faqs:/n  - q: "What matters most to a dental clinic consumables buyer?"
+faqs:
+  - q: "What matters most to a dental clinic consumables buyer?"
     a: "Consistency. A clinic that has to re-train staff or re-order a different pack size every time will switch suppliers. We build for the second and fifth order, not just the first."
   - q: "Can I put my own brand on dental clinic supplies?"
     a: "Yes. Private labelling on pouches and cartons is straightforward, and clinic groups often use it for their own patient-facing kits."
