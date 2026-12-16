@@ -1,4 +1,5 @@
 ---
+sku: "YADA-MW-001"
 title: Mouthwash
 h1: Private Label Mouthwash — OEM Manufacturer & Wholesale
 slug: mouthwash
