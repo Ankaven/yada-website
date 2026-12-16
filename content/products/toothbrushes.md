@@ -1,4 +1,5 @@
 ---
+sku: "YADA-TB-001"
 title: Toothbrushes
 h1: Private Label Toothbrushes — OEM Manufacturer
 slug: toothbrushes
