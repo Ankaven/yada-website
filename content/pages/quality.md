@@ -1,8 +1,8 @@
 ---
 title: Quality & Compliance
 slug: quality
-seo_title: Quality Control & Compliance | YADA
-seo_description: "How YADA controls quality on every oral care order: specification, material checks, in-line inspection, pre-shipment verification and batch traceability."
+seo_title: "Quality Control & Compliance — CE/RoHS Documents | YADA"
+seo_description: "How YADA controls every oral care order: specification, material checks, in-line inspection, pre-shipment verification and CE/RoHS compliance documentation."
 hero_title: Quality is a process, not a slogan
 hero_description: Oral care products go into people's mouths every day. That is why specification control and traceability sit at the centre of how we work — not at the edge of it.
 ---
