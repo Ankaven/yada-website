@@ -196,7 +196,15 @@ function robotsTxt(ctx) {
     'User-agent: CCBot\nAllow: /\n' +
     'User-agent: Applebot\nAllow: /\n' +
     'User-agent: Bingbot\nAllow: /\n' +
-    'User-agent: YandexBot\nAllow: /\n'
+    'User-agent: YandexBot\nAllow: /\n' +
+    'User-agent: BraveBot\nAllow: /\n' +
+    'User-agent: MojeekBot\nAllow: /\n' +
+    'User-agent: DuckDuckBot\nAllow: /\n' +
+    'User-agent: Yahoo! Slurp\nAllow: /\n' +
+    'User-agent: Slurp\nAllow: /\n' +
+    'User-agent: NaverBot\nAllow: /\n' +
+    'User-agent: Applebot-Extended\nAllow: /\n' +
+    'User-agent: Amazonbot\nAllow: /\n'
   );
 }
 
