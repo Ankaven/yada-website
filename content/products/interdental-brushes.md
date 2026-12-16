@@ -35,7 +35,8 @@ customisation:
   - Cap design
   - Pack configuration and sizing chart
 related_post: ""
-faqs:/n  - q: "Do I need the full interdental brush size range?"
+faqs:
+  - q: "Do I need the full interdental brush size range?"
     a: "For pharmacy and dental channels, yes — a partial range reads as incomplete. For mass retail, a curated three- or four-size range with a clear sizing chart often performs better than eight confusing sizes."
   - q: "How do customers know which interdental brush size they need?"
     a: "Colour coding plus an on-pack sizing chart. It is the single most useful thing on the pack and reduces returns."
