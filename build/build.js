@@ -236,7 +236,14 @@ function llmsTxt(ctx) {
   lines.push('## Products');
   lines.push('');
   ctx.products.forEach((p) => {
-    lines.push('- [' + p.data.title + '](' + base + '/products/' + p.data.slug + '): ' + (p.data.summary || '').replace(/\s+/g, ' ').trim());
+    lines.push('- [' + p.data.title + '](' + base + '/products/' + p.data.slug + '): ' + ((p.data.h1 || p.data.title) + ' — ' + (p.data.summary || '')).replace(/\s+/g, ' ').trim());
+  });
+  lines.push('');
+  lines.push('### Product specifications (key facts)');
+  lines.push('');
+  ctx.products.forEach((p) => {
+    const specs = (p.data.specs || []).map((sp) => sp.label + ': ' + sp.value).join('; ');
+    if (specs) lines.push('- ' + p.data.title + ' — ' + specs);
   });
   lines.push('');
 
@@ -257,6 +264,20 @@ function llmsTxt(ctx) {
     lines.push('');
   }
 
+  const prodFaqs = [];
+  ctx.products.forEach((p) => {
+    (p.data.faqs || []).forEach((f) => prodFaqs.push({ product: p.data.title, q: f.q, a: f.a }));
+  });
+  if (prodFaqs.length) {
+    lines.push('### Product FAQ');
+    lines.push('');
+    prodFaqs.forEach((f) => {
+      lines.push('- [' + f.product + '] Q: ' + f.q);
+      lines.push('  A: ' + f.a);
+    });
+    lines.push('');
+  }
+
   lines.push('## Languages');
   lines.push('');
   lines.push('This site is English at the root, with translated versions for Russian, Spanish, French, German, Arabic, Japanese, Thai and Korean.');
@@ -265,11 +286,77 @@ function llmsTxt(ctx) {
 
   lines.push('## Optional');
   lines.push('');
+  lines.push('- [Full site text for AI (llms-full.txt)](' + base + '/llms-full.txt)');
   lines.push('- [Sitemap](' + base + '/sitemap.xml)');
   lines.push('- [Privacy Policy](' + base + '/privacy)');
   lines.push('- [Terms of Use](' + base + '/terms)');
   lines.push('');
 
+  return lines.join('\n');
+}
+
+/**
+ * llms-full.txt — full plain-text bundle for AI answer engines.
+ */
+function llmsFullTxt(ctx) {
+  const base = ctx.site.url.replace(/\/$/, '');
+  const c = ctx.company;
+  const lines = [];
+  lines.push('# ' + ctx.site.brand_full + ' — full site content');
+  lines.push('');
+  lines.push('> ' + ctx.company.schema_description);
+  lines.push('');
+  lines.push('Legal name: ' + c.legal_name);
+  lines.push('Brand: ' + ctx.site.brand + ' (YADA Oral Care)');
+  lines.push('Founded: ' + c.founded + ', ' + c.city + ', ' + c.country);
+  lines.push('Business model: private label, OEM/ODM and own-brand wholesale (B2B only)');
+  lines.push('Contact: ' + ctx.contact.email + ' · ' + ctx.contact.phone_office + ' · ' + ctx.contact.phone_mobile);
+  lines.push('Address: ' + ctx.contact.address_full);
+  lines.push('Compliance documentation: CE and RoHS documentation and test reports available on request');
+  lines.push('Shipping terms: EXW, FOB, CIF and door-to-door');
+  lines.push('');
+  lines.push('## Product pages');
+  lines.push('');
+  ctx.products.forEach((p) => {
+    lines.push('### ' + p.data.title + ' — ' + (p.data.h1 || p.data.title));
+    lines.push('URL: ' + base + '/products/' + p.data.slug);
+    lines.push('Summary: ' + (p.data.summary || ''));
+    lines.push('Intro: ' + (p.data.intro || ''));
+    if (p.data.specs && p.data.specs.length) {
+      lines.push('Specifications:');
+      p.data.specs.forEach((sp) => lines.push('- ' + sp.label + ': ' + sp.value));
+    }
+    if (p.data.customisation && p.data.customisation.length) {
+      lines.push('Customisation: ' + p.data.customisation.join(', '));
+    }
+    if (p.data.highlights && p.data.highlights.length) {
+      lines.push('Highlights: ' + p.data.highlights.join(' | '));
+    }
+    if (p.data.faqs && p.data.faqs.length) {
+      lines.push('FAQ:');
+      p.data.faqs.forEach((f) => { lines.push('- Q: ' + f.q); lines.push('  A: ' + f.a); });
+    }
+    lines.push('');
+  });
+  lines.push('## Blog (sourcing guides)');
+  lines.push('');
+  ctx.posts.forEach((p) => {
+    lines.push('### ' + p.data.title);
+    lines.push('URL: ' + base + '/blog/' + p.data.slug);
+    lines.push('Description: ' + (p.data.seo_description || ''));
+    lines.push((p.body || '').replace(/\n{3,}/g, '\n\n').trim());
+    lines.push('');
+  });
+  if (ctx.faqs && ctx.faqs.length) {
+    lines.push('## General FAQ');
+    lines.push('');
+    ctx.faqs.forEach((f) => { lines.push('- Q: ' + f.q); lines.push('  A: ' + f.a); });
+    lines.push('');
+  }
+  lines.push('## Languages');
+  lines.push('');
+  lines.push('Translated versions: /ru/, /es/, /fr/, /de/, /ar/, /ja/, /th/, /ko/ — e.g. ' + base + '/ja/products. Root is English.');
+  lines.push('');
   return lines.join('\n');
 }
 
@@ -395,6 +482,7 @@ function build() {
   // trust URL submissions sent to api.indexnow.org (no account needed).
   written.push(write('mu8yehvti75d6kpy6moovoeplp5trtx0.txt', 'mu8yehvti75d6kpy6moovoeplp5trtx0'));
   written.push(write('llms.txt', llmsTxt(ctx)));
+  written.push(write('llms-full.txt', llmsFullTxt(ctx)));
   written.push(write('site.webmanifest', webmanifest(ctx)));
   // Pages-only files _headers / _redirects are intentionally NOT emitted:
   // the site is hosted on Cloudflare Workers, where wrangler tries to parse
