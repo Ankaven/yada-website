@@ -1,5 +1,6 @@
 ---
 title: Interdental Brushes
+h1: Interdental Brushes — Private Label OEM Manufacturer
 slug: interdental-brushes
 order: "3"
 tag: Interdental
