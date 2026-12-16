@@ -35,7 +35,8 @@ customisation:
   - Closure type
   - Label design and multilingual panels
 related_post: ""
-faqs:/n  - q: "Should private label mouthwash be alcohol or alcohol-free?"
+faqs:
+  - q: "Should private label mouthwash be alcohol or alcohol-free?"
     a: "Alcohol-free is the default expectation in most markets and easier to position for family and children's use. Alcohol-based formulations still have a place for a 'strong' positioning in some markets."
   - q: "What does mouthwash add to my oral care range?"
     a: "Basket value and range completeness. Mouthwash pairs naturally with floss and brushes, and three-item bundles move slower-moving inventory without discounting."
