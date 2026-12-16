@@ -1,5 +1,5 @@
 ---
-title: "From dental practice to global oral care supply: Wendy's story"
+title: Founder Story: From Dental Practice to Oral Care Supply | YADA
 slug: founder-story
 category: Founder story
 date: 2026-11-18T00:00:00.000Z
