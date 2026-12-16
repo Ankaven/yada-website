@@ -1,5 +1,5 @@
 ---
-title: OEM Oral Care Order: MOQ, Sample Time, Lead Time Explained by Stage | YADA
+title: "OEM Oral Care Order: MOQ, Sample Time, Lead Time Explained by Stage | YADA"
 slug: oem-process-moq-lead-time
 category: Process
 date: 2026-09-02T00:00:00.000Z
