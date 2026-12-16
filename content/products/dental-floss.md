@@ -37,6 +37,13 @@ customisation:
   - Spool length and cutter type
   - Pack format and artwork
 related_post: dental-floss-materials-guide
+faqs:/n  - q: "Which dental floss material should I choose for my channel?"
+    a: "Value retail and supermarket own brand usually start with waxed mint nylon — proven, cost-efficient and easy to keep consistent. Pharmacy and premium retail move to PTFE or UHMWPE for comfort, and clinic or dentist-recommended channels often ask for expanding floss."
+  - q: "Can I mix different floss materials in one shipment?"
+    a: "Yes. Most first orders combine two or three SKUs to test the market before committing to depth in one material."
+  - q: "What determines the MOQ for private label dental floss?"
+    a: "Usually the packaging minimum, not the floss itself. Printed cartons and blister cards have higher minimums than plain pouches — tell us your target quantity and we will confirm which formats fit."
+
 ---
 
 
