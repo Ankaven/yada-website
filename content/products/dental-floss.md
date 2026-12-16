@@ -1,4 +1,5 @@
 ---
+sku: "YADA-DF-001"
 title: Dental Floss
 h1: Private Label Dental Floss Manufacturer
 slug: dental-floss
