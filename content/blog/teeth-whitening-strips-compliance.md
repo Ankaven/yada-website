@@ -1,5 +1,5 @@
 ---
-title: "Teeth Whitening Strips Compliance Checklist for Retail Buyers (CGMP/CE) | YADA"
+title: "Teeth whitening strips compliance checklist"
 slug: teeth-whitening-strips-compliance
 category: Compliance
 date: 2026-10-21T00:00:00.000Z
@@ -8,7 +8,7 @@ cover: product-whitening.jpg
 cover_alt: Unbranded box of teeth whitening strips with loose strips beside it
 cover_w: 900
 cover_h: 813
-seo_title: "Teeth Whitening Strips: What Retail Buyers Should Check | YADA"
+seo_title: "Teeth Whitening Strips Compliance Checklist for Retail Buyers | YADA"
 seo_description: "A practical checklist for teeth whitening strips: active ingredients, concentration limits, labelling, documentation and the questions that prevent a costly relaunch."
 ---
 
