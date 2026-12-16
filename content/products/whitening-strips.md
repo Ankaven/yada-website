@@ -35,7 +35,8 @@ customisation:
   - Desensitising ingredient
   - Kit contents and shade guide
 related_post: teeth-whitening-strips-compliance
-faqs:/n  - q: "Which markets can teeth whitening strips be sold into?"
+faqs:
+  - q: "Which markets can teeth whitening strips be sold into?"
     a: "It depends on the active ingredient, concentration and claims — rules differ significantly between markets. Tell us where you intend to sell before artwork starts and we will confirm what we can support."
   - q: "What is the most common complaint about whitening strips?"
     a: "That the strip slides off. A strip that fits the arch and stays in place will outsell a technically compliant one customers cannot keep on their teeth; evaluate adhesion at sample stage."
