@@ -1,5 +1,5 @@
 ---
-title: Floss Picks vs String Floss: How to Plan a Private Label SKU Range | YADA
+title: "Floss Picks vs String Floss: How to Plan a Private Label SKU Range | YADA"
 slug: floss-picks-vs-string-floss
 category: Category planning
 date: 2026-09-16T00:00:00.000Z
