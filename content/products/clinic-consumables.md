@@ -1,4 +1,5 @@
 ---
+sku: "YADA-CC-001"
 title: Dental Clinic Consumables
 h1: Dental Clinic Consumables — Wholesale & OEM Supply
 slug: clinic-consumables
