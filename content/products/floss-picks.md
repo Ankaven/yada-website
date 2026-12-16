@@ -1,5 +1,6 @@
 ---
 title: Floss Picks
+h1: Dental Floss Picks — Private Label OEM & Wholesale
 slug: floss-picks
 order: "2"
 tag: Picks
