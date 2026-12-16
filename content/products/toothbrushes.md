@@ -35,7 +35,8 @@ customisation:
   - Pack format and multipack configuration
   - Travel case and accessories
 related_post: ""
-faqs:/n  - q: "Where is toothbrush quality decided?"
+faqs:
+  - q: "Where is toothbrush quality decided?"
     a: "In the bristle pattern and the handle. Bristle density and tip shape determine feel and durability; the handle determines whether the customer keeps using it. Specify both in writing."
   - q: "Is there still room for manual toothbrushes?"
     a: "Yes. Manual brushes remain the volume category in most markets and are often the entry point for a brand's oral care range."
