@@ -1,5 +1,5 @@
 ---
-title: "OEM Oral Care Order: MOQ, Sample Time, Lead Time Explained by Stage | YADA"
+title: "OEM oral care order process, MOQ and lead time guide"
 slug: oem-process-moq-lead-time
 category: Process
 date: 2026-09-02T00:00:00.000Z
@@ -8,7 +8,7 @@ cover: product-toothbrush.jpg
 cover_alt: Four manual toothbrushes standing upright
 cover_w: 900
 cover_h: 813
-seo_title: "From Brief to Shipment: How an OEM Oral Care Order Runs | YADA"
+seo_title: "OEM Oral Care Order: MOQ, Sample Time, Lead Time Explained | YADA"
 seo_description: What happens at each stage of an OEM oral care order — specification, sampling, artwork, production, inspection and delivery — and what buyers should be asked for.
 ---
 
