@@ -365,8 +365,15 @@ function productDetail(ctx, product) {
   productLd.offers = {
     '@type': 'Offer',
     url: base + '/products/' + d.slug + '.html',
-    availability: 'https://schema.org/MadeToOrder',
+    availability: 'https://schema.org/InStock',
     priceCurrency: 'USD',
+    priceSpecification: {
+      '@type': 'PriceSpecification',
+      price: '0',
+      priceCurrency: 'USD',
+      valueAddedTaxIncluded: false,
+      description: 'Price on request — B2B private label / OEM quotation (MOQ, specification and lead time confirmed per enquiry).'
+    },
     seller: { '@type': 'Organization', '@id': base + '/#organization', name: ctx.company.legal_name }
   };
 
