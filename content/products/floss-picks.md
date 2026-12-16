@@ -1,4 +1,5 @@
 ---
+sku: "YADA-FP-001"
 title: Floss Picks
 h1: Dental Floss Picks — Private Label OEM & Wholesale
 slug: floss-picks
