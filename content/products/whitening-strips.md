@@ -1,5 +1,6 @@
 ---
 title: Teeth Whitening Strips
+h1: Teeth Whitening Strips — Private Label OEM Manufacturer
 slug: whitening-strips
 order: "4"
 tag: Whitening
