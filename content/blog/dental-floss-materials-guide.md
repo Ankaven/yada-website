@@ -1,5 +1,5 @@
 ---
-title: "Dental Floss Materials Guide: Nylon vs PTFE vs UHMWPE (OEM Buyer's Guide) | YADA"
+title: "Dental floss materials guide for material selection"
 slug: dental-floss-materials-guide
 category: Sourcing guide
 date: 2026-11-04T00:00:00.000Z
@@ -8,7 +8,7 @@ cover: product-floss.jpg
 cover_alt: White dental floss spool with a length of floss drawn out
 cover_w: 900
 cover_h: 813
-seo_title: "Dental Floss Materials Guide: Nylon, PTFE, UHMWPE | YADA"
+seo_title: "Dental Floss Materials Guide: Nylon vs PTFE vs UHMWPE (OEM Buyer's Guide) | YADA"
 seo_description: "A buyer's guide to dental floss materials: how nylon, PTFE, UHMWPE and expanding floss differ in feel, performance and cost, and how to choose for your market."
 ---
 
