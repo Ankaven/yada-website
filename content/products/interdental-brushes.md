@@ -1,4 +1,5 @@
 ---
+sku: "YADA-IB-001"
 title: Interdental Brushes
 h1: Interdental Brushes — Private Label OEM Manufacturer
 slug: interdental-brushes
