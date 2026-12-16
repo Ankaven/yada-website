@@ -368,7 +368,7 @@ function productDetail(ctx, product) {
         { label: 'Products', href: '../products.html' },
         { label: d.title }
       ],
-      title: d.title,
+      title: d.h1 || d.title,
       description: d.intro,
       actions:
         '<a class="btn btn--primary" href="../contact.html#enquiry">Request a quotation</a>\n' +
