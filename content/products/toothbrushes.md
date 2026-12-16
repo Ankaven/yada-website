@@ -7,8 +7,8 @@ category: Oral care
 image: product-toothbrush.jpg
 image_alt: Four manual toothbrushes standing upright
 summary: Manual brushes for adult, sensitive and children's segments, plus replacement heads for electric systems.
-seo_title: Toothbrushes — Private Label & OEM Manufacturer | YADA
-seo_description: "Private label toothbrushes from Shenzhen: adult, sensitive and children's manual brushes plus replacement electric heads, with custom colour and bristle pattern."
+seo_title: Private Label Toothbrushes OEM Manufacturer China | YADA
+seo_description: "Private label toothbrushes manufactured in Shenzhen: adult, sensitive and children's manual brushes plus electric replacement heads, custom bristle pattern and colours."
 intro: Manual brushes across adult, sensitive and children's segments, plus replacement heads for electric systems. Handle shape, bristle pattern and colour are all open to customisation.
 highlights:
   - Adult, sensitive, orthodontic and children's segments
