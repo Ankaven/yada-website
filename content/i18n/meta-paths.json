@@ -1,0 +1,530 @@
+{
+  "ru": {
+    "products/dental-floss.html": {
+      "title": "Производитель зубной нити Private Label и OEM | YADA",
+      "description": "Зубная нить Private Label и OEM: нейлон, PTFE, UHMWPE, расширяющаяся, вощеная и невощеная. Вкус, длина и упаковка под вашу марку."
+    },
+    "products/floss-picks.html": {
+      "title": "Зубочистки с нитью OEM и оптом | YADA",
+      "description": "Зубочистки с нитью OEM/ODM: двойная нить, упаковки по 100, детские версии. Опт Private Label для аптек и розницы."
+    },
+    "products/interdental-brushes.html": {
+      "title": "Межзубные щетки Private Label и OEM | YADA",
+      "description": "Межзубные щетки размеры 0–8, L- и I-образные, силикон и резина. OEM и Private Label для аптек и стоматологий."
+    },
+    "products/whitening-strips.html": {
+      "title": "Производитель полосок для отбеливания OEM | YADA",
+      "description": "Полоски для отбеливания OEM/ODM: перекись водорода, PAP или без перекиси. Вкус, размер и упаковка под вашу марку."
+    },
+    "products/toothbrushes.html": {
+      "title": "Производитель зубных щеток Private Label | YADA",
+      "description": "Зубные щетки OEM: взрослые, детские, для чувствительных зубов и для отелей, с печатью логотипа и своей упаковкой."
+    },
+    "products/mouthwash.html": {
+      "title": "Ополаскиватель для рта Private Label и OEM | YADA",
+      "description": "Ополаскиватель OEM: без спирта, со фтором, травяной. Флаконы до 1000 мл под ваш дизайн и бренд."
+    },
+    "products/clinic-consumables.html": {
+      "title": "Стоматологические расходники оптом | YADA",
+      "description": "Расходники для стоматологий: одноразовые наборы, слюнявчики, ватные валики, одноразовые инструменты. Опт и регулярные заказы."
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "Зубная нить без PFAS: что теперь требуют покупатели из ЕС | YADA",
+      "description": "Правила Европы по PFAS меняют закупку зубной нити: аптеки и ритейл требуют подтверждений по материалам и покрытиям."
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "Межзубные щетки вытесняют нить: тренды рынка 2027 и возможность OEM | YADA",
+      "description": "Рынок межзубной очистки в 2026 году около 3,8 млрд долларов при росте 6,4 % в год. Германия и Япония задают спрос."
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "HP, PAP или полоски без перекиси: какая формула продаётся в 2027 году | YADA",
+      "description": "Перекись водорода, PAP и формулы без перекиси: что каждое решение означает для заявлений, чувствительности и выхода на рынок."
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "Почему ваш MOQ в OEM выше, чем кажется, и как его снизить | YADA",
+      "description": "MOQ редко зависит от продукта — чаще от печати, переналадки и упаковки. Как спланировать реалистичный первый заказ."
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "Стоматологические расходники: как перестать получать другую упаковку каждый раз | YADA",
+      "description": "Для клиники главное — стабильность: фиксированная спецификация, график закупок, документация и Private Label для наборов для пациентов."
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "Отели и путешествия: приват-лейбл Oral Care-наборы — самый простой вход на 2027 год | YADA",
+      "description": "Наборы для отелей — доступный сегмент с хорошей повторяемостью. Что требуют гостиничные сети и из чего собрать набор."
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "Эко Oral Care 2027: PLA, бамбук, refill и заявления, которые продают | YADA",
+      "description": "Устойчивость превращается из бонуса в условие листинга. Что на самом деле означают PLA, бамбук, refill и бумажная упаковка."
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "Как корейские покупатели ищут Oral Care в Naver | YADA",
+      "description": "Naver занимает около половины поиска в Корее. Как сочетаются термины OEM и PB с корейскими названиями продуктов."
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "Продажи Oral Care в Японии: почему 歯間ブラシ — ключевое слово, которое приносит деньги | YADA",
+      "description": "Япония — быстро растущий рынок межзубной очистки. Что ищут покупатели и что стоит публиковать поставщику."
+    }
+  },
+  "es": {
+    "products/dental-floss.html": {
+      "title": "Fabricante de hilo dental marca privada | YADA",
+      "description": "Hilo dental marca privada y OEM: nailon, PTFE, UHMWPE, hilo expansible, encerado o sin cera. Sabor, largo y embalaje a medida."
+    },
+    "products/floss-picks.html": {
+      "title": "Palillos de hilo dental OEM y mayoreo | YADA",
+      "description": "Palillos de hilo dental OEM/ODM: doble hilo, packs de 100, versiones infantiles. Mayoreo de marca privada para farmacias y retail."
+    },
+    "products/interdental-brushes.html": {
+      "title": "Cepillos interdentales marca privada y OEM | YADA",
+      "description": "Cepillos interdentales tallas 0–8, forma L e I, silicona y goma. OEM y marca privada para farmacias y clínicas dentales."
+    },
+    "products/whitening-strips.html": {
+      "title": "Fabricante de tiras blanqueadoras OEM | YADA",
+      "description": "Tiras blanqueadoras OEM/ODM: peróxido de hidrógeno, PAP o sin peróxido. Sabor, tamaño y embalaje personalizados para tu marca."
+    },
+    "products/toothbrushes.html": {
+      "title": "Fabricante de cepillos de dientes marca privada | YADA",
+      "description": "Cepillos de dientes OEM: adultos, niños, sensibles y hotelería, con logo impreso y empaque personalizado."
+    },
+    "products/mouthwash.html": {
+      "title": "Enjuague bucal marca privada y OEM | YADA",
+      "description": "Enjuague bucal OEM: sin alcohol, con flúor, hierbas. Botellas hasta 1000 ml personalizadas con tu marca."
+    },
+    "products/clinic-consumables.html": {
+      "title": "Consumibles dentales al por mayor | YADA",
+      "description": "Consumibles dentales: kits desechables, baberos, algodones, instrumentos de un solo uso. Mayoreo y pedidos regulares."
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "Hilo dental sin PFAS: lo que ya piden los compradores de la UE | YADA",
+      "description": "Las normas europeas sobre PFAS cambian la compra de hilo dental: farmacias y retail exigen pruebas de materiales y recubrimientos."
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "Los cepillos interdentales reemplazan al hilo: tendencias 2027 y oportunidad OEM | YADA",
+      "description": "El mercado de limpieza interdental ronda los 3.800 millones USD en 2026 con 6,4 % anual. Alemania y Japón impulsan la demanda."
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "HP, PAP o tiras sin peróxido: qué formulación vende en 2027 | YADA",
+      "description": "Peróxido de hidrógeno, PAP y fórmulas sin peróxido: qué implica cada opción para declaraciones, sensibilidad y acceso al mercado."
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "Por qué tu MOQ OEM es más alto de lo que crees — y cómo reducirlo | YADA",
+      "description": "El MOQ rara vez viene del producto, sino de la impresión, los ajustes y el empaque. Cómo estructurar un primer pedido realista."
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "Consumibles dentales: cómo dejar de recibir un empaque distinto cada vez | YADA",
+      "description": "Para una clínica lo importante es la constancia: especificación fija, pedidos programados, documentación y marca privada para kits de pacientes."
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "Kits de higiene oral para hotel y viaje: el marca privada más fácil para 2027 | YADA",
+      "description": "Los kits de amenidades son un segmento accesible con buena repetición. Qué piden los grupos hoteleros y cómo armar el kit."
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "Oral care ecológico 2027: PLA, bambú, recarga y las afirmaciones que venden | YADA",
+      "description": "La sostenibilidad pasa de bonus a requisito de listado. Qué significan realmente PLA, bambú, recarga y empaque de papel."
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "Cómo buscan los compradores coreanos de oral care en Naver | YADA",
+      "description": "Naver concentra cerca de la mitad de la búsqueda web en Corea. Cómo se combinan términos OEM y PB con nombres de producto en coreano."
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "Vender oral care en Japón: por qué 歯間ブラシ es la palabra clave que paga | YADA",
+      "description": "Japón es un mercado de alto crecimiento en limpieza interdental. Qué buscan los compradores y qué debe publicar un proveedor."
+    }
+  },
+  "fr": {
+    "products/dental-floss.html": {
+      "title": "Fabricant de fil dentaire en marque blanche | YADA",
+      "description": "Fil dentaire en marque privée et OEM : nylon, PTFE, UHMWPE, fil extensible, ciré ou non. Goût, longueur et emballage sur mesure."
+    },
+    "products/floss-picks.html": {
+      "title": "Cure-dents à fil OEM et grossiste | YADA",
+      "description": "Cure-dents à fil en OEM/ODM : double fil, packs de 100, versions enfants. Grossiste marque blanche pour pharmacies et enseignes."
+    },
+    "products/interdental-brushes.html": {
+      "title": "Brossettes interdentaires marque privée & OEM | YADA",
+      "description": "Brossettes interdentaires tailles 0–8, forme L et I, silicone et caoutchouc. OEM et marque privée pour pharmacies et cabinets dentaires."
+    },
+    "products/whitening-strips.html": {
+      "title": "Fabricant de bandes blanchissantes OEM | YADA",
+      "description": "Bandes blanchissantes OEM/ODM : peroxyde d'hydrogène, PAP ou sans peroxyde. Goût, taille et emballage personnalisés pour votre marque."
+    },
+    "products/toothbrushes.html": {
+      "title": "Fabricant de brosses à dents marque privée | YADA",
+      "description": "Brosses à dents OEM : adultes, enfants, sensibles et hôtellerie, avec impression de logo et emballage personnalisé."
+    },
+    "products/mouthwash.html": {
+      "title": "Bain de bouche marque privée & OEM | YADA",
+      "description": "Bain de bouche OEM : sans alcool, fluor, aux plantes. Flacons jusqu'à 1000 ml personnalisés à votre marque."
+    },
+    "products/clinic-consumables.html": {
+      "title": "Consommables de cabinet dentaire en gros | YADA",
+      "description": "Consommables dentaires : kits jetables, bavoirs, rouleaux de coton, instruments à usage unique. Gros et commandes régulières."
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "Fil dentaire sans PFAS : ce que les acheteurs européens demandent désormais | YADA",
+      "description": "Les règles européennes sur les PFAS transforment l'achat de fil dentaire : pharmacies et distributeurs exigent des preuves sur les matériaux et revêtements."
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "Les brossettes interdentaires remplacent le fil : tendances 2027 et opportunités OEM | YADA",
+      "description": "Le marché du nettoyage interdentaire atteint environ 3,8 Md USD en 2026, en croissance de 6,4 % par an. L'Allemagne et le Japon tirent la demande."
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "HP, PAP ou bandes sans peroxyde : quelle formule vend en 2027 | YADA",
+      "description": "Peroxyde d'hydrogène, PAP et formules sans peroxyde : ce que chaque choix implique pour les allégations, la sensibilité et l'accès au marché."
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "Pourquoi votre MOQ OEM est plus élevé que prévu — et comment le réduire | YADA",
+      "description": "La MOQ vient rarement du produit mais de l'impression, des réglages et de l'emballage. Comment structurer une première commande réaliste."
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "Consommables dentaires : comment arrêter de recevoir un emballage différent à chaque commande | YADA",
+      "description": "Pour un cabinet, l'essentiel est la constance : spécification fixe, commandes régulières, documentation et marque privée pour les kits patients."
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "Kits oraux hôtels et voyages : le Private Label le plus simple pour 2027 | YADA",
+      "description": "Les kits d'accueil sont un segment accessible avec une bonne répétition. Ce que demandent les groupes hôteliers et comment construire le kit."
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "Oral care éco 2027 : PLA, bambou, recharge et les allégations qui vendent | YADA",
+      "description": "La durabilité devient une condition de référencement. Ce que PLA, bambou, recharge et emballage papier signifient réellement."
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "Comment les acheteurs coréens recherchent l'oral care sur Naver | YADA",
+      "description": "Naver représente la moitié de la recherche coréenne. Comment se combinent termes OEM et PB et noms de produits en coréen."
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "Vendre de l'oral care au Japon : pourquoi 歯間ブラシ est le mot-clé qui rapporte | YADA",
+      "description": "Le Japon est un marché en forte croissance pour le nettoyage interdentaire. Ce que recherchent les acheteurs et ce qu'un fournisseur doit publier."
+    }
+  },
+  "de": {
+    "products/dental-floss.html": {
+      "title": "Private Label Zahnseide Hersteller | OEM/ODM — YADA",
+      "description": "Private Label- und OEM-Zahnseide: Nylon, PTFE, UHMWPE, Expanding, gewachst oder ungewachst. Geschmack, Länge und Verpackung nach Ihren Vorgaben."
+    },
+    "products/floss-picks.html": {
+      "title": "Zahnseide-Sticks OEM & Großhandel | YADA",
+      "description": "Zahnseide-Sticks als OEM/ODM: Dual-Line, 100er-Packs, Kinder-Varianten. Private Label Großhandel für Drogerien und Apotheken."
+    },
+    "products/interdental-brushes.html": {
+      "title": "Interdentalbürsten Private Label & OEM | YADA",
+      "description": "Interdentalbürsten in Größen 0–8, L- und I-Form, Silikon- und Gummivarianten. OEM und Private Label für Apotheken und Zahnarztpraxen."
+    },
+    "products/whitening-strips.html": {
+      "title": "Zahnaufhellungsstreifen OEM Hersteller | YADA",
+      "description": "Whitening Strips als OEM/ODM: Wasserstoffperoxid, PAP oder peroxidfrei. Geschmack, Größe und Verpackung individuell für Ihre Marke."
+    },
+    "products/toothbrushes.html": {
+      "title": "Private Label Zahnbürsten Hersteller | YADA",
+      "description": "Zahnbürsten OEM: Erwachsene, Kinder, Sensitiv und Hotel-Amenities, mit Logo-Druck und eigener Verpackung."
+    },
+    "products/mouthwash.html": {
+      "title": "Mundspülung Private Label & OEM | YADA",
+      "description": "Mundspülung OEM: alkoholfrei, Fluorid, Kräuter. Flaschen bis 1000 ml nach Ihrem Design und Ihrer Marke."
+    },
+    "products/clinic-consumables.html": {
+      "title": "Praxisverbrauchsmaterial Zahnarzt Großhandel | YADA",
+      "description": "Verbrauchsmaterial für Zahnarztpraxen: Einweg-Sets, Patientenlätzchen, Watterollen, Einweginstrumente. Großhandel und Standbestellungen."
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "PFAS-freie Zahnseide: Was EU-Einkäufer jetzt verlangen | YADA",
+      "description": "EU-PFAS-Regeln verändern die Zahnseide-Beschaffung: Apotheken und Handel verlangen Nachweise zu Material und Beschichtung. Was PTFE bedeutet und welche Fragen Sie stellen sollten."
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "Interdentalbürsten ersetzen Zahnseide: Markttrends und OEM-Chancen für 2027 | YADA",
+      "description": "Der Markt für Interdentalreinigung wächst 2026 auf rund 3,8 Mrd. USD bei 6,4 % jährlich. Deutschland und Japan treiben Größenvielfalt und Private Label voran."
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "HP, PAP oder peroxidfreie Whitening Strips: Welche Formulierung verkauft sich | YADA",
+      "description": "Wasserstoffperoxid, PAP und peroxidfreie Wirkstoffe im Vergleich: Was Formulierung für Claims, Sensitivität und Marktzugang bedeutet."
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "Warum Ihre OEM-Mindestbestellmenge höher ist als gedacht — und wie Sie sie senken | YADA",
+      "description": "Die MOQ kommt selten vom Produkt, sondern vom Druck, der Rüstzeit und der Verpackung. So planen Sie eine erste Bestellung, die tatsächlich passt."
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "Praxisverbrauchsmaterial: So vermeiden Sie jedes Mal eine andere Packung | YADA",
+      "description": "Für Zahnarztpraxen zählt Beständigkeit: feste Spezifikation, feste Lieferpläne, Dokumentation und Private Label für Patienten-Kits."
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "Hotel- und Reise-Oralcare-Kits: Der einfachste Private-Label-Einstieg für 2027 | YADA",
+      "description": "Amenity-Kits sind ein zugängliches Private-Label-Segment mit guter Wiederbestellrate. Was Hotelketten verlangen und wie Sie das Kit aufbauen."
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "Eco-Oralcare 2027: PLA, Bambus, Refill und die Claims, die verkaufen | YADA",
+      "description": "Nachhaltigkeit wird vom Bonus zur Listungsbedingung. Was PLA, Bambus, Refill und Papierverpackung wirklich bedeuten — und welche Aussagen belegbar sind."
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "Wie koreanische Einkäufer Oralcare auf Naver suchen | YADA",
+      "description": "Naver trägt rund die Hälfte der koreanischen Websuche. Wie OEM- und PB-Begriffe mit koreanischen Produktnamen kombiniert werden — und was Sie veröffentlichen sollten."
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "Oralcare in Japan verkaufen: Warum 歯間ブラシ das Keyword ist, das sich rechnet | YADA",
+      "description": "Japan ist ein schnell wachsender Markt für Interdentalreinigung. Welche Begriffe japanische Einkäufer suchen und welche Inhalte eine lieferanten-Seite braucht."
+    }
+  },
+  "ar": {
+    "products/dental-floss.html": {
+      "title": "مصنع خيط الأسنان علامة خاصة و OEM | YADA",
+      "description": "خيط الأسنان بالعلامة الخاصة و OEM: نايلون، PTFE، UHMWPE، خيط متوسع، مشمع وغير مشمع. نكهة وطول وتغليف حسب علامتك."
+    },
+    "products/floss-picks.html": {
+      "title": "أعواد خيط الأسنان OEM وبالجملة | YADA",
+      "description": "أعواد خيط الأسنان OEM/ODM: خيط مزدوج، عبوات 100، إصدارات للأطفال. جملة العلامة الخاصة للصيدليات والتجزئة."
+    },
+    "products/interdental-brushes.html": {
+      "title": "فرش بين الأسنان علامة خاصة و OEM | YADA",
+      "description": "فرش بين الأسنان بمقاسات 0–8، شكل L و I، سيليكون ومطاط. OEM وعلامة خاصة للصيدليات وعيادات الأسنان."
+    },
+    "products/whitening-strips.html": {
+      "title": "مصنع شرائط تبييض الأسنان OEM | YADA",
+      "description": "شرائط تبييض الأسنان OEM/ODM: فوق أكسيد الهيدروجين، PAP أو بدون بيروكسيد. نكهة وحجم وتغليف حسب علامتك."
+    },
+    "products/toothbrushes.html": {
+      "title": "مصنع فرشاة الأسنان علامة خاصة | YADA",
+      "description": "فرش أسنان OEM: للبالغين والأطفال والحساسة والفنادق، بطباعة الشعار وتغليف مخصص."
+    },
+    "products/mouthwash.html": {
+      "title": "غسول الفم علامة خاصة و OEM | YADA",
+      "description": "غسول فم OEM: بدون كحول، بالفلورايد، بالأعشاب. زجاجات حتى 1000 مل بتصميم علامتك."
+    },
+    "products/clinic-consumables.html": {
+      "title": "مستهلكات عيادة الأسنان بالجملة | YADA",
+      "description": "مستهلكات الأسنان: أطقم فحص للاستخدام مرة واحدة، مرايل، لفائف قطن، أدوات أحادية الاستخدام. جملة وطلبات دورية."
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "خيط أسنان بلا PFAS: ما يطلبه المشترون في أوروبا الآن | YADA",
+      "description": "قواعد PFAS الأوروبية تغيّر شراء خيط الأسنان: الصيدليات وتجار التجزئة يطلبون إثباتات حول المواد والطلاءات."
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "فرش ما بين الأسنان تزيح الخيط: اتجاهات 2027 وفرص OEM | YADA",
+      "description": "سوق التنظيف بين الأسنان بنحو 3.8 مليار دولار في 2026 بنمو 6.4% سنوياً. ألمانيا واليابان تقودان الطلب."
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "HP أم PAP أم شرائط بلا بيروكسيد: أي تركيبة تبيع في 2027 | YADA",
+      "description": "فوق أكسيد الهيدروجين وPAP والتركيبات بلا بيروكسيد: ما يعنيه كل خيار للادعاءات والحساسية والوصول إلى السوق."
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "لماذا الحد الأدنى لطلب OEM أعلى مما تظن — وكيف تخفضه | YADA",
+      "description": "الحد الأدنى للطلب نادراً ما يأتي من المنتج بل من الطباعة والتجهيز والتغليف. كيف تصيغ طلباً أولياً واقعياً."
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "مستهلكات عيادة الأسنان: كيف تتوقف عن استلام عبوة مختلفة في كل مرة | YADA",
+      "description": "المهم للعيادة هو الثبات: مواصفات ثابتة، طلبات دورية، وثائق، وعلامة خاصة لأطقم المرضى."
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "أطقم العناية بالفم للفنادق والسفر: أسهل علامة خاصة في 2027 | YADA",
+      "description": "أطقم الضيافة قطاع سهل الدخول وجيد التكرار. ما تطلبه مجموعات الفنادق وكيف تبني الطقم."
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "العناية البيئية بالفم 2027: PLA والخيزران وإعادة التعبئة والادعاءات التي تبيع | YADA",
+      "description": "الاستدامة تتحول من ميزة إلى شرط عرض. ما يعنيه PLA والخيزران وإعادة التعبئة والعبوات الورقية فعلياً."
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "كيف يبحث المشترون الكوريون عن العناية بالفم في Naver | YADA",
+      "description": "Naver يشكل نحو نصف البحث في كوريا. كيف تجتمع مصطلحات OEM وPB مع أسماء المنتجات الكورية."
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "بيع العناية بالفم في اليابان: لماذا 歯間ブラシ هي الكلمة المفتاحية المربحة | YADA",
+      "description": "اليابان سوق سريع النمو للتنظيف بين الأسنان. ماذا يبحث المشترون وما ينبغي للمورد نشره."
+    }
+  },
+  "ja": {
+    "products/dental-floss.html": {
+      "title": "プライベートブランド デンタルフロス OEM メーカー | YADA",
+      "description": "デンタルフロス（ナイロン・PTFE・UHMWPE・エキスパンディング）のプライベートブランド/OEM製造。フレーバー・長さ・パッケージをカスタマイズ、深圳の工場から世界へ。"
+    },
+    "products/floss-picks.html": {
+      "title": "フロスピック（糸ようじ）OEM メーカー・卸売 | YADA",
+      "description": "デンタルフロスピックのOEM/ODM製造。デュアルライン・100本パック・子ども用など、プライベートブランド向けに卸売対応。"
+    },
+    "products/interdental-brushes.html": {
+      "title": "歯間ブラシ OEM メーカー・プライベートブランド | YADA",
+      "description": "歯間ブラシのOEM製造。サイズ0〜8、L字型・I字型、シリコン・ゴムタイプ。薬局・歯科医院向けプライベートブランド対応。"
+    },
+    "products/whitening-strips.html": {
+      "title": "歯のホワイトニングシート OEM メーカー | YADA",
+      "description": "ホワイトニングストリップのOEM/ODM製造。過酸化水素・PAP・ノンペルオキサイド、味・パッケージをカスタマイズ。"
+    },
+    "products/toothbrushes.html": {
+      "title": "歯ブラシ OEM メーカー・プライベートブランド | YADA",
+      "description": "歯ブラシのOEM製造。大人用・子ども用・感応歯用・ホテルアメニティまで、ロゴ印刷のプライベートブランド対応。"
+    },
+    "products/mouthwash.html": {
+      "title": "マウスウォッシュ OEM メーカー・卸売 | YADA",
+      "description": "マウスウォッシュ（洗口液）のOEM製造。ノンアルコール・フッ素・ハーブ処方、1000mlまでボトルカスタマイズ。"
+    },
+    "products/clinic-consumables.html": {
+      "title": "歯科医院用 消耗品 卸売・OEM | YADA",
+      "description": "歯科消耗品の卸売とOEM。使い捨て診療キット、エプロン、綿ロール、使い捨て器具など、定期購入に対応。"
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "PFASフリーのデンタルフロス：EUバイヤーが今確認する三つのこと | YADA",
+      "description": "EUのPFAS規制で、薬局・小売バイヤーはフロスの原材料とコーティングの証明を求めるようになった。PTFEの扱いと、供給先に聞くべき質問を解説。"
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "歯間ブラシが歯間清掃の主役に：2027年に向けた市場トレンドとOEM機会 | YADA",
+      "description": "歯間清掃市場は2026年約38億ドル、年6.4%成長。日本とドイツが牽引し、サイズ設計とプライベートブランドの機会が拡大している。"
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "ホワイトニングストリップの処方比較：HP・PAP・ノンペルオキサイド | YADA",
+      "description": "過酸化水素、PAP、ノンペルオキサイドの違いと、市場・訴求・感応歯に応じた選び方、試作で確認すべきポイントを比較。"
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "OEM口腔ケアのMOQ（最小ロット）が高い理由と下げ方 | YADA",
+      "description": "MOQは製品ではなくパッケージの印刷ロットと段取りで決まる。最初の注文を現実的な最小ロットに収める設計方法と納期の内訳を解説。"
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "歯科クリニックの消耗品調達：毎回違うパックを避ける方法 | YADA",
+      "description": "歯科医院の消耗品発注で大切なのは一貫性。仕様を固定した定期発注、ドキュメント、プライベートブランド化の進め方を解説。"
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "ホテル・旅行用オーラルケアキット：2027年に狙うプライベートブランド | YADA",
+      "description": "アメニティキットは参入しやすく、リピート性のあるプライベートブランド市場。ホテル事業者が求める仕様とキットの組み方を紹介。"
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "2027年のエコ口腔ケア：PLA・竹・詰め替え・信頼できる訴求 | YADA",
+      "description": "サステナブルはもう加点項目ではなく上場条件。PLA、竹、詰め替え、紙パッケージの実際と、パッケージに書けるクレームを整理。"
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "韓国のバイヤーはNaverでどう口腔ケアを探すか | YADA",
+      "description": "韓国のウェブ検索は約半分がNaver。OEM・PBという取引語と韓国語の製品名を組み合わせた検索の実態と、掲載すべきページを解説。"
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "日本の口腔ケア市場で「歯間ブラシ」が検索を稼ぐ理由 | YADA",
+      "description": "高齢化と健康志向で拡大する日本の歯間清掃市場。歯間ブラシ、デンタルフロス、OEM・プライベートブランドのキーワードと発信すべき内容。"
+    }
+  },
+  "th": {
+    "products/dental-floss.html": {
+      "title": "โรงงานรับผลิตไหมขัดฟันแบรนด์ OEM | YADA",
+      "description": "ไหมขัดฟันแบรนด์ OEM: ไนลอน PTFE UHMWPE แบบขยาย เคลือบและไม่เคลือบแวกซ์ ปรับรส ความยาว และบรรจุภัณฑ์ได้"
+    },
+    "products/floss-picks.html": {
+      "title": "รับผลิตไหมขัดฟันแบบด้าม OEM และขายส่ง | YADA",
+      "description": "ไหมขัดฟันแบบด้าม OEM/ODM: ด้ายคู่ แพ็ค 100 ชิ้น รุ่นเด็ก ขายส่งแบรนด์ OEM สำหรับร้านยาและค้าปลีก"
+    },
+    "products/interdental-brushes.html": {
+      "title": "แปรงซอกฟันแบรนด์ OEM | YADA",
+      "description": "แปรงซอกฟันขนาด 0–8 รูปตัว L และ I ซิลิโคนและยาง OEM และแบรนด์เฉพาะสำหรับร้านยาและคลินิกทันตกรรม"
+    },
+    "products/whitening-strips.html": {
+      "title": "โรงงานแผ่นฟอกสีฟัน OEM | YADA",
+      "description": "แผ่นฟอกสีฟัน OEM/ODM: ไฮโดรเจนเปอร์ออกไซด์ PAP หรือไม่มีเปอร์ออกไซด์ ปรับรส ขนาด และบรรจุภัณฑ์"
+    },
+    "products/toothbrushes.html": {
+      "title": "โรงงานแปรงสีฟันแบรนด์ OEM | YADA",
+      "description": "แปรงสีฟัน OEM: ผู้ใหญ่ เด็ก เสียวฟัน และสำหรับโรงแรม พร้อมพิมพ์โลโก้และบรรจุภัณฑ์เฉพาะ"
+    },
+    "products/mouthwash.html": {
+      "title": "น้ำยาบ้วนปากแบรนด์ OEM และขายส่ง | YADA",
+      "description": "น้ำยาบ้วนปาก OEM: ไม่มีแอลกอฮอล์ ฟลูออไรด์ สมุนไพร ขวดถึง 1000 มล. ปรับตามแบรนด์"
+    },
+    "products/clinic-consumables.html": {
+      "title": "วัสดุสิ้นเปลืองคลินิกทันตกรรม ขายส่ง | YADA",
+      "description": "วัสดุสิ้นเปลืองทันตกรรม: ชุดตรวจใช้ครั้งเดียว ผ้ากันเปื้อน สำลี เครื่องมือใช้ครั้งเดียว ขายส่งและสั่งประจำ"
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "ไหมขัดฟันไร้ PFAS: สิ่งที่ผู้ซื้อใน EU ถามแล้วตอนนี้ | YADA",
+      "description": "กฎ PFAS ของยุโรปกำลังเปลี่ยนการจัดซื้อไหมขัดฟัน ร้านยาและค้าปลีกขอหลักฐานวัสดุและสารเคลือบ"
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "แปรงซอกฟันกำลังแทนที่ไหมขัดฟัน: แนวโน้ม 2027 และโอกาส OEM | YADA",
+      "description": "ตลาดการทำความสะอาดซอกฟันมีมูลค่าราว 3.8 พันล้านดอลลาร์ในปี 2026 โต 6.4% ต่อปี เยอรมนีและญี่ปุ่นขับเคลื่อน"
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "HP, PAP หรือแผ่นไร้เปอร์ออกไซด์: สูตรไหนขายได้ใน 2027 | YADA",
+      "description": "ไฮโดรเจนเปอร์ออกไซด์ PAP และสูตรไร้เปอร์ออกไซด์ แต่ละทางเลือกมีความหมายอย่างไรต่อคำกล่าวอ้างและความไว"
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "ทำไม MOQ OEM สูงกว่าที่คิด — และลดได้อย่างไร | YADA",
+      "description": "MOQ มักไม่ได้มาจากตัวสินค้า แต่มาจากการพิมพ์ waktu ตั้งเครื่อง และบรรจุภัณฑ์"
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "วัสดุสิ้นเปลืองคลินิกทันตกรรม: เลิกได้แพ็คต่างไปทุกครั้ง | YADA",
+      "description": "สิ่งสำคัญของคลินิกคือความสม่ำเสมอ: สเปกตายตัว แผนสั่งประจำ เอกสาร และแบรนด์เฉพาะสำหรับชุดผู้ป่วย"
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "ชุดดูแลช่องปากโรงแรมและท่องเที่ยว: แบรนด์ OEM ที่ง่ายที่สุดใน 2027 | YADA",
+      "description": "ชุดอาเมนิตี้เป็นตลาดที่เข้าได้ง่ายและซื้อซ้ำดี โรงแรมต้องการอะไรและประกอบชุดอย่างไร"
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "Oral care แบบเป็นมิตร 2027: PLA ไม้ไผ่ รีฟิล และคำกล่าวอ้างที่ขายได้ | YADA",
+      "description": "ความยั่งยืนกลายจากโบนัสเป็นเงื่อนไขการวางตลาด PLA ไม้ไผ่ รีฟิล และบรรจุภัณฑ์กระดาษหมายถึงอะไรจริง"
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "ผู้ซื้อเกาหลีค้นหา Oral Care บน Naver อย่างไร | YADA",
+      "description": "Naver ครองราวครึ่งของการค้นหาในเกาหลี วิธีผสมคำ OEM และ PB กับชื่อสินค้าภาษาเกาหลี"
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "ขาย Oral Care ในญี่ปุ่น: ทำไม 歯間ブラシ คือคีย์เวิร์ดที่ทำเงิน | YADA",
+      "description": "ญี่ปุ่นเป็นตลาดทำความสะอาดซอกฟันที่เติบโตเร็ว ผู้ซื้อค้นหาอะไร และผู้ผลิตควรเผยแพร่อะไร"
+    }
+  },
+  "ko": {
+    "products/dental-floss.html": {
+      "title": "치실 OEM·PB 제조사 | YADA",
+      "description": "치실 OEM/ODM 제조. 나일론·PTFE·UHMWPE·확장형 치실, 향·길이·포장 맞춤 제작. 심천 공장에서 세계 브랜드로 공급합니다."
+    },
+    "products/floss-picks.html": {
+      "title": "치실 스틱 OEM 제조·도매 | YADA",
+      "description": "치실 스틱 OEM/ODM 제조. 듀얼 라인, 100개입, 어린이용 등 PB 브랜드를 위한 도매 공급."
+    },
+    "products/interdental-brushes.html": {
+      "title": "치간칫솔 OEM·PB 제조사 | YADA",
+      "description": "치간칫솔 OEM 제조. 사이즈 0~8, L자형·I자형, 실리콘·고무 타입. 약국·치과용 PB 대응."
+    },
+    "products/whitening-strips.html": {
+      "title": "미백 스트립 OEM 제조사 | YADA",
+      "description": "치아 미백 스트립 OEM/ODM. 과산화수소·PAP·퍼옥사이드 프리, 향과 포장 맞춤 제작."
+    },
+    "products/toothbrushes.html": {
+      "title": "칫솔 OEM 제조사·PB 제작 | YADA",
+      "description": "칫솔 OEM 제조. 성인·어린이·민감성·호텔 어메니티까지 로고 인쇄 PB 제작."
+    },
+    "products/mouthwash.html": {
+      "title": "구강청결제 OEM 제조·도매 | YADA",
+      "description": "구강청결제(가글) OEM 제조. 무알코올·불소·허브 처방, 1000ml 병 맞춤 제작."
+    },
+    "products/clinic-consumables.html": {
+      "title": "치과 소모품 도매·OEM | YADA",
+      "description": "치과 소모품 도매와 OEM. 일회용 진료 키트, 앞치마, 솜롤, 일회용 기구 등 정기 구매 대응."
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "PFAS 프리 치실: EU 바이어가 지금 확인하는 세 가지 | YADA",
+      "description": "EU PFAS 규제로 약국·유통 바이어가 치실 원료와 코팅 증빙을 요구한다. PTFE 처리와 공급사에게 물어야 할 질문을 정리."
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "치간칫솔이 치실을 대체한다: 2027년 시장 트렌드와 OEM 기회 | YADA",
+      "description": "치간 청소 시장은 2026년 약 38억 달러, 연 6.4% 성장. 독일과 일본이 이끄는 사이즈 설계와 PB 기회."
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "미백 스트립 처방 비교: HP·PAP·퍼옥사이드 프리 | YADA",
+      "description": "과산화수소, PAP, 퍼옥사이드 프리의 차이와 시장·클레임·민감성에 따른 선택법, 샘플 테스트 포인트 비교."
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "OEM 구강케어 MOQ가 높은 이유와 낮추는 법 | YADA",
+      "description": "MOQ는 제품이 아니라 포장 인쇄 로트와 셋업에서 나온다. 첫 주문을 현실적인 최소 로트에 맞추는 설계와 리드타임 구성."
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "치과 클리닉 소모품 조달: 매번 다른 팩을 피하는 방법 | YADA",
+      "description": "치과 소모품 발주에서 중요한 것은 일관성. 사양 고정 정기 주문, 문서, PB 소모품의 진행법을 해설."
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "호텔·여행 구강케어 키트: 2027년 PB 승부처 | YADA",
+      "description": "어메니티 키트는 진입이 쉽고 재구매가 꾸준한 PB 시장. 호텔이 요구하는 사양과 키트 구성 방법을 소개."
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "2027년 에코 구강케어: PLA·대나무·리필·설득력 있는 소구 | YADA",
+      "description": "지속가능성은 가산점이 아니라 입점 조건. PLA, 대나무, 리필, 종이 패키지의 실제와 포장에 쓸 수 있는 클레임 정리."
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "한국 바이어는 Naver에서 구강케어를 어떻게 검색하는가 | YADA",
+      "description": "한국 웹 검색의 절반은 Naver. OEM·PB라는 거래어와 한국어 제품명 조합 검색의 실태와 게시해야 할 페이지."
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "일본 구강케어 시장에서 '치간칫솔'이 검색을 만드는 이유 | YADA",
+      "description": "고령화와 건강 지향으로 커지는 일본 치간 청소 시장. 치간칫솔, 치실, OEM·PB 키워드와 게시해야 할 내용."
+    }
+  }
+}
