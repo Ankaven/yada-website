@@ -641,6 +641,7 @@ function buildLanguages(ctx) {
     fs.writeFileSync(file, en.html);
 
     extra.forEach((lang) => {
+      const pathMetaForThis = pathMeta[lang.code] || {};
       let r = localize(enHtml, rel, lang.code);
       // --- Per-language SEO metadata override (title / description / og / twitter) ---
       try {
@@ -657,8 +658,8 @@ function buildLanguages(ctx) {
             r.html = r.html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + nt.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>');
             r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
-          } else if (metaTitleByPath && metaTitleByPath[rel]) {
-            const nt = metaTitleByPath[rel];
+          } else if (pathMetaForThis[rel] && pathMetaForThis[rel].title) {
+            const nt = pathMetaForThis[rel].title;
             r.html = r.html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + nt.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>');
             r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
@@ -668,8 +669,8 @@ function buildLanguages(ctx) {
             r.html = r.html.replace(/(<meta name="description" content=")[^"]*(")/, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
-          } else if (metaDescByPath && metaDescByPath[rel]) {
-            const nd = metaDescByPath[rel];
+          } else if (pathMetaForThis[rel] && pathMetaForThis[rel].description) {
+            const nd = pathMetaForThis[rel].description;
             r.html = r.html.replace(/(<meta name="description" content=")[^"]*(")/, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
