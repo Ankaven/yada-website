@@ -642,6 +642,25 @@ function buildLanguages(ctx) {
     } catch (e) { /* ignore */ }
   });
 
+  // Cache-busting for /assets/img/*: Cloudflare serves images with
+  // `Cache-Control: public, max-age=31536000, immutable`, so replacing an
+  // image without changing its URL leaves old copies in browsers. Append
+  // ?v=<file mtime> to every reference to an existing image file.
+  const imgVer = {};
+  const imgDir = path.join(ROOT, 'assets', 'img');
+  try {
+    fs.readdirSync(imgDir).forEach((f) => {
+      try { imgVer[f] = String(fs.statSync(path.join(imgDir, f)).mtimeMs).slice(-9); } catch (e) {}
+    });
+  } catch (e) {}
+  const addImgVersion = (html) => {
+    return html.replace(/(["'(])([^"'()]*?)(?:\/)?assets\/img\/([A-Za-z0-9._-]+?\.(?:jpg|jpeg|png|webp|gif))(\?[^"'()<> ]*)?(["')])/g, (m, pre, dirPart, file, q, post) => {
+      const ver = imgVer[file];
+      if (!ver) return m;
+      return pre + dirPart + 'assets/img/' + file + '?v=' + ver + post;
+    });
+  };
+
   // Patch the English pages in place (hreflang + lang/dir + switcher) and
   // write the translated copies for every other language.
   pageList.forEach((rel) => {
@@ -649,6 +668,7 @@ function buildLanguages(ctx) {
     const enHtml = fs.readFileSync(file, 'utf8');
 
     const en = localize(enHtml, rel, source);
+    en.html = addImgVersion(en.html);
     fs.writeFileSync(file, en.html);
 
     extra.forEach((lang) => {
@@ -702,6 +722,7 @@ function buildLanguages(ctx) {
           }
         }
       } catch (e) { /* ignore h1 override errors */ }
+      r.html = addImgVersion(r.html);
       const outFile = path.join(DIST, lang.code, rel);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });
       fs.writeFileSync(outFile, r.html);
