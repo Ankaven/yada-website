@@ -657,7 +657,10 @@ function buildLanguages(ctx) {
     return html.replace(/(["'(])([^"'()]*?)(?:\/)?assets\/img\/([A-Za-z0-9._-]+?\.(?:jpg|jpeg|png|webp|gif))(\?[^"'()<> ]*)?(["')])/g, (m, pre, dirPart, file, q, post) => {
       const ver = imgVer[file];
       if (!ver) return m;
-      return pre + dirPart + 'assets/img/' + file + '?v=' + ver + post;
+      // dirPart holds the directory prefix without the trailing slash (e.g. '..' or '' or '/de').
+      // Re-attach the slash unless the prefix already ends with one.
+      const sep = (dirPart && !dirPart.endsWith('/')) ? '/' : '';
+      return pre + dirPart + sep + 'assets/img/' + file + '?v=' + ver + post;
     });
   };
 
