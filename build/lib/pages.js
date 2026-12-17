@@ -696,7 +696,7 @@ function about(ctx) {
     '        </div>\n' +
     '      </div>\n' +
     '      <div class="split__media">\n' +
-    '        <img src="assets/img/product-floss-picks.jpg" alt="Dental floss picks arranged for inspection" width="900" height="813" loading="lazy">\n' +
+    '        <img src="assets/img/product-floss-picks.jpg" alt="Compact black dental floss pick with bamboo charcoal floss" width="900" height="813" loading="lazy">\n' +
     '      </div>\n' +
     '    </div>\n' +
     '  </section>\n\n' +
