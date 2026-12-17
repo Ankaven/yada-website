@@ -620,6 +620,17 @@ function buildLanguages(ctx) {
     return { html: out, hits: st.hits, missing: st.missing };
   }
 
+  // Optional per-language path-based metadata overrides for pages whose titles
+  // are generated (products, blog posts): content/i18n/meta-paths-<code>.json
+  // Format: { "products/dental-floss.html": { "title": "...", "description": "..." } }
+  const pathMeta = {};
+  extra.forEach((lang) => {
+    try {
+      const p = path.join(ROOT, 'content', 'i18n', 'meta-paths-' + lang.code + '.json');
+      if (fs.existsSync(p)) pathMeta[lang.code] = JSON.parse(fs.readFileSync(p, 'utf8'));
+    } catch (e) { /* ignore */ }
+  });
+
   // Patch the English pages in place (hreflang + lang/dir + switcher) and
   // write the translated copies for every other language.
   pageList.forEach((rel) => {
@@ -630,7 +641,41 @@ function buildLanguages(ctx) {
     fs.writeFileSync(file, en.html);
 
     extra.forEach((lang) => {
-      const r = localize(enHtml, rel, lang.code);
+      let r = localize(enHtml, rel, lang.code);
+      // --- Per-language SEO metadata override (title / description / og / twitter) ---
+      try {
+        const metaPath = path.join(ROOT, 'content', 'i18n', 'meta-' + lang.code + '.json');
+        if (fs.existsSync(metaPath)) {
+          const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+          const enTitle = (/<title>([\s\S]*?)<\/title>/.exec(enHtml) || [])[1] || '';
+          const enDesc = (/<meta name="description" content="([^"]*)"/.exec(enHtml) || [])[1] || '';
+          const unesc = (x) => String(x).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+          const enT = unesc(enTitle.trim());
+          const enD = unesc(enDesc.trim());
+          if (meta['title::' + enT]) {
+            const nt = meta['title::' + enT];
+            r.html = r.html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + nt.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>');
+            r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+            r.html = r.html.replace(/(<meta name="twitter:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+          } else if (metaTitleByPath && metaTitleByPath[rel]) {
+            const nt = metaTitleByPath[rel];
+            r.html = r.html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + nt.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>');
+            r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+            r.html = r.html.replace(/(<meta name="twitter:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+          }
+          if (meta['desc::' + enD]) {
+            const nd = meta['desc::' + enD];
+            r.html = r.html.replace(/(<meta name="description" content=")[^"]*(")/, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+            r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+            r.html = r.html.replace(/(<meta name="twitter:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+          } else if (metaDescByPath && metaDescByPath[rel]) {
+            const nd = metaDescByPath[rel];
+            r.html = r.html.replace(/(<meta name="description" content=")[^"]*(")/, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+            r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+            r.html = r.html.replace(/(<meta name="twitter:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
+          }
+        }
+      } catch (e) { /* ignore metadata errors */ }
       const outFile = path.join(DIST, lang.code, rel);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });
       fs.writeFileSync(outFile, r.html);
