@@ -583,7 +583,9 @@ function buildLanguages(ctx) {
     let out = isSource ? html : i18n.translateHtml(html, dict, st);
 
     // <html lang="en"> -> <html lang="ru" dir="ltr">
-    out = out.replace(/<html lang="[^"]*">/, '<html lang="' + code + '" dir="' + (lang.dir || 'ltr') + '">');
+    // html lang uses the BCP-47 language tag (e.g. /jp/ -> lang="ja"), not the
+    // URL folder code.
+    out = out.replace(/<html lang="[^"]*">/, '<html lang="' + (lang.hreflang || code) + '" dir="' + (lang.dir || 'ltr') + '">');
 
     const canonicalPath = pagePath === 'index.html' ? '' : pagePath.replace(/\.html$/, '');
     const canonical = siteUrl + '/' + (isSource ? '' : code + '/') + canonicalPath;
