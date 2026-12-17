@@ -36,7 +36,18 @@ function loadLanguages() {
 }
 
 function loadDict(code) {
-  const file = path.join(I18N_DIR, code + '.json');
+  // Dictionary file is content/i18n/<dict>.json. A language entry may map a
+  // URL code to a differently-named dictionary (e.g. jp -> ja). Fall back to
+  // <code>.json for every other language.
+  let file = path.join(I18N_DIR, code + '.json');
+  try {
+    const langs = (loadLanguages().languages || []);
+    const hit = langs.find((l) => l.code === code && l.dict);
+    if (hit && hit.dict && fs.existsSync(path.join(I18N_DIR, hit.dict + '.json'))) {
+      file = path.join(I18N_DIR, hit.dict + '.json');
+    }
+  } catch (e) { /* keep default */ }
+  if (!fs.existsSync(file)) file = path.join(I18N_DIR, 'ja.json');
   if (!fs.existsSync(file)) return {};
   try {
     const raw = JSON.parse(fs.readFileSync(file, 'utf8'));
@@ -148,7 +159,10 @@ function hreflangLinks(siteUrl, pagePath, languages, source) {
   const lines = [];
   languages.forEach((l) => {
     const href = base + '/' + cleanPath(l.code, pagePath, src);
-    lines.push('<link rel="alternate" hreflang="' + l.code + '" href="' + href + '">');
+    // hreflang uses the language subtag: code is the URL folder, hreflang is
+    // the ISO 639 language tag where it differs (e.g. URL /jp/ -> hreflang ja).
+    const hreflang = l.hreflang || l.code;
+    lines.push('<link rel="alternate" hreflang="' + hreflang + '" href="' + href + '">');
   });
   // x-default points at English.
   lines.push('<link rel="alternate" hreflang="x-default" href="' + base + '/' + cleanPath(src, pagePath, src) + '">');
