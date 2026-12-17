@@ -7,7 +7,7 @@ order: "6"
 tag: Rinse
 category: Oral care
 image: product-mouthwash.jpg
-image_alt: Two clear mouthwash bottles with blank labels and a measuring cap
+image_alt: Gift-box mouthwash bottles in green, orange, pink and purple flavours
 summary: Alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.
 seo_title: Private Label Mouthwash OEM & Wholesale Supplier | YADA
 seo_description: "Private label mouthwash manufacturing in Shenzhen: alcohol-free, fluoride and herbal formulations, bottles from 100 ml travel to 1 L, custom branding for retail and clinics."
