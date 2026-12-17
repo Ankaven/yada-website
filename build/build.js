@@ -689,6 +689,17 @@ function buildLanguages(ctx) {
           }
         }
       } catch (e) { /* ignore metadata errors */ }
+      // --- Per-language H1 override (from meta-paths.json "h1" field) ---
+      try {
+        const metaPathsPath2 = path.join(ROOT, 'content', 'i18n', 'meta-paths.json');
+        if (fs.existsSync(metaPathsPath2)) {
+          const mp2 = JSON.parse(fs.readFileSync(metaPathsPath2, 'utf8'))[lang.code] || {};
+          const h1Override = mp2[rel] && mp2[rel].h1;
+          if (h1Override) {
+            r.html = r.html.replace(/<h1>[\s\S]*?<\/h1>/, '<h1>' + h1Override.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</h1>');
+          }
+        }
+      } catch (e) { /* ignore h1 override errors */ }
       const outFile = path.join(DIST, lang.code, rel);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });
       fs.writeFileSync(outFile, r.html);
