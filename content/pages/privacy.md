@@ -3,14 +3,14 @@ title: Privacy Policy
 slug: privacy
 hero_description: "Last updated: 1 December 2026"
 seo_title: Privacy Policy | YADA Oral Care
-seo_description: How Shenzhen JiaYu Medical Technology Co., Ltd. (YADA Oral Care) collects, uses and protects personal data when you use our website or contact us.
+seo_description: How Shenzhen JiaYu Medical Devices Co., Ltd. (YADA Oral Care) collects, uses and protects personal data when you use our website or contact us.
 ---
 
-This Privacy Policy explains how **Shenzhen JiaYu Medical Technology Co., Ltd.** ("we", "us", "our"), trading as YADA Oral Care, handles personal data when you visit <a href="https://www.jyyada.com/">www.jyyada.com</a> (the "Website") or contact us. We keep this policy short and factual because we collect very little data.
+This Privacy Policy explains how **Shenzhen JiaYu Medical Devices Co., Ltd.** ("we", "us", "our"), trading as YADA Oral Care, handles personal data when you visit <a href="https://www.jyyada.com/">www.jyyada.com</a> (the "Website") or contact us. We keep this policy short and factual because we collect very little data.
 
 ## 1. Who is responsible for your data
 
-| Data controller | Shenzhen JiaYu Medical Technology Co., Ltd. |
+| Data controller | Shenzhen JiaYu Medical Devices Co., Ltd. |
 | --- | --- |
 | Address | Building A2, 3A21, Fuhai Industrial Park, Fuyong Community, Fuyong Street, Shenzhen, 518100, China |
 | Email | [wendy@jyyada.com](mailto:wendy@jyyada.com) |
