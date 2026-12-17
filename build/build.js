@@ -305,7 +305,7 @@ function llmsTxt(ctx) {
   lines.push('## Languages');
   lines.push('');
   lines.push('This site is English at the root, with translated versions for Russian, Spanish, French, German, Arabic, Japanese, Thai and Korean.');
-  lines.push('Alternate-language versions are served under /ru/, /es/, /fr/, /de/, /ar/, /ja/, /th/ and /ko/ (for example ' + base + '/ru/products).');
+  lines.push('Alternate-language versions are served under /ru/, /es/, /fr/, /de/, /ar/, /jp/, /th/ and /ko/ (for example ' + base + '/ru/products).');
   lines.push('');
 
   lines.push('## Optional');
@@ -379,7 +379,7 @@ function llmsFullTxt(ctx) {
   }
   lines.push('## Languages');
   lines.push('');
-  lines.push('Translated versions: /ru/, /es/, /fr/, /de/, /ar/, /ja/, /th/, /ko/ — e.g. ' + base + '/ja/products. Root is English.');
+  lines.push('Translated versions: /ru/, /es/, /fr/, /de/, /ar/, /jp/, /th/, /ko/ — e.g. ' + base + '/jp/products. Root is English.');
   lines.push('');
   return lines.join('\n');
 }
