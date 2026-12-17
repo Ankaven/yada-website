@@ -7,7 +7,7 @@ order: "5"
 tag: Brushes
 category: Oral care
 image: product-toothbrush.jpg
-image_alt: Four bamboo toothbrushes with black and white bristles
+image_alt: Bamboo toothbrushes with black and white bristles and a bamboo toothbrush holder
 summary: Manual brushes for adult, sensitive and children's segments, plus replacement heads for electric systems.
 seo_title: Private Label Toothbrushes OEM Manufacturer China | YADA
 seo_description: "Private label toothbrushes manufactured in Shenzhen: adult, sensitive and children's manual brushes plus electric replacement heads, custom bristle pattern and colours."
