@@ -258,12 +258,8 @@ function productsIndex(ctx) {
       '@type': 'ListItem',
       position: i + 1,
       item: {
-        '@type': 'Product',
+        '@type': 'WebPage',
         name: p.data.title,
-        category: p.data.category,
-        brand: { '@type': 'Brand', name: ctx.site.brand },
-        description: p.data.summary,
-        image: ctx.site.url.replace(/\/$/, '') + '/assets/img/' + p.data.image,
         url: ctx.site.url.replace(/\/$/, '') + '/products/' + p.data.slug + '.html'
       }
     }))
@@ -362,20 +358,15 @@ function productDetail(ctx, product) {
   };
   if (d.sku) productLd.sku = d.sku;
   if (d.brand) productLd.brand.name = d.brand;
+  // B2B / OEM products are quoted per enquiry — there is no public price, so we do NOT
+  // emit a price-bearing Offer (a placeholder 0.00 price is a structured-data policy
+  // violation and makes Google treat the page as a merchant listing with no real price).
+  // The Product block is still valid for product snippets (name + image + brand).
   productLd.offers = {
     '@type': 'Offer',
     url: base + '/products/' + d.slug + '.html',
     availability: 'https://schema.org/InStock',
-    priceCurrency: 'USD',
-    price: '0.00',
-    priceValidUntil: '2027-12-31',
     description: 'Price on request — B2B private label / OEM quotation (MOQ, specification and lead time confirmed per enquiry).',
-    priceSpecification: {
-      '@type': 'PriceSpecification',
-      price: '0.00',
-      priceCurrency: 'USD',
-      valueAddedTaxIncluded: false
-    },
     seller: { '@type': 'Organization', '@id': base + '/#organization', name: ctx.company.legal_name }
   };
 
