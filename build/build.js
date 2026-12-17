@@ -645,9 +645,12 @@ function buildLanguages(ctx) {
       let r = localize(enHtml, rel, lang.code);
       // --- Per-language SEO metadata override (title / description / og / twitter) ---
       try {
-        const metaPath = path.join(ROOT, 'content', 'i18n', 'meta-' + lang.code + '.json');
-        if (fs.existsSync(metaPath)) {
-          const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+        const metaIndex = path.join(ROOT, 'content', 'i18n', 'meta.json');
+        const metaPathsPath = path.join(ROOT, 'content', 'i18n', 'meta-paths.json');
+        const metaAll = fs.existsSync(metaIndex) ? (JSON.parse(fs.readFileSync(metaIndex, 'utf8'))[lang.code] || {}) : {};
+        const metaPathAll = fs.existsSync(metaPathsPath) ? (JSON.parse(fs.readFileSync(metaPathsPath, 'utf8'))[lang.code] || {}) : {};
+        const meta = Object.assign({}, metaAll, metaPathAll[rel] ? { ['__path']: metaPathAll[rel] } : {});
+        {
           const enTitle = (/<title>([\s\S]*?)<\/title>/.exec(enHtml) || [])[1] || '';
           const enDesc = (/<meta name="description" content="([^"]*)"/.exec(enHtml) || [])[1] || '';
           const unesc = (x) => String(x).replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
@@ -658,7 +661,7 @@ function buildLanguages(ctx) {
             r.html = r.html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + nt.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>');
             r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
-          } else if (pathMetaForThis[rel] && pathMetaForThis[rel].title) {
+          } else if (metaPathAll && metaPathAll[rel] && metaPathAll[rel].title) {
             const nt = pathMetaForThis[rel].title;
             r.html = r.html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + nt.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>');
             r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
@@ -669,7 +672,7 @@ function buildLanguages(ctx) {
             r.html = r.html.replace(/(<meta name="description" content=")[^"]*(")/, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
-          } else if (pathMetaForThis[rel] && pathMetaForThis[rel].description) {
+          } else if (metaPathAll && metaPathAll[rel] && metaPathAll[rel].description) {
             const nd = pathMetaForThis[rel].description;
             r.html = r.html.replace(/(<meta name="description" content=")[^"]*(")/, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
