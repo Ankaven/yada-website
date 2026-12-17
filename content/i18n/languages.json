@@ -57,7 +57,8 @@
       "dir": "ltr",
       "ogLocale": "ja_JP",
       "status": "live",
-      "dict": "ja"
+      "dict": "ja",
+      "hreflang": "ja"
     },
     {
       "code": "th",
