@@ -7,7 +7,7 @@ order: "2"
 tag: Picks
 category: Oral care
 image: product-floss-picks.jpg
-image_alt: Dental floss picks in white and mint green
+image_alt: Compact black dental floss pick with bamboo charcoal floss
 summary: Single-line, dual-line and serrated-tail picks with ergonomic handles, in bag, box, blister or bulk packing.
 seo_title: Dental Floss Picks Wholesale — Private Label OEM Supplier | YADA
 seo_description: "Wholesale dental floss picks from a Shenzhen manufacturer: single-line, dual-line and serrated-tail picks, custom handle colours, pack counts and private label packaging. Request a quote."
