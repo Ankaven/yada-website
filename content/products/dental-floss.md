@@ -7,7 +7,7 @@ order: "1"
 tag: Floss
 category: Oral care
 image: product-floss.jpg
-image_alt: White dental floss spool with a length of floss drawn out
+image_alt: Blue tooth-shaped dental floss dispenser with mint leaves
 summary: Nylon, PTFE, UHMWPE and expanding floss. Waxed or unwaxed, flavoured or plain, in spools, boxes or travel cases.
 seo_title: Private Label Dental Floss Manufacturer China | OEM/ODM — YADA
 seo_description: "Private label dental floss manufacturer in Shenzhen, China: waxed or unwaxed nylon, PTFE and UHMWPE floss, custom flavour, length and packaging. OEM/ODM, MOQ and samples on request."
