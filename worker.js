@@ -211,6 +211,14 @@ export default {
     // /news was never a page on this site, but Bing indexed it under the old
     // site title. Send it to the news-like content (the blog) with a 301 so
     // the stale URL stops 404-ing and its signals merge into /blog.
+    // Japanese moved from /ja/ to the ISO country code /jp/. Keep every old
+    // /ja/ URL working with a permanent redirect (search signals merge).
+    if (url.pathname === '/ja' || url.pathname.startsWith('/ja/')) {
+      const target = new URL('/jp' + url.pathname.slice(3) + (url.pathname === '/ja' ? '/' : ''), url.origin);
+      target.search = url.search;
+      return Response.redirect(target.toString(), 301);
+    }
+
     if (url.pathname === '/news' || url.pathname === '/news/') {
       const target = new URL('/blog', url.origin);
       target.search = url.search;
