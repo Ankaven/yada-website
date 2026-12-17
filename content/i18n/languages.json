@@ -1,15 +1,79 @@
 {
-  "_comment": "Site languages. English is the source of truth (served at /). Every other language is built into /<code>/ from the English page plus a translation dictionary in content/i18n/<code>.json.",
+  "_comment": "Site languages. English is the source of truth (served at /). Every other language is built into /<code>/ from the English page plus a translation dictionary in content/i18n/<dict>.json. `code` is the URL/hreflang code; `dict` is the dictionary file (defaults to code).",
   "source": "en",
   "languages": [
-    { "code": "en", "name": "English",    "native": "English",   "dir": "ltr", "ogLocale": "en_US", "status": "live" },
-    { "code": "ru", "name": "Russian",    "native": "Русский",   "dir": "ltr", "ogLocale": "ru_RU", "status": "live" },
-    { "code": "es", "name": "Spanish",    "native": "Español",   "dir": "ltr", "ogLocale": "es_ES", "status": "live" },
-    { "code": "fr", "name": "French",     "native": "Français",  "dir": "ltr", "ogLocale": "fr_FR", "status": "live" },
-    { "code": "de", "name": "German",     "native": "Deutsch",   "dir": "ltr", "ogLocale": "de_DE", "status": "live" },
-    { "code": "ar", "name": "Arabic",     "native": "العربية",   "dir": "rtl", "ogLocale": "ar_AR", "status": "live" },
-    { "code": "ja", "name": "Japanese",   "native": "日本語",    "dir": "ltr", "ogLocale": "ja_JP", "status": "live" },
-    { "code": "th", "name": "Thai",       "native": "ไทย",       "dir": "ltr", "ogLocale": "th_TH", "status": "live" },
-    { "code": "ko", "name": "Korean",     "native": "한국어",    "dir": "ltr", "ogLocale": "ko_KR", "status": "live" }
+    {
+      "code": "en",
+      "name": "English",
+      "native": "English",
+      "dir": "ltr",
+      "ogLocale": "en_US",
+      "status": "live"
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "native": "Русский",
+      "dir": "ltr",
+      "ogLocale": "ru_RU",
+      "status": "live"
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "native": "Español",
+      "dir": "ltr",
+      "ogLocale": "es_ES",
+      "status": "live"
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "native": "Français",
+      "dir": "ltr",
+      "ogLocale": "fr_FR",
+      "status": "live"
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "native": "Deutsch",
+      "dir": "ltr",
+      "ogLocale": "de_DE",
+      "status": "live"
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "native": "العربية",
+      "dir": "rtl",
+      "ogLocale": "ar_AR",
+      "status": "live"
+    },
+    {
+      "code": "jp",
+      "name": "Japanese",
+      "native": "日本語",
+      "dir": "ltr",
+      "ogLocale": "ja_JP",
+      "status": "live",
+      "dict": "ja"
+    },
+    {
+      "code": "th",
+      "name": "Thai",
+      "native": "ไทย",
+      "dir": "ltr",
+      "ogLocale": "th_TH",
+      "status": "live"
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "native": "한국어",
+      "dir": "ltr",
+      "ogLocale": "ko_KR",
+      "status": "live"
+    }
   ]
 }
