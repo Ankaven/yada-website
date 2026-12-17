@@ -526,5 +526,71 @@
       "title": "일본 구강케어 시장에서 '치간칫솔'이 검색을 만드는 이유 | YADA",
       "description": "고령화와 건강 지향으로 커지는 일본 치간 청소 시장. 치간칫솔, 치실, OEM·PB 키워드와 게시해야 할 내용."
     }
+  },
+  "jp": {
+    "products/dental-floss.html": {
+      "title": "プライベートブランド デンタルフロス OEM メーカー | YADA",
+      "description": "デンタルフロス（ナイロン・PTFE・UHMWPE・エキスパンディング）のプライベートブランド/OEM製造。フレーバー・長さ・パッケージをカスタマイズ、深圳の工場から世界へ。"
+    },
+    "products/floss-picks.html": {
+      "title": "フロスピック（糸ようじ）OEM メーカー・卸売 | YADA",
+      "description": "デンタルフロスピックのOEM/ODM製造。デュアルライン・100本パック・子ども用など、プライベートブランド向けに卸売対応。"
+    },
+    "products/interdental-brushes.html": {
+      "title": "歯間ブラシ OEM メーカー・プライベートブランド | YADA",
+      "description": "歯間ブラシのOEM製造。サイズ0〜8、L字型・I字型、シリコン・ゴムタイプ。薬局・歯科医院向けプライベートブランド対応。"
+    },
+    "products/whitening-strips.html": {
+      "title": "歯のホワイトニングシート OEM メーカー | YADA",
+      "description": "ホワイトニングストリップのOEM/ODM製造。過酸化水素・PAP・ノンペルオキサイド、味・パッケージをカスタマイズ。"
+    },
+    "products/toothbrushes.html": {
+      "title": "歯ブラシ OEM メーカー・プライベートブランド | YADA",
+      "description": "歯ブラシのOEM製造。大人用・子ども用・感応歯用・ホテルアメニティまで、ロゴ印刷のプライベートブランド対応。"
+    },
+    "products/mouthwash.html": {
+      "title": "マウスウォッシュ OEM メーカー・卸売 | YADA",
+      "description": "マウスウォッシュ（洗口液）のOEM製造。ノンアルコール・フッ素・ハーブ処方、1000mlまでボトルカスタマイズ。"
+    },
+    "products/clinic-consumables.html": {
+      "title": "歯科医院用 消耗品 卸売・OEM | YADA",
+      "description": "歯科消耗品の卸売とOEM。使い捨て診療キット、エプロン、綿ロール、使い捨て器具など、定期購入に対応。"
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "PFASフリーのデンタルフロス：EUバイヤーが今確認する三つのこと | YADA",
+      "description": "EUのPFAS規制で、薬局・小売バイヤーはフロスの原材料とコーティングの証明を求めるようになった。PTFEの扱いと、供給先に聞くべき質問を解説。"
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "歯間ブラシが歯間清掃の主役に：2027年に向けた市場トレンドとOEM機会 | YADA",
+      "description": "歯間清掃市場は2026年約38億ドル、年6.4%成長。日本とドイツが牽引し、サイズ設計とプライベートブランドの機会が拡大している。"
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "ホワイトニングストリップの処方比較：HP・PAP・ノンペルオキサイド | YADA",
+      "description": "過酸化水素、PAP、ノンペルオキサイドの違いと、市場・訴求・感応歯に応じた選び方、試作で確認すべきポイントを比較。"
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "OEM口腔ケアのMOQ（最小ロット）が高い理由と下げ方 | YADA",
+      "description": "MOQは製品ではなくパッケージの印刷ロットと段取りで決まる。最初の注文を現実的な最小ロットに収める設計方法と納期の内訳を解説。"
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "歯科クリニックの消耗品調達：毎回違うパックを避ける方法 | YADA",
+      "description": "歯科医院の消耗品発注で大切なのは一貫性。仕様を固定した定期発注、ドキュメント、プライベートブランド化の進め方を解説。"
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "ホテル・旅行用オーラルケアキット：2027年に狙うプライベートブランド | YADA",
+      "description": "アメニティキットは参入しやすく、リピート性のあるプライベートブランド市場。ホテル事業者が求める仕様とキットの組み方を紹介。"
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "2027年のエコ口腔ケア：PLA・竹・詰め替え・信頼できる訴求 | YADA",
+      "description": "サステナブルはもう加点項目ではなく上場条件。PLA、竹、詰め替え、紙パッケージの実際と、パッケージに書けるクレームを整理。"
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "韓国のバイヤーはNaverでどう口腔ケアを探すか | YADA",
+      "description": "韓国のウェブ検索は約半分がNaver。OEM・PBという取引語と韓国語の製品名を組み合わせた検索の実態と、掲載すべきページを解説。"
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "日本の口腔ケア市場で「歯間ブラシ」が検索を稼ぐ理由 | YADA",
+      "description": "高齢化と健康志向で拡大する日本の歯間清掃市場。歯間ブラシ、デンタルフロス、OEM・プライベートブランドのキーワードと発信すべき内容。"
+    }
   }
 }
