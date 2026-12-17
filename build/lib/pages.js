@@ -866,6 +866,10 @@ function blogPost(ctx, post, index) {
     '        <a class="btn btn--primary btn--sm" href="../contact.html#enquiry">Send an enquiry</a>\n' +
     '        <a class="btn btn--ghost btn--sm" href="../products.html">Browse the product range</a>\n' +
     '      </div>\n' +
+    '      <p style="margin-top:14px;font-size:0.9rem">' +
+    '        Follow new guides and factory updates on <a href="' + (ctx.social.facebook || 'https://www.facebook.com/JYYADA') + '" target="_blank" rel="noopener noreferrer">Facebook</a>' +
+    '        or message us on <a href="' + (ctx.social.whatsapp || 'https://wa.me/8613421350239') + '" target="_blank" rel="noopener noreferrer">WhatsApp</a>.' +
+    '      </p>\n' +
     '    </div>\n\n' +
     '    <nav class="post-nav" aria-label="Article navigation">\n' +
     '      <a href="../blog.html">&larr; Back to all articles</a>\n' +
