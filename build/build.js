@@ -137,7 +137,7 @@ function buildSitemap(ctx, routes) {
         alternates = languages
           .map((l) => {
             const href = base + '/' + (l.code === source ? '' : l.code + '/') + clean;
-            return '\n    <xhtml:link rel="alternate" hreflang="' + l.code + '" href="' + href + '"/>';
+            return '\n    <xhtml:link rel="alternate" hreflang="' + (l.hreflang || l.code) + '" href="' + href + '"/>';
           })
           .join('') +
           '\n    <xhtml:link rel="alternate" hreflang="x-default" href="' + base + '/' + clean + '"/>';
