@@ -645,10 +645,12 @@ function buildLanguages(ctx) {
       let r = localize(enHtml, rel, lang.code);
       // --- Per-language SEO metadata override (title / description / og / twitter) ---
       try {
+        if (rel === 'products/dental-floss.html') { console.log('  [meta-debug] lang=' + lang.code + ' rel=' + rel); }
         const metaIndex = path.join(ROOT, 'content', 'i18n', 'meta.json');
         const metaPathsPath = path.join(ROOT, 'content', 'i18n', 'meta-paths.json');
         const metaAll = fs.existsSync(metaIndex) ? (JSON.parse(fs.readFileSync(metaIndex, 'utf8'))[lang.code] || {}) : {};
         const metaPathAll = fs.existsSync(metaPathsPath) ? (JSON.parse(fs.readFileSync(metaPathsPath, 'utf8'))[lang.code] || {}) : {};
+        if (rel === 'products/dental-floss.html') { console.log('  [meta-debug] keys=' + Object.keys(metaPathAll).length + ' has=' + (!!metaPathAll[rel]) + ' title=' + (metaPathAll[rel] ? metaPathAll[rel].title : 'none')); }
         const meta = Object.assign({}, metaAll, metaPathAll[rel] ? { ['__path']: metaPathAll[rel] } : {});
         {
           const enTitle = (/<title>([\s\S]*?)<\/title>/.exec(enHtml) || [])[1] || '';
