@@ -7,7 +7,7 @@ order: "7"
 tag: Clinic
 category: Dental supplies
 image: product-clinic.jpg
-image_alt: Flat lay of dental clinic consumables with instrument tray
+image_alt: Disposable dental instrument kit with mirror, cotton and gauze bib
 summary: Disposable oral care kits, examination sets and everyday clinic supplies for dental practices and wholesalers.
 seo_title: Dental Clinic Consumables Wholesale & OEM | Shenzhen | YADA
 seo_description: "Dental clinic consumables wholesale from Shenzhen: disposable oral care kits, examination sets, cotton rolls and patient bibs, packed for clinical workflows and repeat orders."
