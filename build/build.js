@@ -624,6 +624,15 @@ function buildLanguages(ctx) {
   // are generated (products, blog posts): content/i18n/meta-paths-<code>.json
   // Format: { "products/dental-floss.html": { "title": "...", "description": "..." } }
   const pathMeta = {};
+  try {
+    const metaPathsPath0 = path.join(ROOT, 'content', 'i18n', 'meta-paths.json');
+    if (fs.existsSync(metaPathsPath0)) {
+      const allMetaPaths = JSON.parse(fs.readFileSync(metaPathsPath0, 'utf8'));
+      extra.forEach((lang) => {
+        if (allMetaPaths[lang.code] && Object.keys(allMetaPaths[lang.code]).length) pathMeta[lang.code] = allMetaPaths[lang.code];
+      });
+    }
+  } catch (e) { /* ignore */ }
   extra.forEach((lang) => {
     try {
       const p = path.join(ROOT, 'content', 'i18n', 'meta-paths-' + lang.code + '.json');
@@ -645,12 +654,10 @@ function buildLanguages(ctx) {
       let r = localize(enHtml, rel, lang.code);
       // --- Per-language SEO metadata override (title / description / og / twitter) ---
       try {
-        if (rel === 'products/dental-floss.html') { console.log('  [meta-debug] lang=' + lang.code + ' rel=' + rel); }
         const metaIndex = path.join(ROOT, 'content', 'i18n', 'meta.json');
         const metaPathsPath = path.join(ROOT, 'content', 'i18n', 'meta-paths.json');
         const metaAll = fs.existsSync(metaIndex) ? (JSON.parse(fs.readFileSync(metaIndex, 'utf8'))[lang.code] || {}) : {};
         const metaPathAll = fs.existsSync(metaPathsPath) ? (JSON.parse(fs.readFileSync(metaPathsPath, 'utf8'))[lang.code] || {}) : {};
-        if (rel === 'products/dental-floss.html') { console.log('  [meta-debug] keys=' + Object.keys(metaPathAll).length + ' has=' + (!!metaPathAll[rel]) + ' title=' + (metaPathAll[rel] ? metaPathAll[rel].title : 'none')); }
         const meta = Object.assign({}, metaAll, metaPathAll[rel] ? { ['__path']: metaPathAll[rel] } : {});
         {
           const enTitle = (/<title>([\s\S]*?)<\/title>/.exec(enHtml) || [])[1] || '';
@@ -664,7 +671,7 @@ function buildLanguages(ctx) {
             r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
           } else if (metaPathAll && metaPathAll[rel] && metaPathAll[rel].title) {
-            const nt = pathMetaForThis[rel].title;
+            const nt = metaPathAll[rel].title;
             r.html = r.html.replace(/<title>[\s\S]*?<\/title>/, '<title>' + nt.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</title>');
             r.html = r.html.replace(/(<meta property="og:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:title" content=")[^"]*(")/g, '$1' + nt.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
@@ -675,7 +682,7 @@ function buildLanguages(ctx) {
             r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
           } else if (metaPathAll && metaPathAll[rel] && metaPathAll[rel].description) {
-            const nd = pathMetaForThis[rel].description;
+            const nd = metaPathAll[rel].description;
             r.html = r.html.replace(/(<meta name="description" content=")[^"]*(")/, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta property="og:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
             r.html = r.html.replace(/(<meta name="twitter:description" content=")[^"]*(")/g, '$1' + nd.replace(/&/g, '&amp;').replace(/"/g, '&quot;') + '$2');
