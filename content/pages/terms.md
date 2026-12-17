@@ -6,7 +6,7 @@ seo_title: Terms of Use | YADA Oral Care
 seo_description: The terms that apply when you use the YADA Oral Care website, including intellectual property, product information and limitation of liability.
 ---
 
-These Terms of Use ("Terms") govern your access to and use of the website <a href="https://www.jyyada.com/">www.jyyada.com</a> (the "Website"), operated by **Shenzhen JiaYu Medical Technology Co., Ltd.** ("we", "us", "our"). By using the Website you agree to these Terms. If you do not agree, please stop using the Website.
+These Terms of Use ("Terms") govern your access to and use of the website <a href="https://www.jyyada.com/">www.jyyada.com</a> (the "Website"), operated by **Shenzhen JiaYu Medical Devices Co., Ltd.** ("we", "us", "our"). By using the Website you agree to these Terms. If you do not agree, please stop using the Website.
 
 ## 1. About this Website
 
@@ -31,7 +31,7 @@ Where we state that documentation such as CE conformity or RoHS test reports is 
 
 ## 5. Intellectual property
 
-The Website and its content — including text, graphics, logos, icons, images, layout and software — are owned by us or licensed to us, and are protected by copyright, trademark and other intellectual property laws. YADA and the YADA logo are trademarks of Shenzhen JiaYu Medical Technology Co., Ltd.
+The Website and its content — including text, graphics, logos, icons, images, layout and software — are owned by us or licensed to us, and are protected by copyright, trademark and other intellectual property laws. YADA and the YADA logo are trademarks of Shenzhen JiaYu Medical Devices Co., Ltd.
 
 You may view, print and download content for your own business evaluation, provided you do not remove copyright or trademark notices. You may not copy, reproduce, republish, modify, distribute or commercially exploit any part of the Website without our prior written permission.
 
