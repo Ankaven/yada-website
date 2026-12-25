@@ -363,7 +363,17 @@ function productDetail(ctx, product) {
   // "price / priceCurrency required in offers" error we saw in Search Console. So we
   // simply do not emit an Offer. The Product block (name, image, brand, sku, description)
   // remains valid for product snippets without inventing a fake price.
-  delete productLd.offers;
+  // Restore the price-less B2B Offer: Google requires one of offers / review /
+  // aggregateRating on a Product. Without a price the offer is valid for
+  // product snippets but NOT for merchant listings (no price => not a merchant
+  // listing). We deliberately omit `price`/`priceCurrency` rather than faking 0.
+  productLd.offers = {
+    '@type': 'Offer',
+    url: base + '/products/' + d.slug + '.html',
+    availability: 'https://schema.org/InStock',
+    description: 'Price on request — B2B private label / OEM quotation (MOQ, specification and lead time confirmed per enquiry).',
+    seller: { '@type': 'Organization', '@id': base + '/#organization', name: ctx.company.legal_name }
+  };
 
   const faqLd = (d.faqs && d.faqs.length)
     ? {
