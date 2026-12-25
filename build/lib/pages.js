@@ -358,17 +358,12 @@ function productDetail(ctx, product) {
   };
   if (d.sku) productLd.sku = d.sku;
   if (d.brand) productLd.brand.name = d.brand;
-  // B2B / OEM products are quoted per enquiry — there is no public price, so we do NOT
-  // emit a price-bearing Offer (a placeholder 0.00 price is a structured-data policy
-  // violation and makes Google treat the page as a merchant listing with no real price).
-  // The Product block is still valid for product snippets (name + image + brand).
-  productLd.offers = {
-    '@type': 'Offer',
-    url: base + '/products/' + d.slug + '.html',
-    availability: 'https://schema.org/InStock',
-    description: 'Price on request — B2B private label / OEM quotation (MOQ, specification and lead time confirmed per enquiry).',
-    seller: { '@type': 'Organization', '@id': base + '/#organization', name: ctx.company.legal_name }
-  };
+  // B2B / OEM products are quote-only. Google's Product-snippet rules do NOT require an
+  // Offer at all (name + image is enough), and a price-less Offer triggers the
+  // "price / priceCurrency required in offers" error we saw in Search Console. So we
+  // simply do not emit an Offer. The Product block (name, image, brand, sku, description)
+  // remains valid for product snippets without inventing a fake price.
+  delete productLd.offers;
 
   const faqLd = (d.faqs && d.faqs.length)
     ? {
