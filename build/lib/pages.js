@@ -340,40 +340,16 @@ function productDetail(ctx, product) {
   const related = d.related_post ? ctx.posts.find((p) => p.data.slug === d.related_post) : null;
   const siblings = ctx.products.filter((p) => p.data.slug !== d.slug).slice(0, 3);
 
-  const productLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: d.title,
-    category: d.category,
-    description: d.seo_description || d.summary,
-    image: [base + '/assets/img/' + d.image],
-    brand: { '@type': 'Brand', name: site.brand },
-        manufacturer: {
-      '@type': 'Organization',
-      '@id': base + '/#organization',
-      name: ctx.company.legal_name,
-      url: base + '/'
-    },
-    url: base + '/products/' + d.slug + '.html'
-  };
-  if (d.sku) productLd.sku = d.sku;
-  if (d.brand) productLd.brand.name = d.brand;
-  // B2B / OEM products are quote-only. Google's Product-snippet rules do NOT require an
-  // Offer at all (name + image is enough), and a price-less Offer triggers the
-  // "price / priceCurrency required in offers" error we saw in Search Console. So we
-  // simply do not emit an Offer. The Product block (name, image, brand, sku, description)
-  // remains valid for product snippets without inventing a fake price.
-  // Restore the price-less B2B Offer: Google requires one of offers / review /
-  // aggregateRating on a Product. Without a price the offer is valid for
-  // product snippets but NOT for merchant listings (no price => not a merchant
-  // listing). We deliberately omit `price`/`priceCurrency` rather than faking 0.
-  productLd.offers = {
-    '@type': 'Offer',
-    url: base + '/products/' + d.slug + '.html',
-    availability: 'https://schema.org/InStock',
-    description: 'Price on request — B2B private label / OEM quotation (MOQ, specification and lead time confirmed per enquiry).',
-    seller: { '@type': 'Organization', '@id': base + '/#organization', name: ctx.company.legal_name }
-  };
+  // No Product / Offer structured data on product detail pages.
+  // YADA is a B2B private-label / OEM manufacturer: every product is quote-only and the
+  // catalogue is built per enquiry, so there is no public price. Google only accepts a
+  // Product that carries offers / review / aggregateRating, and an Offer that carries a
+  // real price (> 0). A price-less Offer fails with "price / priceSpecification.price
+  // required in offers" (29 critical errors, 2026-12-25 Search Console), and dropping
+  // only the Offer fails with "offers / review / aggregateRating required". Inventing a
+  // price or a review is a structured-data policy violation, so we publish only what is
+  // actually on the page: FAQPage + BreadcrumbList. No rich result is lost - a
+  // quote-only page was never eligible for a price-based product snippet.
 
   const faqLd = (d.faqs && d.faqs.length)
     ? {
@@ -494,7 +470,6 @@ function productDetail(ctx, product) {
       description: d.seo_description || d.summary,
       image: 'assets/img/' + d.image,
       jsonLd: [
-        productLd,
         faqLd,
         L.breadcrumbLd(ctx, [
           { label: 'Products', href: 'products.html' },
