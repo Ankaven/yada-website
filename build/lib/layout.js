@@ -328,7 +328,7 @@ function postCard(post, prefix) {
     '    <span class="card__tag">' + esc(d.category) + '</span>\n' +
     '    <h3><a href="' + prefix + 'blog/' + esc(d.slug) + '.html">' + esc(d.title) + '</a></h3>\n' +
     '    <p>' + esc(d.seo_description) + '</p>\n' +
-    '    <div class="card__meta"><time datetime="' + esc(d.date) + '">' + esc(require('./content').shortDate(d.date)) + '</time><span>·</span><span>' + esc(d.read_time) + '</span></div>\n' +
+    '    <div class="card__meta"><time datetime="' + esc(new Date(d.date).toISOString().slice(0,10)) + '">' + esc(require('./content').shortDate(d.date)) + '</time><span>·</span><span>' + esc(d.read_time) + '</span></div>\n' +
     '    <a class="card__link" href="' + prefix + 'blog/' + esc(d.slug) + '.html">Read article' + ICONS.arrow + '</a>\n' +
     '  </div>\n' +
     '</article>'
