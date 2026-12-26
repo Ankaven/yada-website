@@ -8,8 +8,8 @@ cover: product-toothbrush.jpg
 cover_alt: Bamboo toothbrush beside a mobile phone showing a digital dental scan, symbolising connected oral care
 cover_w: 900
 cover_h: 813
-seo_title: "Global Dental Industry Trends 2027: AI, 3D Printing, Robotics Data | YADA"
-seo_description: "The 2027 dental industry outlook in numbers: $48bn equipment and consumables, 20%+ growth in AI and 3D printing, robot-assisted implants and the WHO oral health agenda. Sources cited."
+seo_title: "Global Dental Industry Trends 2027: Data Guide | YADA"
+seo_description: "The 2027 dental industry outlook in numbers: a $60bn consumables market, 20%+ AI and 3D printing growth, robot implants and the WHO oral-health agenda."
 ---
 
 The dental industry enters 2027 with an unusual combination of forces: a huge unmet disease burden, the fastest technological shift in its history, and a price reset that is reshaping who profits.
