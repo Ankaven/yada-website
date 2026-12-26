@@ -817,7 +817,7 @@ function blogPost(ctx, post, index) {
     ]) + '\n' +
     '      <h1>' + esc(d.title) + '</h1>\n' +
     '      <div class="post-meta">\n' +
-    '        <time datetime="' + esc(d.date) + '">' + esc(humanDate(d.date)) + '</time>\n' +
+    '        <time datetime="' + esc(new Date(d.date).toISOString().slice(0,10)) + '">' + esc(humanDate(d.date)) + '</time>\n' +
     '        <span>·</span>\n' +
     '        <span>' + esc(d.read_time) + '</span>\n' +
     '        <span>·</span>\n' +
