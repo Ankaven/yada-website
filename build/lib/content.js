@@ -99,8 +99,17 @@ function readCollection(folder) {
   return items;
 }
 
+// Normalise a date value that may be a YAML Date object (js-yaml parses bare
+// ISO timestamps into Date) or a plain string into an ISO string.
+function isoDate(value) {
+  if (!value) return '';
+  if (value instanceof Date) return value.toISOString();
+  return String(value);
+}
+
 /** Format an ISO date as "18 November 2026". */
 function humanDate(iso) {
+  iso = isoDate(iso);
   if (!iso) return '';
   const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/);
   if (!m) return String(iso);
@@ -113,6 +122,7 @@ function humanDate(iso) {
 
 /** ISO date -> "18 Nov 2026" for cards. */
 function shortDate(iso) {
+  iso = isoDate(iso);
   if (!iso) return '';
   const m = String(iso).match(/^(\d{4})-(\d{2})-(\d{2})/);
   if (!m) return String(iso);
