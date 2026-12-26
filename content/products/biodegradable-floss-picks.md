@@ -9,8 +9,8 @@ category: Oral care
 image: biodegradable-floss-picks-bag.jpg
 image_alt: Biodegradable floss picks in a kraft paper bag with 50 corn-starch picks and two carbon-black flossers
 summary: Corn-starch handles and vegan floss in 50-piece kraft paper bags or boxes — a plastic-free upgrade for eco ranges, travel kits and retail shelves.
-seo_title: Biodegradable Floss Picks OEM Manufacturer — Private Label | YADA
-seo_description: "Biodegradable floss picks from a Shenzhen manufacturer: corn-starch handles, vegan mint floss, kraft paper bag or box, 50 pcs per pack. OEM/ODM private label, samples on request."
+seo_title: Biodegradable Floss Picks OEM Manufacturer | YADA
+seo_description: "Biodegradable floss picks from Shenzhen: corn-starch handles, vegan mint floss, 50 pcs kraft bag or box. OEM/ODM private label, samples on request."
 intro: The eco answer to single-use plastic floss picks. The handle is moulded from corn starch, the floss is vegan and the pack is recycled kraft paper — so the whole product can genuinely be described as biodegradable. We supply it in 50-piece bags (retail) and 50-piece boxes (counter display), with your branding on the pack or the handle.
 highlights:
   - Corn-starch handle and vegan floss — no plastic in the product
