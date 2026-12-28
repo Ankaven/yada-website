@@ -46,7 +46,7 @@ function brandBlock(site, prefix, footer) {
   const logo = footer ? 'logo-white.png' : 'logo.png';
   return (
     '<a class="brand" href="' + prefix + 'index.html" aria-label="' + esc(site.brand_full) + ' — home">' +
-    '<span class="brand__logo-wrap"><img class="brand__logo" src="' + prefix + 'assets/img/' + logo + '" alt="' + esc(site.brand) + '" width="909" height="243"' + (footer ? ' loading="lazy"' : '') + '><span class="brand__r" aria-hidden="true">®</span></span>' +
+    '<span class="brand__logo-wrap"><img class="brand__logo" src="' + prefix + 'assets/img/' + logo + '" alt="' + esc(site.brand) + '" width="320" height="86"' + (footer ? ' loading="lazy"' : '') + '><span class="brand__r" aria-hidden="true">®</span></span>' +
     '<span class="brand__divider" aria-hidden="true"></span>' +
     '<span class="brand__tag">' + esc(site.brand_tag) + '</span>' +
     '</a>'
@@ -66,6 +66,23 @@ function cssVersion() {
     _cssVersion = '';
   }
   return _cssVersion;
+}
+
+/** Inline above-the-fold CSS (assets/css/critical.css), minified, read once.
+ *  Inlined in <head> so the first paint never waits on the stylesheet request;
+ *  the full stylesheet then loads non-blocking and takes over. */
+let _criticalCss = null;
+function criticalCss() {
+  if (_criticalCss !== null) return _criticalCss;
+  try {
+    const fs = require('fs');
+    const path = require('path');
+    const p = path.resolve(__dirname, '..', '..', 'assets', 'css', 'critical.css');
+    _criticalCss = fs.readFileSync(p, 'utf8').trim();
+  } catch (e) {
+    _criticalCss = '';
+  }
+  return _criticalCss;
 }
 
 /** Turn a build path ("about.html", "products/dental-floss.html", "index.html")
@@ -123,7 +140,14 @@ function head(opts) {
     '<meta name="twitter:title" content="' + esc(opts.ogTitle || opts.title) + '">\n' +
     '<meta name="twitter:description" content="' + esc(opts.description) + '">\n' +
     '<meta name="twitter:image" content="' + esc(ogImage) + '">\n\n' +
-    '<link rel="stylesheet" href="' + prefix + 'assets/css/style.css?v=' + cssVersion() + '">\n\n' +
+    // Above-the-fold CSS is inlined (no render-blocking request for first paint).
+    // The full stylesheet then loads non-blocking via the media=print onload swap,
+    // with a <noscript> fallback for clients without JavaScript.
+    '<style>' + criticalCss() + '</style>\n' +
+    '<link rel="preconnect" href="https://www.googletagmanager.com">\n' +
+    '<link rel="preconnect" href="https://static.cloudflareinsights.com">\n' +
+    '<link rel="stylesheet" href="' + prefix + 'assets/css/style.css?v=' + cssVersion() + '" media="print" onload="this.media=\'all\'">\n' +
+    '<noscript><link rel="stylesheet" href="' + prefix + 'assets/css/style.css?v=' + cssVersion() + '"></noscript>\n\n' +
     // Google tag (gtag.js): GA4 measurement + Google Ads conversion tracking.
     // Skipped on noindex pages (404, admin) so they never pollute the data.
     (opts.noindex ? '' :

@@ -13,6 +13,7 @@ const path = require('path');
 const { ROOT, readYaml, readCollection, readMarkdown } = require('./lib/content');
 const pages = require('./lib/pages');
 const i18n = require('./lib/i18n');
+const landing = require('./lib/landing');
 
 const DIST = path.join(ROOT, 'dist');
 const ASSETS = path.join(ROOT, 'assets');
@@ -54,6 +55,8 @@ function write(rel, content) {
 function copyDir(from, to) {
   fs.mkdirSync(to, { recursive: true });
   for (const entry of fs.readdirSync(from, { withFileTypes: true })) {
+    // Source-image backups stay in the repo, not on the public site.
+    if (entry.name === '_originals') continue;
     const src = path.join(from, entry.name);
     const dst = path.join(to, entry.name);
     if (entry.isDirectory()) {
@@ -133,7 +136,14 @@ function buildSitemap(ctx, routes) {
       // Declare every language version of this URL (Google + Yandex both read
       // the xhtml:link alternates; x-default points at English).
       let alternates = '';
-      if (languages.length > 1) {
+      if (r.alternates && r.alternates.length) {
+        // Landing pages: alternates are the explicitly registered language variants.
+        alternates = r.alternates
+          .map((a) => '\n    <xhtml:link rel="alternate" hreflang="' + a.hreflang + '" href="' + a.href + '"/>')
+          .join('');
+        const xd = r.alternates.find((a) => a.xdefault);
+        if (xd) alternates += '\n    <xhtml:link rel="alternate" hreflang="x-default" href="' + xd.href + '"/>';
+      } else if (languages.length > 1) {
         alternates = languages
           .map((l) => {
             const href = base + '/' + (l.code === source ? '' : l.code + '/') + clean;
@@ -277,6 +287,21 @@ function llmsTxt(ctx) {
     lines.push('- [' + p.data.title + '](' + base + '/blog/' + p.data.slug + '): ' + (p.data.seo_description || p.data.summary || '').replace(/\s+/g, ' ').trim());
   });
   lines.push('');
+
+  // Country / language landing pages (natively written, not translated clones).
+  try {
+    const lp = require('./lib/landing').readLanding();
+    if (lp.length) {
+      lines.push('## Country landing pages');
+      lines.push('');
+      lp.forEach((p) => {
+        const lang = p.data.lang || 'en';
+        const up = require('./lib/landing').landingUrlPath(p);
+        lines.push('- [' + (p.data.h1 || p.data.title) + '](' + base + '/' + up + ') (' + lang + '): ' + (p.data.description || '').replace(/\s+/g, ' ').trim());
+      });
+      lines.push('');
+    }
+  } catch (e) { /* ignore */ }
 
   if (ctx.faqs && ctx.faqs.length) {
     lines.push('## FAQ');
@@ -499,6 +524,35 @@ function build() {
     });
   });
 
+  // Country x category landing pages (content/landing/*.md).
+  // Each landing page is written natively in its own language under its
+  // language folder (English at /landing/, others at /<lang>/landing/).
+  const landingPages = landing.readLanding();
+  landingPages.forEach((lp) => {
+    const d = lp.data;
+    const lang = d.lang || 'en';
+    const urlPath = landing.landingUrlPath(lp); // e.g. "de/landing/zahnseide-private-label"
+    const rel = urlPath + '.html';
+    const html = landing.finalizeLanding(ctx, landingPages, lp, landing.renderLanding(ctx, lp, urlPath));
+    written.push(write(rel, html));
+    routes.push({ path: urlPath, priority: '0.8', changefreq: 'monthly', alternates: landingAlternatesFor(landingPages, lp) });
+  });
+
+  // Build hreflang alternates for a landing page from all pages in its group.
+  function landingAlternatesFor(allPages, page) {
+    const group = page.data.hreflang_group || page.data.slug;
+    const members = allPages.filter((p) => (p.data.hreflang_group || p.data.slug) === group);
+    const { languages, source } = i18n.loadLanguages();
+    const base = ctx.site.url.replace(/\/$/, '');
+    const out = members.map((m) => {
+      const lang = m.data.lang || 'en';
+      const l = languages.find((x) => x.code === lang) || languages[0];
+      const up = landing.landingUrlPath(m);
+      return { hreflang: l.hreflang || l.code, href: base + '/' + up, xdefault: lang === source };
+    });
+    return out;
+  }
+
   // Config files
   written.push(write('sitemap.xml', buildSitemap(ctx, routes)));
   written.push(write('robots.txt', robotsTxt(ctx)));
@@ -523,6 +577,28 @@ function build() {
 
   // Multi-language: clone the finished English site into /<code>/ and translate.
   const langStats = buildLanguages(ctx);
+
+  // Landing pages are written natively in their own language (content/landing),
+  // so the English clone above must not duplicate them. Remove the cloned copies
+  // that came from /landing/ in each language folder, then re-emit the native ones.
+  // 1) drop the translated clones of /landing/* that buildLanguages produced
+  {
+    const { languages, source } = i18n.loadLanguages();
+    languages.filter((l) => l.code !== source).forEach((l) => {
+      const dir = path.join(DIST, l.code, 'landing');
+      if (fs.existsSync(dir)) { try { fs.rmSync(dir, { recursive: true, force: true }); } catch (e) {} }
+    });
+  }
+  // 2) write the natively-written landing pages for every non-English language
+  landingPages.forEach((lp) => {
+    const d = lp.data;
+    const lang = d.lang || 'en';
+    if (lang === 'en') return;
+    const urlPath = landing.landingUrlPath(lp);
+    const rel = urlPath + '.html';
+    const html = landing.finalizeLanding(ctx, landingPages, lp, landing.renderLanding(ctx, lp, urlPath));
+    written.push(write(rel, html));
+  });
 
   const elapsed = Date.now() - started;
   console.log('Built ' + written.length + ' files + assets in ' + elapsed + ' ms');
@@ -571,7 +647,9 @@ function buildLanguages(ctx) {
   })(DIST);
 
   // Pages that should NOT be duplicated/translated (admin, 404 is fine to keep).
-  const pageList = allPages.filter((p) => !p.startsWith('admin/'));
+  // Landing pages are written natively in their own language later; never clone
+  // the English /landing/* pages into /<lang>/landing/.
+  const pageList = allPages.filter((p) => !p.startsWith('admin/') && !p.startsWith('landing/') && !p.includes('/landing/'));
 
   // Rewrite a page for a target language. `code` is the language code.
   function localize(html, pagePath, code) {
@@ -613,6 +691,10 @@ function buildLanguages(ctx) {
         return m;
       });
       // Internal page links from /xx/ are relative and point within /xx/ already.
+      // Root-relative links such as ../de/landing/x.html (cross-language landing
+      // links) and ../landing/x.html must be rewritten to the absolute site root,
+      // otherwise /de/products/ -> /de/de/landing/ (404).
+      out = out.replace(/(\s(?:src|href)=")\.\.\/(?=(?:en|de|fr|es|ru|ar|jp|th|ko|landing)\/)/g, '$1/');
     }
 
     // Language switcher: insert before the header CTA block.
@@ -738,7 +820,7 @@ function buildLanguages(ctx) {
   // Per-language sitemap: dist/<code>/sitemap.xml listing that language's URLs.
   extra.forEach((lang) => {
     const base = siteUrl + '/' + lang.code + '/';
-    const paths = pageList.filter((p) => p !== '404.html').sort();
+    const paths = pageList.filter((p) => p !== '404.html' && !p.startsWith('landing/')).sort();
     const urls = paths.map((p) => {
       const clean = p === 'index.html' ? '' : p.replace(/\.html$/, '');
       const loc = base + clean;

@@ -64,7 +64,10 @@ function home(ctx) {
     '  <!-- Hero -->\n' +
     '  <section class="hero">\n' +
     '    <div class="hero__bg">\n' +
-    '      <img src="assets/img/hero.jpg" alt="Dental floss spool, floss pick and toothbrush on a dark surface" width="1506" height="907" fetchpriority="high">\n' +
+    '      <picture>\n' +
+    '        <source srcset="assets/img/hero.webp" type="image/webp" width="1506" height="907">\n' +
+    '        <img src="assets/img/hero.jpg" alt="Dental floss spool, floss pick and toothbrush on a dark surface" width="1506" height="907" fetchpriority="high" decoding="async">\n' +
+    '      </picture>\n' +
     '    </div>\n' +
     '    <div class="container hero__inner">\n' +
     '      <div>\n' +
@@ -340,6 +343,27 @@ function productDetail(ctx, product) {
   const related = d.related_post ? ctx.posts.find((p) => p.data.slug === d.related_post) : null;
   const siblings = ctx.products.filter((p) => p.data.slug !== d.slug).slice(0, 3);
 
+  // Country/language landing pages for this product (content/landing/*.md).
+  let landingLinks = '';
+  try {
+    const landing = require('./landing');
+    const mine = landing.readLanding().filter((lp) => (lp.data.product_slug || 'dental-floss') === d.slug);
+    if (mine.length) {
+      landingLinks = mine
+        .map((lp) => {
+          const lang = lp.data.lang || 'en';
+          const up = landing.landingUrlPath(lp);
+          const href = '../' + up + '.html';
+          return '<a class="card card--link" href="' + href + '" style="display:block;padding:22px 24px;text-decoration:none">' +
+            '<span class="card__tag">' + esc(lang.toUpperCase()) + '</span>' +
+            '<h3 style="margin:8px 0 6px;font-size:1.12rem">' + esc(lp.data.h1 || lp.data.title) + '</h3>' +
+            '<p style="margin:0;color:var(--ink-500);font-size:.95rem">' + esc(lp.data.hero_description || lp.data.description || '') + '</p>' +
+            '</a>';
+        })
+        .join('\n        ');
+    }
+  } catch (e) { /* landing module optional */ }
+
   // No Product / Offer structured data on product detail pages.
   // YADA is a B2B private-label / OEM manufacturer: every product is quote-only and the
   // catalogue is built per enquiry, so there is no public price. Google only accepts a
@@ -441,6 +465,19 @@ function productDetail(ctx, product) {
       : '') +
     '    </div>\n' +
     '  </section>\n\n' +
+    (landingLinks
+      ? '  <section class="section">\n' +
+        '    <div class="container">\n' +
+        '      <div class="section-head">\n' +
+        '        <span class="eyebrow">Local buying guides</span>\n' +
+        '        <h2>' + esc(d.title) + ' by market</h2>\n' +
+        '      </div>\n' +
+        '      <div class="grid grid--2">\n' +
+        landingLinks +
+        '\n      </div>\n' +
+        '    </div>\n' +
+        '  </section>\n\n'
+      : '') +
     '  <section class="section">\n' +
     '    <div class="container">\n' +
     '      <div class="section-head">\n' +

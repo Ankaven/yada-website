@@ -138,7 +138,8 @@ for (const file of htmlFiles) {
     }
     // internal
     const [filePart, hash] = href.split('#');
-    const target = path.resolve(dir, filePart);
+    // Root-relative links (/de/landing/...) resolve from the site root (dist), not the page dir.
+    const target = filePart.startsWith('/') ? path.resolve(DIST, '.' + filePart) : path.resolve(dir, filePart);
     if (!fs.existsSync(target)) {
       fail(rel + ': broken link -> ' + href);
       return;
