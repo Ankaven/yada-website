@@ -52,7 +52,7 @@ const T = {
     cta: '見積もりを依頼', toggle: 'メニューを開閉', primarynav: 'メインナビゲーション', skip: 'メインコンテンツへスキップ',
     productsTitle: '製品', company: '会社情報', all: '製品一覧', aboutUs: '会社概要', quality2: '品質とコンプライアンス',
     founder: '創業ストーリー', privacy: 'プライバシーポリシー', terms: '利用規約', map: 'Google マップで所在地を見る',
-    legal: '法的情報', rights: 'All rights reserved.', isBrandOf: 'は次のブランドです：',
+    legal: '法的情報', rights: '無断転載・複製を禁じます。', isBrandOf: 'は次のブランドです：',
     accept: '同意する', essential: '必須のみ', facebook: 'Facebook の YADA Oral Care', linkedin: 'LinkedIn の YADA Oral Care',
     whatsapp: 'WhatsApp でチャット', email: 'メール送信：', cookieNotice: 'Cookie に関するお知らせ'
   },
@@ -61,7 +61,7 @@ const T = {
     cta: '견적 요청', toggle: '메뉴 전환', primarynav: '주요 내비게이션', skip: '본문으로 건너뛰기',
     productsTitle: '제품', company: '회사', all: '전체 제품', aboutUs: '회사 소개', quality2: '품질 및 컴플라이언스',
     founder: '창업 스토리', privacy: '개인정보처리방침', terms: '이용약관', map: 'Google 지도에서 위치 보기',
-    legal: '법적 고지', rights: 'All rights reserved.', isBrandOf: '는 다음의 브랜드입니다:',
+    legal: '법적 고지', rights: '모든 권리 보유.', isBrandOf: '는 다음의 브랜드입니다:',
     accept: '수락', essential: '필수만', facebook: 'Facebook의 YADA Oral Care', linkedin: 'LinkedIn의 YADA Oral Care',
     whatsapp: 'WhatsApp으로 채팅하기', email: '이메일 보내기: ', cookieNotice: '쿠키 안내'
   }
@@ -94,8 +94,14 @@ function localizeChrome(html, lang) {
   rep(/(<a href="[^"]*blog\.html">)Blog(<\/a>)/, '$1' + t.blog + '$2');
   rep(/(<a href="[^"]*founder-story\.html">)Founder story(<\/a>)/, '$1' + t.founder + '$2');
   rep(/(<a href="[^"]*contact\.html">)Contact(<\/a>)/, '$1' + t.contact + '$2');
-  rep(/(<a href="[^"]*privacy\.html">)Privacy Policy(<\/a>)/, '$1' + t.privacy + '$2');
-  rep(/(<a href="[^"]*terms\.html">)Terms of Use(<\/a>)/, '$1' + t.terms + '$2');
+  // Global: these labels appear in both the footer link list and the legal bottom nav.
+  html = html.replace(/(<a href="[^"]*privacy\.html">)Privacy Policy(<\/a>)/g, '$1' + t.privacy + '$2');
+  html = html.replace(/(<a href="[^"]*terms\.html">)Terms of Use(<\/a>)/g, '$1' + t.terms + '$2');
+  html = html.replace(/(<a href="[^"]*contact\.html">)Contact(<\/a>)/g, '$1' + t.contact + '$2');
+  html = html.replace(/(<a href="[^"]*about\.html">)About us(<\/a>)/g, '$1' + t.aboutUs + '$2');
+  html = html.replace(/(<a href="[^"]*founder-story\.html">)Founder story(<\/a>)/g, '$1' + t.founder + '$2');
+  html = html.replace(/(<a href="[^"]*quality\.html">)Quality &amp; compliance(<\/a>)/g, '$1' + t.quality2 + '$2');
+  html = html.replace(/(<a href="[^"]*blog\.html">)Blog(<\/a>)/g, '$1' + t.blog + '$2');
   rep(/(<a href="[^"]*contact\.html#map">)View location on Google Maps(<\/a>)/, '$1' + t.map + '$2');
   rep(/(aria-label="Legal")/, 'aria-label="' + t.legal + '"');
   // footer bottom sentence
