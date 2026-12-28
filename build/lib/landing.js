@@ -64,6 +64,51 @@ const T = {
     legal: '법적 고지', rights: '모든 권리 보유.', isBrandOf: '는 다음의 브랜드입니다:',
     accept: '수락', essential: '필수만', facebook: 'Facebook의 YADA Oral Care', linkedin: 'LinkedIn의 YADA Oral Care',
     whatsapp: 'WhatsApp으로 채팅하기', email: '이메일 보내기: ', cookieNotice: '쿠키 안내'
+  },
+  fr: {
+    home: 'Accueil', products: 'Produits', quality: 'Qualité', about: 'À propos', blog: 'Blog', contact: 'Contact',
+    cta: 'Demander un devis', toggle: 'Basculer le menu', primarynav: 'Navigation principale', skip: 'Aller au contenu principal',
+    productsTitle: 'Produits', company: 'Entreprise', all: 'Tous les produits', aboutUs: 'À propos', quality2: 'Qualité &amp; conformité',
+    founder: "L'histoire du fondateur", privacy: 'Politique de confidentialité', terms: "Conditions d'utilisation", map: 'Voir le site sur Google Maps',
+    legal: 'Mentions légales', rights: 'Tous droits réservés.', isBrandOf: 'est une marque de',
+    accept: 'Accepter', essential: 'Essentiels uniquement', facebook: 'YADA Oral Care sur Facebook', linkedin: 'YADA Oral Care sur LinkedIn',
+    whatsapp: 'Discuter avec nous sur WhatsApp', email: 'E-mail à ', cookieNotice: 'Avis relatif aux cookies'
+  },
+  es: {
+    home: 'Inicio', products: 'Productos', quality: 'Calidad', about: 'Sobre nosotros', blog: 'Blog', contact: 'Contacto',
+    cta: 'Solicitar cotización', toggle: 'Alternar menú', primarynav: 'Navegación principal', skip: 'Ir al contenido principal',
+    productsTitle: 'Productos', company: 'Empresa', all: 'Todos los productos', aboutUs: 'Sobre nosotros', quality2: 'Calidad y normativa',
+    founder: 'Historia del fundador', privacy: 'Política de privacidad', terms: 'Términos de uso', map: 'Ver ubicación en Google Maps',
+    legal: 'Aviso legal', rights: 'Todos los derechos reservados.', isBrandOf: 'es una marca de',
+    accept: 'Aceptar', essential: 'Solo esenciales', facebook: 'YADA Oral Care en Facebook', linkedin: 'YADA Oral Care en LinkedIn',
+    whatsapp: 'Chatea con nosotros en WhatsApp', email: 'Correo a ', cookieNotice: 'Aviso de cookies'
+  },
+  ru: {
+    home: 'Главная', products: 'Продукция', quality: 'Качество', about: 'О компании', blog: 'Блог', contact: 'Контакты',
+    cta: 'Запросить цену', toggle: 'Переключить меню', primarynav: 'Основная навигация', skip: 'Перейти к основному содержимому',
+    productsTitle: 'Продукция', company: 'Компания', all: 'Вся продукция', aboutUs: 'О компании', quality2: 'Качество и соответствие',
+    founder: 'История основателя', privacy: 'Политика конфиденциальности', terms: 'Условия использования', map: 'Посмотреть на Google Картах',
+    legal: 'Правовая информация', rights: 'Все права защищены.', isBrandOf: 'является брендом',
+    accept: 'Принять', essential: 'Только необходимые', facebook: 'YADA Oral Care в Facebook', linkedin: 'YADA Oral Care в LinkedIn',
+    whatsapp: 'Написать нам в WhatsApp', email: 'Письмо на ', cookieNotice: 'Уведомление о файлах cookie'
+  },
+  ar: {
+    home: 'الرئيسية', products: 'المنتجات', quality: 'الجودة', about: 'من نحن', blog: 'المدونة', contact: 'اتصل بنا',
+    cta: 'اطلب عرض سعر', toggle: 'تبديل القائمة', primarynav: 'التنقل الرئيسي', skip: 'الانتقال إلى المحتوى الرئيسي',
+    productsTitle: 'المنتجات', company: 'الشركة', all: 'كل المنتجات', aboutUs: 'من نحن', quality2: 'الجودة والامتثال',
+    founder: 'قصة المؤسس', privacy: 'سياسة الخصوصية', terms: 'شروط الاستخدام', map: 'عرض الموقع على خرائط Google',
+    legal: 'معلومات قانونية', rights: 'كل الحقوق محفوظة.', isBrandOf: 'علامة تجارية تابعة لـ',
+    accept: 'موافق', essential: 'الأساسية فقط', facebook: 'YADA Oral Care على فيسبوك', linkedin: 'YADA Oral Care على لينكدإن',
+    whatsapp: 'تحدث معنا على واتساب', email: 'أرسل بريدًا إلى ', cookieNotice: 'إشعار ملفات تعريف الارتباط'
+  },
+  th: {
+    home: 'หน้าแรก', products: 'สินค้า', quality: 'คุณภาพ', about: 'เกี่ยวกับเรา', blog: 'บล็อก', contact: 'ติดต่อ',
+    cta: 'ขอใบเสนอราคา', toggle: 'สลับเมนู', primarynav: 'การนำทางหลัก', skip: 'ไปยังเนื้อหาหลัก',
+    productsTitle: 'สินค้า', company: 'บริษัท', all: 'สินค้าทั้งหมด', aboutUs: 'เกี่ยวกับเรา', quality2: 'คุณภาพและการปฏิบัติตามข้อกำหนด',
+    founder: 'เรื่องราวของผู้ก่อตั้ง', privacy: 'นโยบายความเป็นส่วนตัว', terms: 'ข้อกำหนดการใช้งาน', map: 'ดูตำแหน่งบน Google Maps',
+    legal: 'ข้อมูลทางกฎหมาย', rights: 'สงวนลิขสิทธิ์ทั้งหมด.', isBrandOf: 'เป็นแบรนด์ของ',
+    accept: 'ยอมรับ', essential: 'จำเป็นเท่านั้น', facebook: 'YADA Oral Care บน Facebook', linkedin: 'YADA Oral Care บน LinkedIn',
+    whatsapp: 'แชทกับเราบน WhatsApp', email: 'อีเมลถึง ', cookieNotice: 'ประกาศคุกกี้'
   }
 };
 
@@ -201,8 +246,22 @@ function renderLanding(ctx, page, urlPath) {
     jsonLd: [faqLd, L.breadcrumbLd(ctx, [{ label: d.breadcrumb_products || 'Products', href: 'products.html' }])].filter(Boolean)
   });
 
+  // head() emits asset URLs with depthReal, which is one level short for
+  // non-English pages (/de/landing/x needs ../../assets). Normalise every
+  // relative asset reference to the real page depth `pre` before writing.
+  if (depthReal === 2) {
+    html = html.replace(/(\s(?:src|href)=")\.\.\/(assets\/|site\.webmanifest)/g, '$1../../$2');
+  } else if (depthReal === 1) {
+    html = html.replace(/(\s(?:src|href)=")\.\.\/\.\.\/(assets\/|site\.webmanifest)/g, '$1../$2');
+  }
+
   // Override <html lang dir> for the page language.
   html = html.replace(/<html lang="en">/, '<html lang="' + (self.hreflang || self.code) + '" dir="' + (self.dir || 'ltr') + '">');
+  // og:locale + content-language follow the page language (same convention as /xx/ pages).
+  if (lang !== source) {
+    html = html.replace(/<meta property="og:locale" content="[^"]*">/, '<meta property="og:locale" content="' + (self.ogLocale || code + '_' + code.toUpperCase()) + '">');
+    html = html.replace(/<meta http-equiv="content-language" content="[^"]*">/, '<meta http-equiv="content-language" content="' + (self.hreflang || self.code) + '">');
+  }
   // Rebuild hreflang block for this page path (all languages that have a variant
   // of the same hreflang_group are listed; x-default = English variant when present).
   const group = d.hreflang_group || d.slug;
@@ -220,10 +279,21 @@ function renderLanding(ctx, page, urlPath) {
   html = html.replace(anchor, anchor + body);
   html += footerHtml;
   html = localizeChrome(html, lang);
+
   // Breadcrumb JSON-LD starts with the English label "Home"; localize it for the page language.
   const homeLabel = (T[lang] && T[lang].home) || 'Home';
   if (homeLabel !== 'Home') {
     html = html.replace(/"name": "Home",/, '"name": "' + homeLabel + '",');
+  }
+  // Internal links come from the shared English header/footer (e.g.
+  // ../../products.html). On a /<lang>/landing/ page that would jump back to
+  // the English site, so drop one ../ and stay in the language folder.
+  if (lang !== source) {
+    // Only page links: assets live one level ABOVE the language folder
+    // (/de/landing/x.html -> /de/assets does not exist, /assets does).
+    html = html.replace(/(href|src)="\.\.\/\.\.\/(?!assets\/)(?!website\/)(?!site\.webmanifest)/g, '$1="../');
+    html = html.replace(/(href|src)="(?!\.\.\/|\/|https?:|mailto:|tel:|#|assets\/)(?:products|blog|website)\//g, '$1="../');
+    html = html.replace(/(href)="(index|products|quality|about|blog|contact|privacy|terms)\.html"/g, 'href="../$1.html"');
   }
   return html;
 }

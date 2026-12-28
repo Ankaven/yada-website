@@ -174,8 +174,16 @@
               status.className = 'form-status is-ok';
               status.textContent = 'Thank you — your enquiry has been sent. We usually reply within one business day.';
             }
-            // Conversion tracking: GA4 "generate_lead" event (also imported
-            // into Google Ads as a conversion) — fires only on a real success.
+            // Conversion tracking: dataLayer event for GTM/Ads, plus the
+            // GA4 "generate_lead" event — fires only on a real success.
+            try {
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({
+                event: 'lead_submitted',
+                form_name: 'enquiry',
+                product: payload.product || 'unspecified'
+              });
+            } catch (e) {}
             if (typeof window.gtag === 'function') {
               window.gtag('event', 'generate_lead', {
                 event_category: 'enquiry',

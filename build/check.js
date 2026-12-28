@@ -184,7 +184,7 @@ for (const file of htmlFiles) {
 
   /* --- accessibility basics --- */
   if (!/<html lang="/.test(html)) fail(rel + ': <html> without lang attribute');
-  if (!html.includes('Skip to main content') && !rel.startsWith('admin/')) {
+  if (!html.includes('Skip to main content') && !html.includes('class="skip-link"') && !rel.startsWith('admin/')) {
     warn(rel + ': no skip link');
   }
 }

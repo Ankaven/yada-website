@@ -9,3 +9,51 @@ Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&gclid
 Sitemap: https://www.jyyada.com/sitemap.xml
 
 # AI crawlers: a plain-markdown map of this site is at /llms.txt
+
+# Explicit allowances for international search and AI crawlers
+User-agent: QwantBot
+Allow: /
+User-agent: coccocbot
+Allow: /
+User-agent: SeznamBot
+Allow: /
+User-agent: Yeti
+Allow: /
+User-agent: Daum
+Allow: /
+User-agent: AhrefsBot
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Applebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: YandexBot
+Allow: /
+User-agent: BraveBot
+Allow: /
+User-agent: MojeekBot
+Allow: /
+User-agent: DuckDuckBot
+Allow: /
+User-agent: Yahoo! Slurp
+Allow: /
+User-agent: Slurp
+Allow: /
+User-agent: NaverBot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Amazonbot
+Allow: /

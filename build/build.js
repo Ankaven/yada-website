@@ -578,17 +578,7 @@ function build() {
   // Multi-language: clone the finished English site into /<code>/ and translate.
   const langStats = buildLanguages(ctx);
 
-  // Landing pages are written natively in their own language (content/landing),
-  // so the English clone above must not duplicate them. Remove the cloned copies
-  // that came from /landing/ in each language folder, then re-emit the native ones.
-  // 1) drop the translated clones of /landing/* that buildLanguages produced
-  {
-    const { languages, source } = i18n.loadLanguages();
-    languages.filter((l) => l.code !== source).forEach((l) => {
-      const dir = path.join(DIST, l.code, 'landing');
-      if (fs.existsSync(dir)) { try { fs.rmSync(dir, { recursive: true, force: true }); } catch (e) {} }
-    });
-  }
+  // (buildLanguages already skips the English /landing/* pages, so no translated clones exist.)
   // 2) write the natively-written landing pages for every non-English language
   landingPages.forEach((lp) => {
     const d = lp.data;
@@ -820,7 +810,7 @@ function buildLanguages(ctx) {
   // Per-language sitemap: dist/<code>/sitemap.xml listing that language's URLs.
   extra.forEach((lang) => {
     const base = siteUrl + '/' + lang.code + '/';
-    const paths = pageList.filter((p) => p !== '404.html' && !p.startsWith('landing/')).sort();
+    const paths = pageList.filter((p) => p !== '404.html' && !p.startsWith('landing/') && !p.includes('/landing/')).sort();
     const urls = paths.map((p) => {
       const clean = p === 'index.html' ? '' : p.replace(/\.html$/, '');
       const loc = base + clean;
