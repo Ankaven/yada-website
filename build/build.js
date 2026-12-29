@@ -746,6 +746,16 @@ function buildLanguages(ctx) {
     });
   };
 
+  // Which language a landing href belongs to. Paths are like
+  // ../landing/x.html (English) or ../fr/landing/x.html (French); the
+  // localize() step strips the leading ../ for /<lang>/ pages.
+  const landingLangFromHref = (href) => {
+    const m = /(?:^|\/)(en|de|fr|es|ru|ar|jp|th|ko)\/landing\//.exec(href);
+    if (m) return m[1];
+    if (/(?:^|\/)landing\//.test(href)) return source;
+    return null;
+  };
+
   // Patch the English pages in place (hreflang + lang/dir + switcher) and
   // write the translated copies for every other language.
   pageList.forEach((rel) => {
@@ -811,6 +821,17 @@ function buildLanguages(ctx) {
       // Belt and braces: roots were localised to /assets/..., but if any step
       // reintroduced a bare relative assets/ reference, root-prefix it again.
       r.html = r.html.replace(/(\s(?:src|href)=")(?!https?:|\/\/|\/|#|mailto:|tel:)(?:assets\/|site\.webmanifest)/g, '$1/');
+      // Local buying guides block: show only the cards written in this
+      // language. The block is built from the shared English HTML, which lists
+      // every language's landing page; a /de/ product page must not advertise
+      // ar/fr/jp/ko/... guides. Cards are <a class="card card--link" href="...">.
+      if (rel.startsWith('products/')) {
+        r.html = r.html.replace(/<a class="card card--link" href="((?:\.\.\/)?[^"]+)"[\s\S]*?<\/a>/g, (m, href) => {
+          const hrefLang = landingLangFromHref(href);
+          if (!hrefLang) return m;
+          return hrefLang === lang.code ? m : '';
+        });
+      }
       const outFile = path.join(DIST, lang.code, rel);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });
       fs.writeFileSync(outFile, r.html);
