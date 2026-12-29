@@ -341,6 +341,11 @@ p:last-child { margin-bottom: 0; }
 .breadcrumb span { margin: 0 8px; opacity: .55; }
 
 /* ---------- Product blocks (index) ---------- */
+.product-category { border-top: 1px solid var(--line); }
+.product-category:first-of-type { border-top: 0; }
+.category-head { padding-top: clamp(36px, 5vw, 64px); }
+.category-head h2 { margin: 0; }
+
 .product-block { padding: clamp(44px, 6vw, 80px) 0; border-bottom: 1px solid var(--line); }
 .product-block:last-of-type { border-bottom: 0; }
 .product-block__grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(26px, 4vw, 56px); align-items: center; }

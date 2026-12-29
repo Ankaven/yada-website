@@ -444,7 +444,7 @@
   "Main products": "主な製品",
   "A focused oral care range, one accountable partner": "専門性の高いオーラルケア製品ラインナップ、責任あるパートナー",
   "We keep the range tight on purpose. Every category below can be supplied under your brand, in your packaging, or from our YADA range.": "当社は意図的に取り扱い品目を絞り込んでいます。以下の各カテゴリーの商品は、お客様のブランド名やパッケージでの提供、あるいは当社の「YADA」シリーズからの提供が可能です。",
-  "Floss": "フロス",
+  "Floss": "デンタルフロス",
   "Nylon, PTFE, UHMWPE and expanding floss. Waxed or unwaxed, flavoured or plain, in spools, boxes or travel cases.": "ナイロン、PTFE、UHMWPE、および拡張型フロス。ワックス加工済みまたは未加工、フレーバー付きまたは無味、スプール入り、箱入り、またはトラベルケース入り。",
   "Picks": "おすすめ",
   "Single-line, dual-line and serrated-tail picks with ergonomic handles, in bag, box, blister or bulk packing.": "人間工学に基づいたハンドルを備えたシングルライン、デュアルライン、およびセレーションテール型のピック。袋入り、箱入り、ブリスターパック、またはバラ梱包で提供されます。",
@@ -901,5 +901,13 @@
   "Interdental Brushes by market": "歯間ブラシ 市場別",
   "Mouthwash by market": "マウスウォッシュ 市場別",
   "Toothbrushes by market": "歯ブラシ 市場別",
-  "Teeth Whitening Strips by market": "ホワイトニングストリップ 市場別"
+  "Teeth Whitening Strips by market": "ホワイトニングストリップ 市場別",
+  "Floss picks": "フロスピック",
+  "Interdental care": "歯間ケア",
+  "Clinic supplies": "クリニック用品",
+  "String floss": "デンタルフロス",
+  "Standard": "標準",
+  "Biodegradable": "生分解性",
+  "Category": "カテゴリー",
+  "Brush &amp; rinse": "ブラシ＆マウスウォッシュ"
 }

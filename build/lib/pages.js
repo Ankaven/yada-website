@@ -1,7 +1,7 @@
 /* ==========================================================================
    YADA — page generators
    ========================================================================== */
-const { esc, humanDate, shortDate } = require('./content');
+const { esc, humanDate, shortDate, slugify } = require('./content');
 const L = require('./layout');
 
 /* ---------- Home ---------- */
@@ -213,14 +213,28 @@ function home(ctx) {
 function productsIndex(ctx) {
   const site = ctx.site;
 
-  const chips = ctx.products
-    .map((p) => '<a class="chip" href="products/' + esc(p.data.slug) + '.html">' + esc(p.data.title) + '</a>')
+  // Group products into shopper-facing categories (all floss formats under
+  // "Floss", standard + biodegradable picks under "Floss picks", ...). The
+  // product-level `tag` distinguishes SKUs inside the category.
+  const categories = [];
+  ctx.products.forEach((p) => {
+    const name = p.data.category || p.data.tag || 'Products';
+    let c = categories.find((x) => x.name === name);
+    if (!c) { c = { name, id: 'cat-' + slugify(name), items: [] }; categories.push(c); }
+    c.items.push(p);
+  });
+
+  const chips = categories
+    .map((c) => '<a class="chip" href="#' + esc(c.id) + '">' + esc(c.name) + '</a>')
     .join('\n        ');
 
-  const blocks = ctx.products
-    .map((p, i) => {
+  let n = 0;
+  const blocks = categories.map((c) => {
+    const items = c.items
+    .map((p) => {
+      n += 1;
       const d = p.data;
-      const num = String(i + 1).padStart(2, '0');
+      const num = String(n).padStart(2, '0');
       const rows = (d.specs || [])
         .map((s) => '<tr><th>' + esc(s.label) + '</th><td>' + esc(s.value) + '</td></tr>')
         .join('\n            ');
@@ -252,6 +266,17 @@ function productsIndex(ctx) {
       );
     })
     .join('\n');
+
+    return (
+      '  <div class="product-category" id="' + esc(c.id) + '">\n' +
+      '    <div class="container category-head">\n' +
+      '      <span class="eyebrow">Category</span>\n' +
+      '      <h2>' + esc(c.name) + '</h2>\n' +
+      '    </div>\n' +
+      items +
+      '  </div>\n'
+    );
+  }).join('\n');
 
   const itemList = {
     '@context': 'https://schema.org',

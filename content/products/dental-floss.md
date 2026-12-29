@@ -4,8 +4,8 @@ title: Dental Floss
 h1: Private Label Dental Floss Manufacturer
 slug: dental-floss
 order: "1"
-tag: Floss
-category: Oral care
+tag: String floss
+category: Floss
 image: product-floss.jpg
 image_alt: Blue tooth-shaped dental floss dispenser with mint leaves
 summary: Nylon, PTFE, UHMWPE and expanding floss. Waxed or unwaxed, flavoured or plain, in spools, boxes or travel cases.

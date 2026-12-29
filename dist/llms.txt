@@ -10,7 +10,7 @@ Shenzhen JiaYu Medical Devices Co., Ltd. (brand: YADA) is a B2B oral care manufa
 - Brand: YADA (YADA Oral Care)
 - Founded: 2023, Shenzhen, China
 - Business model: private label, OEM/ODM and own-brand wholesale (B2B only)
-- Products: Dental Floss, Biodegradable Floss Picks, Floss Picks, Interdental Brushes, Teeth Whitening Strips, Toothbrushes, Mouthwash, Dental Clinic Consumables
+- Products: Dental Floss, Floss Picks, Biodegradable Floss Picks, Interdental Brushes, Teeth Whitening Strips, Toothbrushes, Mouthwash, Dental Clinic Consumables
 - Compliance documentation: CE and RoHS documentation and test reports, available on request
 - Shipping terms: EXW, FOB, CIF and door-to-door
 - Contact: wendy@jyyada.com · +86 0755 2789 1050 (Monday – Friday, 09:00 – 18:00 (China Standard Time, UTC+8))
@@ -28,8 +28,8 @@ Shenzhen JiaYu Medical Devices Co., Ltd. (brand: YADA) is a B2B oral care manufa
 ## Products
 
 - [Dental Floss](https://www.jyyada.com/products/dental-floss): Private Label Dental Floss Manufacturer — Nylon, PTFE, UHMWPE and expanding floss. Waxed or unwaxed, flavoured or plain, in spools, boxes or travel cases.
-- [Biodegradable Floss Picks](https://www.jyyada.com/products/biodegradable-floss-picks): Biodegradable Floss Picks — Private Label OEM Manufacturer — Corn-starch handles and vegan floss in 50-piece kraft paper bags or boxes — a plastic-free upgrade for eco ranges, travel kits and retail shelves.
 - [Floss Picks](https://www.jyyada.com/products/floss-picks): Dental Floss Picks — Private Label OEM & Wholesale — Single-line, dual-line and serrated-tail picks with ergonomic handles, in bag, box, blister or bulk packing.
+- [Biodegradable Floss Picks](https://www.jyyada.com/products/biodegradable-floss-picks): Biodegradable Floss Picks — Private Label OEM Manufacturer — Corn-starch handles and vegan floss in 50-piece kraft paper bags or boxes — a plastic-free upgrade for eco ranges, travel kits and retail shelves.
 - [Interdental Brushes](https://www.jyyada.com/products/interdental-brushes): Interdental Brushes — Private Label OEM Manufacturer — Straight and angled brushes across a full size range, with hygienic caps and colour-coded sizing for retail clarity.
 - [Teeth Whitening Strips](https://www.jyyada.com/products/whitening-strips): Teeth Whitening Strips — Private Label OEM Manufacturer — Peroxide and peroxide-free formulations with a close-fitting strip. Pouch, box and kit formats for retail and clinic channels.
 - [Toothbrushes](https://www.jyyada.com/products/toothbrushes): Private Label Toothbrushes — OEM Manufacturer — Manual brushes for adult, sensitive and children's segments, plus replacement heads for electric systems.
@@ -39,8 +39,8 @@ Shenzhen JiaYu Medical Devices Co., Ltd. (brand: YADA) is a B2B oral care manufa
 ### Product specifications (key facts)
 
 - Dental Floss — Materials: Nylon (multifilament), PTFE (monofilament), UHMWPE, expanding floss; Finish: Waxed, lightly waxed, unwaxed; optional whitening, fluoride or herbal coatings; Flavours: Mint, spearmint, fruit, unflavoured, or your own flavour direction; Formats: Spool with cutter, dispensing box, travel case, bulk reel; Lengths: Common retail lengths from 25 m to 100 m; custom lengths on request; Packaging: Blister card, folding carton, pouch, display box, master carton; Branding: Private label, OEM/ODM, or YADA brand
-- Biodegradable Floss Picks — Handle material: Corn starch (PLA-based starch blend); no petroleum-based plastic; Floss material: Vegan floss, mint flavour; waxed or unwaxed; Pick shape: Single-line pick with curved toothpick tail and anti-slip grip; Pack sizes: 50 pcs per kraft paper bag or kraft box; custom counts on request; Packaging: Recycled kraft paper bag, kraft carton, display box, master carton; Branding: Private label print on bag/box or moulded logo on handle
 - Floss Picks — Structures: Single line, dual line, serrated tail, angled neck; Handle: Food-grade PP, with anti-slip texture; custom colours; Floss line: Nylon or UHMWPE, waxed or unwaxed, flavoured options; Pack sizes: Common counts from 30 to 200 pieces; custom counts available; Packaging: Polybag, box, blister card, travel case, bulk carton; Branding: Logo on handle, pack and carton
+- Biodegradable Floss Picks — Handle material: Corn starch (PLA-based starch blend); no petroleum-based plastic; Floss material: Vegan floss, mint flavour; waxed or unwaxed; Pick shape: Single-line pick with curved toothpick tail and anti-slip grip; Pack sizes: 50 pcs per kraft paper bag or kraft box; custom counts on request; Packaging: Recycled kraft paper bag, kraft carton, display box, master carton; Branding: Private label print on bag/box or moulded logo on handle
 - Interdental Brushes — Shapes: Straight, angled, flexible neck; Sizes: Full range from fine to extra-wide, colour-coded; Bristles: Soft nylon filaments on stainless or coated wire; Handle: Ergonomic grip, optional travel cap; Packaging: Blister card, pouch, box, mixed-size multipack; Branding: Private label, OEM/ODM, or YADA brand
 - Teeth Whitening Strips — Formulations: Peroxide-based and peroxide-free options, to suit your market's rules; Strip: Flexible, close-fitting strip with even gel distribution; Formats: Single pouch, boxed course, retail kit with shade guide; Labelling: Ingredients, directions, warnings and batch coding per your market requirements; Documentation: Supporting test and compliance files available on request; Branding: Full private label — strip, pouch, box and carton
 - Toothbrushes — Segments: Adult, sensitive, orthodontic, children's; Bristles: Soft, extra-soft, tapered-tip and multi-level patterns; Handle: Ergonomic grip, custom colour and finish; Electric: Replacement brush heads for common electric systems; Packaging: Blister card, box, multipack, travel case; Branding: Private label, OEM/ODM, or YADA brand
@@ -167,18 +167,18 @@ Shenzhen JiaYu Medical Devices Co., Ltd. (brand: YADA) is a B2B oral care manufa
   A: Yes. Most first orders combine two or three SKUs to test the market before committing to depth in one material.
 - [Dental Floss] Q: What determines the MOQ for private label dental floss?
   A: Usually the packaging minimum, not the floss itself. Printed cartons and blister cards have higher minimums than plain pouches — tell us your target quantity and we will confirm which formats fit.
-- [Biodegradable Floss Picks] Q: What are biodegradable floss picks made of?
-  A: The handle is a corn-starch blend instead of petroleum-based plastic, and the floss is vegan. The pack is recycled kraft paper, so the product and packaging can carry an eco claim together.
-- [Biodegradable Floss Picks] Q: Is a biodegradable pick as strong as a plastic one?
-  A: The structure is the same single-line pick with a curved toothpick tail. Corn-starch picks feel slightly softer in the hand than PP; tell us your target market and we will send a sample to test the tension and grip.
-- [Biodegradable Floss Picks] Q: What are the pack formats for private label?
-  A: Standard is 50 picks per recycled kraft paper bag, or 50 per kraft box for counter display. Custom counts, multipacks and travel formats are confirmed against your artwork and carton plan.
 - [Floss Picks] Q: Is the handle or the floss line more important for floss picks?
   A: The handle. It is what the customer holds, and a flimsy or awkward handle undermines the whole product regardless of the filament.
 - [Floss Picks] Q: Do floss picks cannibalise string floss sales?
   A: In practice they serve different moments — picks for the bag, car and desk drawer, string floss for the habitual user at home. Ranges that carry both usually outperform ranges that carry one.
 - [Floss Picks] Q: What pack size sells best for floss picks?
   A: Mid-size packs of 50–100 pieces are the volume sweet spot in most markets. Small travel packs and large multipacks work as range extensions rather than as the lead SKU.
+- [Biodegradable Floss Picks] Q: What are biodegradable floss picks made of?
+  A: The handle is a corn-starch blend instead of petroleum-based plastic, and the floss is vegan. The pack is recycled kraft paper, so the product and packaging can carry an eco claim together.
+- [Biodegradable Floss Picks] Q: Is a biodegradable pick as strong as a plastic one?
+  A: The structure is the same single-line pick with a curved toothpick tail. Corn-starch picks feel slightly softer in the hand than PP; tell us your target market and we will send a sample to test the tension and grip.
+- [Biodegradable Floss Picks] Q: What are the pack formats for private label?
+  A: Standard is 50 picks per recycled kraft paper bag, or 50 per kraft box for counter display. Custom counts, multipacks and travel formats are confirmed against your artwork and carton plan.
 - [Interdental Brushes] Q: Do I need the full interdental brush size range?
   A: For pharmacy and dental channels, yes — a partial range reads as incomplete. For mass retail, a curated three- or four-size range with a clear sizing chart often performs better than eight confusing sizes.
 - [Interdental Brushes] Q: How do customers know which interdental brush size they need?

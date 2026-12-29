@@ -444,7 +444,7 @@
   "Main products": "المنتجات الرئيسية",
   "A focused oral care range, one accountable partner": "مجموعة منتجات مخصصة للعناية بالفم، شريك واحد يمكن الاعتماد عليه",
   "We keep the range tight on purpose. Every category below can be supplied under your brand, in your packaging, or from our YADA range.": "نحن نحافظ على نطاق منتجاتنا محدودًا عن قصد. يمكن توفير كل فئة من الفئات الواردة أدناه تحت علامتك التجارية، أو في عبواتك الخاصة، أو من مجموعة منتجاتنا «YADA».",
-  "Floss": "خيط تنظيف الأسنان",
+  "Floss": "خيط الأسنان",
   "Nylon, PTFE, UHMWPE and expanding floss. Waxed or unwaxed, flavoured or plain, in spools, boxes or travel cases.": "النايلون، وPTFE، وUHMWPE، والخيط القابل للتمدد. مشمع أو غير مشمع، بنكهات أو عادي، في بكرات، أو علب، أو حقائب سفر.",
   "Picks": "الاختيارات",
   "Single-line, dual-line and serrated-tail picks with ergonomic handles, in bag, box, blister or bulk packing.": "معاول أحادية الخط وثنائية الخط وذات ذيل مسنن مزودة بمقابض مريحة، متوفرة في عبوات أكياس أو صناديق أو عبوات بلاستر أو سائبة.",
@@ -901,5 +901,13 @@
   "Interdental Brushes by market": "فرش ما بين الأسنان حسب السوق",
   "Mouthwash by market": "غسول الفم حسب السوق",
   "Toothbrushes by market": "فرش الأسنان حسب السوق",
-  "Teeth Whitening Strips by market": "شرائط تبييض الأسنان حسب السوق"
+  "Teeth Whitening Strips by market": "شرائط تبييض الأسنان حسب السوق",
+  "Floss picks": "أعواد خيط الأسنان",
+  "Interdental care": "العناية بين الأسنان",
+  "Clinic supplies": "مستلزمات العيادات",
+  "String floss": "خيط الأسنان",
+  "Standard": "قياسي",
+  "Biodegradable": "قابلة للتحلل",
+  "Category": "الفئة",
+  "Brush &amp; rinse": "الفرش والغسول"
 }

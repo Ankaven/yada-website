@@ -149,5 +149,6 @@ module.exports = {
   parseFrontMatter,
   humanDate,
   shortDate,
-  clamp
+  clamp,
+  slugify
 };

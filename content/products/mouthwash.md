@@ -3,9 +3,9 @@ sku: "YADA-MW-001"
 title: Mouthwash
 h1: Private Label Mouthwash — OEM Manufacturer & Wholesale
 slug: mouthwash
-order: "6"
-tag: Rinse
-category: Oral care
+order: "8"
+tag: Mouthwash
+category: Brush & rinse
 image: product-mouthwash.jpg
 image_alt: Gift-box mouthwash bottles in green, orange, pink and purple flavours
 summary: Alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.

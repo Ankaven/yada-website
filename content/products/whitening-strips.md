@@ -3,9 +3,9 @@ sku: "YADA-WS-001"
 title: Teeth Whitening Strips
 h1: Teeth Whitening Strips — Private Label OEM Manufacturer
 slug: whitening-strips
-order: "4"
-tag: Whitening
-category: Oral care
+order: "6"
+tag: Whitening strips
+category: Whitening
 image: product-whitening.jpg
 image_alt: Black pap+ teeth whitening strips pouches with whitening strips
 summary: Peroxide and peroxide-free formulations with a close-fitting strip. Pouch, box and kit formats for retail and clinic channels.

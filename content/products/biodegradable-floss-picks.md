@@ -3,9 +3,9 @@ sku: "YADA-DFP-001"
 title: Biodegradable Floss Picks
 h1: Biodegradable Floss Picks — Private Label OEM Manufacturer
 slug: biodegradable-floss-picks
-order: "2"
-tag: Floss
-category: Oral care
+order: "4"
+tag: Biodegradable
+category: Floss picks
 image: biodegradable-floss-picks-bag.jpg
 image_alt: Biodegradable floss picks in a kraft paper bag with 50 corn-starch picks and two carbon-black flossers
 summary: Corn-starch handles and vegan floss in 50-piece kraft paper bags or boxes — a plastic-free upgrade for eco ranges, travel kits and retail shelves.

@@ -3,9 +3,9 @@ sku: "YADA-FP-001"
 title: Floss Picks
 h1: Dental Floss Picks — Private Label OEM & Wholesale
 slug: floss-picks
-order: "2"
-tag: Picks
-category: Oral care
+order: "3"
+tag: Standard
+category: Floss picks
 image: product-floss-picks.jpg
 image_alt: Black dental floss pick with bamboo charcoal floss, easy-grip handle and curved toothpick
 summary: Single-line, dual-line and serrated-tail picks with ergonomic handles, in bag, box, blister or bulk packing.

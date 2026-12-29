@@ -3,9 +3,9 @@ sku: "YADA-TB-001"
 title: Toothbrushes
 h1: Private Label Toothbrushes — OEM Manufacturer
 slug: toothbrushes
-order: "5"
-tag: Brushes
-category: Oral care
+order: "7"
+tag: Toothbrushes
+category: Brush & rinse
 image: product-toothbrush.jpg
 image_alt: Bamboo toothbrushes with black and white bristles and a bamboo toothbrush holder
 summary: Manual brushes for adult, sensitive and children's segments, plus replacement heads for electric systems.

@@ -145,22 +145,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jyyada.com/products/biodegradable-floss-picks</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jyyada.com/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://www.jyyada.com/ru/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.jyyada.com/es/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jyyada.com/fr/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.jyyada.com/de/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.jyyada.com/ar/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.jyyada.com/jp/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="th" href="https://www.jyyada.com/th/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://www.jyyada.com/ko/products/biodegradable-floss-picks"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jyyada.com/products/biodegradable-floss-picks"/>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jyyada.com/products/floss-picks</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jyyada.com/products/floss-picks"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://www.jyyada.com/ru/products/floss-picks"/>
@@ -172,6 +156,22 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://www.jyyada.com/th/products/floss-picks"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.jyyada.com/ko/products/floss-picks"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jyyada.com/products/floss-picks"/>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/products/biodegradable-floss-picks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.jyyada.com/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.jyyada.com/ru/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.jyyada.com/es/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.jyyada.com/fr/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.jyyada.com/de/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.jyyada.com/ar/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.jyyada.com/jp/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://www.jyyada.com/th/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.jyyada.com/ko/products/biodegradable-floss-picks"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jyyada.com/products/biodegradable-floss-picks"/>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -3,9 +3,9 @@ sku: "YADA-IB-001"
 title: Interdental Brushes
 h1: Interdental Brushes — Private Label OEM Manufacturer
 slug: interdental-brushes
-order: "3"
-tag: Interdental
-category: Oral care
+order: "5"
+tag: Interdental brushes
+category: Interdental care
 image: product-interdental.jpg
 image_alt: Blue interdental brushes with dental model demonstrating interdental cleaning
 summary: Straight and angled brushes across a full size range, with hygienic caps and colour-coded sizing for retail clarity.

@@ -449,7 +449,7 @@
   "Picks": "ตัวเลือก",
   "Single-line, dual-line and serrated-tail picks with ergonomic handles, in bag, box, blister or bulk packing.": "เครื่องมือขุดแบบเส้นเดียว เส้นคู่ และแบบปลายหยัก พร้อมด้ามจับที่ออกแบบตามหลักสรีรศาสตร์ มีให้เลือกบรรจุในถุง กล่อง บรรจุภัณฑ์แบบบลิสเตอร์ หรือแบบขายส่ง",
   "Straight and angled brushes across a full size range, with hygienic caps and colour-coded sizing for retail clarity.": "แปรงแบบตรงและแบบมุมในหลากหลายขนาด พร้อมฝาปิดที่รักษาความสะอาด และระบบระบุขนาดด้วยสีเพื่อความชัดเจนในการขายปลีก",
-  "Whitening": "การทำให้ผิวขาว",
+  "Whitening": "การฟอกสีฟัน",
   "Peroxide and peroxide-free formulations with a close-fitting strip. Pouch, box and kit formats for retail and clinic channels.": "สูตรที่มีเปอร์ออกไซด์และสูตรที่ไม่มีเปอร์ออกไซด์ พร้อมแถบที่แนบสนิท มีรูปแบบบรรจุภัณฑ์เป็นถุง กล่อง และชุด สำหรับช่องทางการขายปลีกและคลินิก",
   "Brushes": "แปรง",
   "Manual brushes for adult, sensitive and children&#39;s segments, plus replacement heads for electric systems.": "แปรงสีฟันแบบใช้มือสำหรับกลุ่มผู้ใหญ่ ผู้ที่มีผิวบอบบาง และเด็ก รวมถึงหัวแปรงสำรองสำหรับระบบแปรงสีฟันไฟฟ้า",
@@ -901,5 +901,13 @@
   "Interdental Brushes by market": "แปรงซอกฟัน ตามตลาด",
   "Mouthwash by market": "น้ำยาบ้วนปาก ตามตลาด",
   "Toothbrushes by market": "แปรงสีฟัน ตามตลาด",
-  "Teeth Whitening Strips by market": "แผ่นฟอกสีฟัน ตามตลาด"
+  "Teeth Whitening Strips by market": "แผ่นฟอกสีฟัน ตามตลาด",
+  "Floss picks": "ไม้จิ้มฟันไหมขัดฟัน",
+  "Interdental care": "การดูแลซอกฟัน",
+  "Clinic supplies": "วัสดุคลินิก",
+  "String floss": "ไหมขัดฟันเส้น",
+  "Standard": "มาตรฐาน",
+  "Biodegradable": "ย่อยสลายได้",
+  "Category": "หมวดหมู่",
+  "Brush &amp; rinse": "แปรงและน้ำยาบ้วนปาก"
 }

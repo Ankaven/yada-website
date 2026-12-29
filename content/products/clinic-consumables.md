@@ -3,9 +3,9 @@ sku: "YADA-CC-001"
 title: Dental Clinic Consumables
 h1: Dental Clinic Consumables — Wholesale & OEM Supply
 slug: clinic-consumables
-order: "7"
-tag: Clinic
-category: Dental supplies
+order: "9"
+tag: Clinic consumables
+category: Clinic supplies
 image: product-clinic.jpg
 image_alt: Disposable dental instrument kit with mirror, cotton and gauze bib
 summary: Disposable oral care kits, examination sets and everyday clinic supplies for dental practices and wholesalers.
