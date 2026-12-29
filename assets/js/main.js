@@ -28,6 +28,14 @@
     });
   }
 
+  /* ---------- Footer product categories (mobile accordion) ---------- */
+  document.querySelectorAll('.footer-cat__toggle').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
   /* ---------- Google Map (loaded on demand, never before consent) ---------- */
   var mapBox = document.querySelector('[data-map]');
   var loadMap = function () {

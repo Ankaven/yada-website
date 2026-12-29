@@ -212,8 +212,29 @@ function footer(ctx, depth) {
   const site = ctx.site;
   const contact = ctx.contact;
   const prefix = depth ? '../' : '';
-  const productLinks = ctx.products
-    .map((p) => '<li><a href="' + prefix + 'products/' + p.data.slug + '.html">' + esc(p.data.title) + '</a></li>')
+
+  // Footer product list: grouped into columns of category families (the same
+  // grouping as the products index) so 19+ SKUs never run as one long list.
+  // Each category is a column with its items underneath; on narrow screens the
+  // CSS collapses the columns into an accordion.
+  const cats = [];
+  ctx.products.forEach((p) => {
+    const name = p.data.category || p.data.tag || 'Products';
+    let c = cats.find((x) => x.name === name);
+    if (!c) { c = { name, items: [] }; cats.push(c); }
+    c.items.push(p);
+  });
+  const productLinks = cats
+    .map((c) =>
+      '<div class="footer-cat">\n' +
+      '            <button class="footer-cat__toggle" type="button" aria-expanded="false">' + esc(c.name) + '</button>\n' +
+      '            <ul class="footer-cat__list">\n' +
+      c.items
+        .map((p) => '              <li><a href="' + prefix + 'products/' + p.data.slug + '.html">' + esc(p.data.title) + '</a></li>')
+        .join('\n') + '\n' +
+      '            </ul>\n' +
+      '          </div>'
+    )
     .join('\n          ');
 
   return (
@@ -228,12 +249,12 @@ function footer(ctx, depth) {
     '          ' + socialLinks(ctx.social, contact.email) + '\n' +
     '        </div>\n' +
     '      </div>\n\n' +
-    '      <div>\n' +
+    '      <div class="footer-products">\n' +
     '        <h3>Products</h3>\n' +
-    '        <ul class="footer-links">\n' +
+    '        <div class="footer-cats">\n' +
     '          ' + productLinks + '\n' +
-    '          <li><a href="' + prefix + 'products.html">All products</a></li>\n' +
-    '        </ul>\n' +
+    '        </div>\n' +
+    '        <a class="footer-more" href="' + prefix + 'products.html">All products</a>\n' +
     '      </div>\n\n' +
     '      <div>\n' +
     '        <h3>Company</h3>\n' +

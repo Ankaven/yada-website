@@ -133,7 +133,7 @@ function localizeChrome(html, lang) {
   rep(/(<h3>Products<\/h3>)/, '<h3>' + t.productsTitle + '</h3>');
   rep(/(<h3>Company<\/h3>)/, '<h3>' + t.company + '</h3>');
   rep(/(<h3>Contact<\/h3>)/, '<h3>' + t.contact + '</h3>');
-  rep(/(<a href="[^"]*products\.html">)All products(<\/a>)/, '$1' + t.all + '$2');
+  rep(/(<a [^>]*href="[^"]*products\.html"[^>]*>)All products(<\/a>)/, '$1' + t.all + '$2');
   rep(/(<a href="[^"]*about\.html">)About us(<\/a>)/, '$1' + t.aboutUs + '$2');
   rep(/(<a href="[^"]*quality\.html">)Quality &amp; compliance(<\/a>)/, '$1' + t.quality2 + '$2');
   rep(/(<a href="[^"]*blog\.html">)Blog(<\/a>)/, '$1' + t.blog + '$2');
