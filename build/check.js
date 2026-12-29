@@ -111,7 +111,10 @@ for (const file of htmlFiles) {
     if (!a.src) { fail(rel + ': <img> without src'); return; }
     if (!a.alt) fail(rel + ': <img src="' + a.src + '"> without alt text');
     if (a.src.startsWith('data:') || /^https?:/.test(a.src)) return;
-    const target = path.resolve(dir, a.src.split('?')[0]);
+    // Root-relative srcs (/assets/img/x) resolve against the site root (DIST),
+    // not against the page's own folder.
+    const srcPath = a.src.split('?')[0];
+    const target = srcPath.startsWith('/') ? path.resolve(DIST, '.' + srcPath) : path.resolve(dir, srcPath);
     if (!fs.existsSync(target)) fail(rel + ': broken image -> ' + a.src);
     if (!a.width || !a.height) warn(rel + ': <img src="' + a.src + '"> without width/height (causes layout shift)');
     // Above-the-fold images (header logo, hero, cover) must NOT be lazy-loaded.
@@ -201,14 +204,47 @@ if (!fs.existsSync(sitemapPath)) {
   let m;
   while ((m = re.exec(sitemap))) locs.push(m[1]);
 
+  // The root sitemap.xml lists English pages plus every native landing page
+  // (including /<lang>/landing/...). Each language also gets its own
+  // /<lang>/sitemap.xml for its non-landing pages (products, blog, ...).
+  const langCodes = [];
+  try {
+    const langs = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'i18n', 'languages.json'), 'utf8')).languages || [];
+    langs.forEach((l) => { if (l.code && l.code !== 'en') langCodes.push(l.code); });
+  } catch (e) { /* ignore */ }
+
+  // Root sitemap.xml covers: English pages, English landing pages (with
+  // xhtml alternates to every language) and all other static pages.
+  // Non-English pages (including non-English landing pages) live in
+  // /<lang>/sitemap.xml, checked separately below.
   const expected = htmlFiles
     .map((f) => path.relative(DIST, f).replace(/\\/g, '/'))
-    .filter((rel) => rel !== '404.html' && !rel.startsWith('admin/'));
+    .filter((rel) => {
+      if (rel === '404.html' || rel.startsWith('admin/')) return false;
+      return !langCodes.some((c) => rel.startsWith(c + '/'));
+    });
 
   expected.forEach((rel) => {
     const url = rel === 'index.html' ? '' : rel;
     const match = locs.some((loc) => loc.endsWith('/' + url) || loc.endsWith('/' + url.replace(/\.html$/, '')));
     if (!match) fail('sitemap.xml: missing entry for ' + rel);
+  });
+
+  // Per-language sitemaps must exist and list that language's pages.
+  langCodes.forEach((code) => {
+    const file = path.join(DIST, code, 'sitemap.xml');
+    if (!fs.existsSync(file)) { fail(code + '/sitemap.xml missing'); return; }
+    const xml = fs.readFileSync(file, 'utf8');
+    const y = htmlFiles
+      .map((f) => path.relative(DIST, f).replace(/\\/g, '/'))
+      .filter((rel) => rel.startsWith(code + '/') && !rel.endsWith('/404.html'));
+    y.forEach((rel) => {
+      const sub = rel.slice(code.length + 1).replace(/\.html$/, '');
+      // The language index is listed as /<code> (the folder URL).
+      const want = sub === 'index' ? 'https://www.jyyada.com/' + code : 'https://www.jyyada.com/' + code + '/' + sub;
+      const alt = 'https://www.jyyada.com/' + code + '/';
+      if (!xml.includes('<loc>' + want + '</loc>') && !xml.includes('<loc>' + alt + '</loc>') && !(sub === 'index' && xml.includes('<loc>' + alt + '</loc>'))) fail(code + '/sitemap.xml: missing entry for ' + rel);
+    });
   });
 }
 

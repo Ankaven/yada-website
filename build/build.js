@@ -535,7 +535,11 @@ function build() {
     const rel = urlPath + '.html';
     const html = landing.finalizeLanding(ctx, landingPages, lp, landing.renderLanding(ctx, lp, urlPath));
     written.push(write(rel, html));
-    routes.push({ path: urlPath, priority: '0.8', changefreq: 'monthly', alternates: landingAlternatesFor(landingPages, lp) });
+    // Non-English landings are listed in their own /<lang>/sitemap.xml (they
+    // are still linked as xhtml alternates from the English entry).
+    if (lang === 'en') {
+      routes.push({ path: urlPath, priority: '0.8', changefreq: 'monthly', alternates: landingAlternatesFor(landingPages, lp) });
+    }
   });
 
   // Build hreflang alternates for a landing page from all pages in its group.
@@ -671,20 +675,26 @@ function buildLanguages(ctx) {
     out = out.replace('</head>', altLinks + '\n</head>');
 
     // Asset paths: in /xx/ pages the relative `assets/...` would resolve to
-    // /xx/assets/... which does not exist. Rewrite to absolute.
+    // /xx/assets/... which does not exist. Rewrite to the site-root-relative
+    // form (works at any depth: /de/x.html and /de/products/x.html).
     if (!isSource) {
       out = out.replace(/(\s(?:src|href)=")(?!https?:|\/\/|\/|#|mailto:|tel:)([^"]*)"/g, (m, pre, val) => {
-        // Only touch references that point at files (contain a dot or are assets/).
         if (/^assets\//.test(val) || /^site\.webmanifest/.test(val)) return pre + '/' + val + '"';
-        // ../assets/x -> /assets/x
         if (/^\.\.\/assets\//.test(val)) return pre + '/' + val.replace(/^\.\.\//, '') + '"';
         return m;
       });
-      // Internal page links from /xx/ are relative and point within /xx/ already.
-      // Root-relative links such as ../de/landing/x.html (cross-language landing
-      // links) and ../landing/x.html must be rewritten to the absolute site root,
-      // otherwise /de/products/ -> /de/de/landing/ (404).
       out = out.replace(/(\s(?:src|href)=")\.\.\/(?=(?:en|de|fr|es|ru|ar|jp|th|ko|landing)\/)/g, '$1/');
+    } else {
+      // English sub-pages (products/x.html, blog/x.html) are later cloned into
+      // /<lang>/... where a bare `assets/...` would resolve to /<lang>/assets.
+      // Make the English copy use the same root-relative form.
+      if (pagePath.includes('/')) {
+        out = out.replace(/(\s(?:src|href)=")(?!https?:|\/\/|\/|#|mailto:|tel:)([^"]*)"/g, (m, pre, val) => {
+          if (pagePath.startsWith('admin/')) return m;
+          if (/^assets\//.test(val) || /^site\.webmanifest/.test(val)) return pre + '/' + val + '"';
+          return m;
+        });
+      }
     }
 
     // Language switcher: insert before the header CTA block.
@@ -726,13 +736,13 @@ function buildLanguages(ctx) {
     });
   } catch (e) {}
   const addImgVersion = (html) => {
-    return html.replace(/(["'(])([^"'()]*?)(?:\/)?assets\/img\/([A-Za-z0-9._-]+?\.(?:jpg|jpeg|png|webp|gif))(\?[^"'()<> ]*)?(["')])/g, (m, pre, dirPart, file, q, post) => {
+    // [prefix][optional dir]assets/img/<file>[?query]  -> ...?v=<mtime>
+    // The dir group keeps its trailing slash (/assets/..., ../../assets/..., assets/...),
+    // so root-relative and relative references are both preserved.
+    return html.replace(/(["'(])((?:[^"'()\s]*?\/)?)assets\/img\/([A-Za-z0-9._-]+?\.(?:jpg|jpeg|png|webp|gif))(?:\?[^"'()<> ]*)?(["')])/g, (m, pre, dirPart, file, post) => {
       const ver = imgVer[file];
       if (!ver) return m;
-      // dirPart holds the directory prefix without the trailing slash (e.g. '..' or '' or '/de').
-      // Re-attach the slash unless the prefix already ends with one.
-      const sep = (dirPart && !dirPart.endsWith('/')) ? '/' : '';
-      return pre + dirPart + sep + 'assets/img/' + file + '?v=' + ver + post;
+      return pre + dirPart + 'assets/img/' + file + '?v=' + ver + post;
     });
   };
 
@@ -798,6 +808,9 @@ function buildLanguages(ctx) {
         }
       } catch (e) { /* ignore h1 override errors */ }
       r.html = addImgVersion(r.html);
+      // Belt and braces: roots were localised to /assets/..., but if any step
+      // reintroduced a bare relative assets/ reference, root-prefix it again.
+      r.html = r.html.replace(/(\s(?:src|href)=")(?!https?:|\/\/|\/|#|mailto:|tel:)(?:assets\/|site\.webmanifest)/g, '$1/');
       const outFile = path.join(DIST, lang.code, rel);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });
       fs.writeFileSync(outFile, r.html);
@@ -811,12 +824,19 @@ function buildLanguages(ctx) {
   extra.forEach((lang) => {
     const base = siteUrl + '/' + lang.code + '/';
     const paths = pageList.filter((p) => p !== '404.html' && !p.startsWith('landing/') && !p.includes('/landing/')).sort();
+    const allLandings = landing.readLanding();
+    const landingLocs = allLandings
+      .filter((lp) => (lp.data.lang || 'en') === lang.code)
+      .map((lp) => ({ p: landing.landingUrlPath(lp) + '.html', loc: siteUrl + '/' + landing.landingUrlPath(lp), priority: '0.8' }));
     const urls = paths.map((p) => {
       const clean = p === 'index.html' ? '' : p.replace(/\.html$/, '');
       const loc = base + clean;
       return '  <url>\n    <loc>' + loc + '</loc>\n    <changefreq>monthly</changefreq>\n    <priority>' + (p === 'index.html' ? '1.0' : '0.8') + '</priority>\n  </url>';
     }).join('\n');
-    const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '\n</urlset>\n';
+    const landingXml = landingLocs.map((l) =>
+      '  <url>\n    <loc>' + l.loc + '</loc>\n    <changefreq>monthly</changefreq>\n    <priority>' + l.priority + '</priority>\n  </url>'
+    ).join('\n');
+    const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + (urls + (landingXml ? '\n' + landingXml : '')) + '\n</urlset>\n';
     fs.writeFileSync(path.join(DIST, lang.code, 'sitemap.xml'), xml);
   });
 
