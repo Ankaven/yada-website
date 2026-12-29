@@ -121,12 +121,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.jyyada.com/fr/products/breath-freshener-spray</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.jyyada.com/fr/products/clinic-consumables</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.jyyada.com/fr/products/dental-floss</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/denture-adhesive-cream</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/denture-care-kit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/denture-cleansing-tablets</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/denture-storage-case</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -141,7 +166,37 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.jyyada.com/fr/products/kids-toothpaste-set</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.jyyada.com/fr/products/mouthwash</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/oral-mucosa-gel</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/orthodontic-chewies</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/orthodontic-cleaning-kit</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/plaque-disclosing-tablets</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/fr/products/teeth-whitening-gel-kit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
