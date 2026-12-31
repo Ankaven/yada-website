@@ -142,7 +142,13 @@ for (const file of htmlFiles) {
     // internal
     const [filePart, hash] = href.split('#');
     // Root-relative links (/de/landing/...) resolve from the site root (dist), not the page dir.
-    const target = filePart.startsWith('/') ? path.resolve(DIST, '.' + filePart) : path.resolve(dir, filePart);
+    let target = filePart.startsWith('/') ? path.resolve(DIST, '.' + filePart) : path.resolve(dir, filePart);
+    // Clean URLs (Cloudflare serves /products for products.html): a link without an
+    // extension may point at <path>.html or <path>/index.html.
+    if (!fs.existsSync(target) && !/\.[a-z0-9]+$/i.test(filePart)) {
+      if (fs.existsSync(target + '.html')) target = target + '.html';
+      else if (fs.existsSync(path.join(target, 'index.html'))) target = path.join(target, 'index.html');
+    }
     if (!fs.existsSync(target)) {
       fail(rel + ': broken link -> ' + href);
       return;

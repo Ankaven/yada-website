@@ -288,7 +288,7 @@ function productsIndex(ctx) {
       item: {
         '@type': 'WebPage',
         name: p.data.title,
-        url: ctx.site.url.replace(/\/$/, '') + '/products/' + p.data.slug + '.html'
+        url: ctx.site.url.replace(/\/$/, '') + '/products/' + p.data.slug
       }
     }))
   };

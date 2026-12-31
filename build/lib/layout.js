@@ -453,7 +453,8 @@ function breadcrumbLd(ctx, crumbs, currentPath) {
       '@type': 'ListItem',
       position: i + 1,
       name: c.label,
-      item: base + '/' + c.href.replace(/^\.\.\//, '')
+      // Clean URL (Cloudflare serves /about, not /about.html); home is just '/'.
+      item: base + '/' + c.href.replace(/^\.\.\//, '').replace(/\.html$/, '').replace(/^index$/, '')
     }))
   };
 }

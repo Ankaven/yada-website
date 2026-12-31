@@ -594,6 +594,31 @@ function build() {
     written.push(write(rel, html));
   });
 
+  // ---- Strip .html from every internal link (site-wide) -----------------
+  // Cloudflare serves pages without the .html suffix and 307-redirects the
+  // old *.html form. Internal links, canonicals and JSON-LD URLs must use the
+  // clean URL so Google never crawls a redirect ("Page with redirect").
+  (function cleanHtmlLinks() {
+    const walk = (dir) => {
+      for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+        const p = path.join(dir, e.name);
+        if (e.isDirectory()) { if (e.name !== 'assets' && e.name !== 'admin') walk(p); continue; }
+        if (!e.name.endsWith('.html')) continue;
+        let html = fs.readFileSync(p, 'utf8');
+        const before = html;
+        // href/src/index.html -> directory URL (relative), keep trailing path
+        html = html.replace(/(href=")([^"]*?\/)index\.html((?:#[^"]*)?)(")/g, '$1$2$3$4');
+        html = html.replace(/(href=")(index)\.html((?:#[^"]*)?)(")/g, '$1./$3$4');
+        // any other *.html link -> drop the suffix
+        html = html.replace(/(href|src)="([^"]*?)\.html((?:[?#][^"]*)?)"/g, '$1="$2$3"');
+        // absolute site URLs inside JSON-LD (@id, item, url) -> clean URL
+        html = html.replace(/https:\/\/www\.jyyada\.com\/([^"\\]*?)\.html(?=["\\])/g, 'https://www.jyyada.com/$1');
+        if (html !== before) fs.writeFileSync(p, html);
+      }
+    };
+    walk(DIST);
+  })();
+
   const elapsed = Date.now() - started;
   console.log('Built ' + written.length + ' files + assets in ' + elapsed + ' ms');
   console.log('  products: ' + ctx.products.length);
