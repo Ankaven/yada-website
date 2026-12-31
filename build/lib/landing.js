@@ -112,7 +112,7 @@ const T = {
   }
 };
 
-function localizeChrome(html, lang) {
+function localizeChrome(html, lang, ctx) {
   const t = T[lang];
   if (!t) return html;
   // Reusable: replacer on a RegExp and a literal string.
@@ -151,6 +151,30 @@ function localizeChrome(html, lang) {
   rep(/(aria-label="Legal")/, 'aria-label="' + t.legal + '"');
   // footer bottom sentence
   rep(/(<span data-year>2026<\/span> [^<]*\. )All rights reserved\. YADA is a brand of ([^<]*)\./, '$1' + t.rights + ' ' + 'YADA ' + t.isBrandOf + ' $2.');
+  // cookie banner: the paragraph body is a dictionary key in i18n/<lang>.json;
+  // translate it through the same dictionary so word order/target language is right.
+  {
+    const lt = i18n.loadDict(lang) || {};
+    const tag = t; // avoid shadowing
+    html = html.replace(/(<div class="cookie"[\s\S]*?<p>)([\s\S]*?)(<\/p>)/, function (m, pre, body, post) {
+      // Split the sentence at the privacy link so the translated prefix keeps the link.
+      const linkRe = /(<a [^>]*>)([\s\S]*?)(<\/a>)/;
+      const lm = body.match(linkRe);
+      if (!lm) {
+        return pre + (lt[body] || body) + post;
+      }
+      const before = body.slice(0, body.indexOf(lm[0])).trim();
+      const label = (tag.privacy || lm[2]);
+      const tr = lt[before] || before;
+      return pre + tr + ' ' + lm[1] + label + lm[3] + post;
+    });
+    // Company short description in the footer brand block.
+    const desc = (ctx && ctx.company && ctx.company.short_description) || '';
+    if (desc && lt[desc]) {
+      html = html.replace(/(<p>)([^<]*?)(<\/p>)/g, function (m, a, b, c) { return b === desc ? a + lt[desc] + c : m; });
+    }
+  }
+
   // cookie banner
   rep(/(data-cookie-choice="accepted">)Accept(<\/button>)/, '$1' + t.accept + '$2');
   rep(/(data-cookie-choice="essential">)Essential only(<\/button>)/, '$1' + t.essential + '$2');
@@ -278,7 +302,7 @@ function renderLanding(ctx, page, urlPath) {
   html += headerHtml;
   html = html.replace(anchor, anchor + body);
   html += footerHtml;
-  html = localizeChrome(html, lang);
+  html = localizeChrome(html, lang, ctx);
 
   // Breadcrumb JSON-LD starts with the English label "Home"; localize it for the page language.
   const homeLabel = (T[lang] && T[lang].home) || 'Home';
