@@ -75,6 +75,14 @@
       "dir": "ltr",
       "ogLocale": "ko_KR",
       "status": "live"
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "native": "Italiano",
+      "dir": "ltr",
+      "ogLocale": "it_IT",
+      "status": "live"
     }
   ]
 }

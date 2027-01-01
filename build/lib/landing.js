@@ -72,6 +72,16 @@ const T = {
     whatsapp: 'WhatsApp으로 채팅하기', email: '이메일 보내기: ', cookieNotice: '쿠키 안내',
     marketEyebrow: '시장별', marketTitle: '같은 제품, 각 시장에 맞춰', marketIntro: '같은 제품을 판매 지역 언어로 안내합니다. 판매하실 국가를 선택하세요.'
   },
+  it: {
+    home: 'Pagina iniziale', products: 'Prodotti', quality: 'Qualità', about: 'Chi siamo', blog: 'Blog', contact: 'Contatti',
+    cta: 'Richiedi un preventivo', toggle: 'Apri/chiudi il menu', primarynav: 'Navigazione principale', skip: 'Vai al contenuto principale',
+    productsTitle: 'Prodotti', company: 'Azienda', all: 'Tutti i prodotti', aboutUs: 'Chi siamo', quality2: 'Qualità &amp; conformità',
+    founder: 'Storia della fondatrice', privacy: 'Informativa privacy', terms: 'Termini di utilizzo', map: 'Visualizza la posizione su Google Maps',
+    legal: 'Note legali', rights: 'Tutti i diritti riservati.', isBrandOf: 'è un marchio di',
+    accept: 'Accetta', essential: 'Solo essenziali', facebook: 'YADA Oral Care su Facebook', linkedin: 'YADA Oral Care su LinkedIn',
+    whatsapp: 'Chatta con noi su WhatsApp', email: 'Email a ', cookieNotice: 'Avviso cookie',
+    marketEyebrow: 'Per mercato', marketTitle: 'Lo stesso prodotto per ogni mercato', marketIntro: 'Lo stesso prodotto scritto per ogni mercato: scegli la lingua in cui vendi.'
+  },
   fr: {
     home: 'Accueil', products: 'Produits', quality: 'Qualité', about: 'À propos', blog: 'Blog', contact: 'Contact',
     cta: 'Demander un devis', toggle: 'Basculer le menu', primarynav: 'Navigation principale', skip: 'Aller au contenu principal',
@@ -130,7 +140,8 @@ function localizeChrome(html, lang, ctx) {
   // Reusable: replacer on a RegExp and a literal string.
   const rep = (re, to) => { html = html.replace(re, to); };
   // Header nav labels
-  rep(/(<a href="(?:\.\.\/|\.\.\/\.\.\/)?index\.html"[^>]*>)Home(<\/a>)/, '$1' + t.home + '$2');
+  // Home link: matches index.html and the clean-URL forms (../, ./ or bare) written by cleanHtmlLinks.
+  rep(/(<a href="(?:(?:\.\.\/|\.\.\/\.\.\/|\.\/)?index\.html|\.\.\/|\.\/|\/)"[^>]*>)Home(<\/a>)/, '$1' + t.home + '$2');
   rep(/aria-label="[^"]* — home"/, 'aria-label="' + t.home + ' — home"');
   rep(/(<a href="(?:\.\.\/|\.\.\/\.\.\/)?products\.html"[^>]*>)Products(<\/a>)/, '$1' + t.products + '$2');
   rep(/(<a href="(?:\.\.\/|\.\.\/\.\.\/)?quality\.html"[^>]*>)Quality(<\/a>)/, '$1' + t.quality + '$2');
@@ -355,6 +366,47 @@ function landingAlternates(ctx, allPages, page) {
 }
 
 /** URL path (no leading slash) for a landing page. */
+
+/** Build the native "Buying guides" home-page block for a language.
+ *  Uses the landing pages written in that language so cards are localized. */
+function guideSection(lang) {
+  const heads = {
+    en: ['Buying guides', 'Private label guides by market', 'Ten languages, one page per product: material, packaging and compliance notes for the market you are buying for.'],
+    de: ['Kaufberatung', 'Private-Label-Guides nach Markt', 'Zehn Sprachen, eine Seite pro Produkt: Material, Verpackung und Compliance-Hinweise für den Markt, in dem Sie einkaufen.'],
+    fr: ["Guides d'achat", 'Guides de marque privée par marché', 'Dix langues, une page par produit : matériaux, emballage et notes de conformité pour le marché auquel vous achetez.'],
+    es: ['Guías de compra', 'Guías de marca blanca por mercado', 'Diez idiomas, una página por producto: materiales, embalaje y notas de cumplimiento para el mercado en el que compra.'],
+    ru: ['Гиды по покупке', 'Гиды по продукции под собственной торговой маркой', 'Десять языков, одна страница на продукт: материалы, упаковка и требования соответствия для вашего рынка.'],
+    ar: ['أدلة الشراء', 'أدلة العلامة الخاصة حسب السوق', 'عشر لغات، صفحة واحدة لكل منتج: ملاحظات المواد والتغليف والامتثال للسوق الذي تشتري منه.'],
+    jp: ['購入ガイド', '市場別プライベートラベルガイド', '10 言語、製品ごとに 1 ページ。購入先市場向けの素材・包装・コンプライアンス情報を掲載しています。'],
+    th: ['คู่มือการซื้อ', 'คู่มือ branded/private label ตามตลาด', '10 ภาษา หนึ่งหน้าต่อผลิตภัณฑ์: ข้อมูลวัสดุ บรรจุภัณฑ์ และการปฏิบัติตามข้อกำหนดสำหรับตลาดที่คุณซื้อ'],
+    ko: ['구매 가이드', '시장별 프라이빗 라벨 가이드', '10개 언어, 제품별 1페이지: 귀하의 구매 시장에 맞는 재질, 포장 및 규정 준수 정보.'],
+    it: ["Guide all'acquisto", 'Guide al private label per mercato', 'Dieci lingue, una pagina per prodotto: materiali, imballaggi e note di conformità per il mercato a cui acquisti.']
+  };
+  const h = heads[lang] || heads.en;
+  const locals = readLanding().filter((lp) => (lp.data.lang || 'en') === lang);
+  if (!locals.length) return '';
+  const esc = (x) => String(x || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const cards = locals.map((lp) => {
+    const u = landingUrlPath(lp).replace(/^\/+/, '').replace(/\.html$/, '');
+    return '        <a class="card card--link" href="/' + esc(u) + '" style="display:block;padding:22px 24px;text-decoration:none">\n' +
+      '          <span class="card__tag">' + esc((lp.data.product_slug || 'guide').replace(/-/g, ' ')) + '</span>\n' +
+      '          <h3 style="margin:8px 0 6px;font-size:1.12rem">' + esc(lp.data.h1 || lp.data.title) + '</h3>\n' +
+      '          <p style="margin:0;color:var(--ink-500);font-size:.95rem">' + esc(lp.data.description || '') + '</p>\n' +
+      '        </a>';
+  }).join('\n');
+  return '  <section class="section section--alt" id="buying-guides">\n' +
+    '    <div class="container">\n' +
+    '      <div class="section-head">\n' +
+    '        <span class="eyebrow">' + esc(h[0]) + '</span>\n' +
+    '        <h2>' + esc(h[1]) + '</h2>\n' +
+    '        <p>' + esc(h[2]) + '</p>\n' +
+    '      </div>\n' +
+    '      <div class="grid grid--3">\n' + cards + '\n' +
+    '      </div>\n' +
+    '    </div>\n' +
+    '  </section>\n';
+}
+
 function landingUrlPath(page) {
   const d = page.data;
   const lang = d.lang || 'en';
@@ -419,4 +471,5 @@ function finalizeLanding(ctx, allPages, page, html) {
   return html;
 }
 
-module.exports = { readLanding, renderLanding, finalizeLanding, landingUrlPath, localizeChrome };
+function chromeLabels(lang) { return T[lang] || T.en; }
+module.exports = { readLanding, renderLanding, finalizeLanding, landingUrlPath, localizeChrome, guideSection, chromeLabels };

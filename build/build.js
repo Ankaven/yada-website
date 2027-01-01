@@ -722,7 +722,7 @@ function buildLanguages(ctx) {
         if (/^\.\.\/assets\//.test(val)) return pre + '/' + val.replace(/^\.\.\//, '') + '"';
         return m;
       });
-      out = out.replace(/(\s(?:src|href)=")\.\.\/(?=(?:en|de|fr|es|ru|ar|jp|th|ko|landing)\/)/g, '$1/');
+      out = out.replace(/(\s(?:src|href)=")\.\.\/(?=(?:en|de|fr|es|ru|ar|jp|th|ko|it|landing)\/)/g, '$1/');
     } else {
       // English sub-pages (products/x.html, blog/x.html) are later cloned into
       // /<lang>/... where a bare `assets/...` would resolve to /<lang>/assets.
@@ -734,6 +734,21 @@ function buildLanguages(ctx) {
           return m;
         });
       }
+    }
+
+    // Shared header/footer accessibility labels (not in the page dictionaries):
+    // translate the nav aria-labels for non-source languages so screen-reader
+    // text on /<lang>/ pages matches the page language.
+    if (!isSource) {
+      try {
+        const lb = landing.chromeLabels(code);
+        if (lb) {
+          out = out.replace(/(<nav class="nav" id="primary-nav" aria-label=")[^"]*(")/, '$1' + lb.primarynav + '$2');
+          out = out.replace(/(<button class="nav-toggle"[^>]*aria-label=")[^"]*(")/, '$1' + lb.toggle + '$2');
+          out = out.replace(/(<a class="skip-link" href="#main">)[^<]*?<\/a>/, '$1' + lb.skip + '</a>');
+          out = out.replace(/(data-cookie role="region" aria-label=")[^"]*(")/, '$1' + lb.cookieNotice + '$2');
+        }
+      } catch (e) { /* ignore */ }
     }
 
     // Language switcher: insert before the header CTA block.
@@ -789,7 +804,7 @@ function buildLanguages(ctx) {
   // ../landing/x.html (English) or ../fr/landing/x.html (French); the
   // localize() step strips the leading ../ for /<lang>/ pages.
   const landingLangFromHref = (href) => {
-    const m = /(?:^|\/)(en|de|fr|es|ru|ar|jp|th|ko)\/landing\//.exec(href);
+    const m = /(?:^|\/)(en|de|fr|es|ru|ar|jp|th|ko|it)\/landing\//.exec(href);
     if (m) return m[1];
     if (/(?:^|\/)landing\//.test(href)) return source;
     return null;
@@ -870,6 +885,15 @@ function buildLanguages(ctx) {
           if (!hrefLang) return m;
           return hrefLang === lang.code ? m : '';
         });
+      }
+      // Home page: swap the shared English "Buying guides" block for the
+      // block written in this language (native landing cards + localized
+      // heading), built by landing.guideSection().
+      if (rel === 'index.html') {
+        const localeBlock = landing.guideSection ? landing.guideSection(lang.code) : '';
+        if (localeBlock) {
+          r.html = r.html.replace(/<section class="section section--alt" id="buying-guides">[\s\S]*?<\/section>/, () => localeBlock);
+        }
       }
       const outFile = path.join(DIST, lang.code, rel);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });

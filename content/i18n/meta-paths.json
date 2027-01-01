@@ -736,5 +736,87 @@
       "title": "2027年 歯科業界のグローバルトレンド：AI・3Dプリント・ロボット | YADA",
       "description": "数字で読む2027年の歯科業界展望。消耗品市場600億ドル、AIと3Dプリントは20%超の成長、インプラントロボット、WHOの口腔保健アジェンダ。"
     }
+  },
+  "it": {
+    "products/dental-floss.html": {
+      "title": "Filo interdentale a marchio privato: produttore OEM/ODM | YADA",
+      "description": "Filo interdentale a marchio privato e OEM: nylon, PTFE, UHMWPE, filo che si espande, cerato o non cerato. Gusto, lunghezza e packaging secondo le tue indicazioni.",
+      "h1": "Filo interdentale a marchio privato OEM"
+    },
+    "products/floss-picks.html": {
+      "title": "Stecchini con filo OEM e ingrosso | YADA",
+      "description": "Stecchini con filo OEM/ODM: filo singolo e doppio, confezioni da 100 pezzi, varianti per bambini. Ingrosso a marchio privato per drogherie e farmacie.",
+      "h1": "Stecchini con filo a marchio privato OEM"
+    },
+    "products/interdental-brushes.html": {
+      "title": "Scovolini interdentali a marchio privato e OEM | YADA",
+      "description": "Scovolini interdentali misure 0–8, forma L e I, varianti in silicone e gomma. OEM e private label per farmacie e studi dentistici.",
+      "h1": "Scovolini interdentali a marchio privato OEM"
+    },
+    "products/whitening-strips.html": {
+      "title": "Strisce sbiancanti OEM, produttore | YADA",
+      "description": "Strisce sbiancanti OEM/ODM: perossido di idrogeno, PAP o senza perossido. Gusto, formato e packaging personalizzati per il tuo marchio.",
+      "h1": "Strisce sbiancanti a marchio privato OEM"
+    },
+    "products/toothbrushes.html": {
+      "title": "Spazzolini a marchio privato: produttore | YADA",
+      "description": "Spazzolini OEM: adulti, bambini, denti sensibili e amenity per hotel, con logo stampato e confezione personalizzata.",
+      "h1": "Spazzolini a marchio privato OEM"
+    },
+    "products/mouthwash.html": {
+      "title": "Collutorio a marchio privato e OEM | YADA",
+      "description": "Collutorio OEM: senza alcol, al fluoro, alle erbe. Flaconi fino a 1000 ml secondo il tuo design e il tuo marchio.",
+      "h1": "Collutorio a marchio privato OEM"
+    },
+    "products/clinic-consumables.html": {
+      "title": "Consumabili per studi dentistici all'ingrosso | YADA",
+      "description": "Consumabili per studi dentistici: kit monouso, bavaglini per pazienti, rotoli di cotone, strumenti monouso. Ingrosso e ordini ricorrenti.",
+      "h1": "Consumabili per studi dentistici"
+    },
+    "blog/pfas-free-dental-floss-europe-compliance.html": {
+      "title": "Filo interdentale senza PFAS: cosa chiedono ora i buyer UE | YADA",
+      "description": "Le regole UE sui PFAS cambiano l'acquisto del filo interdentale: farmacie e retail chiedono prove su materiale e rivestimento. Cosa significa PTFE e quali domande porre."
+    },
+    "blog/interdental-brushes-market-trends-2026.html": {
+      "title": "Gli scovolini interdentali sostituiscono il filo: trend di mercato e opportunità OEM 2027 | YADA",
+      "description": "Il mercato della pulizia interdentale cresce nel 2026 a circa 3,8 miliardi di USD con il 6,4% annuo. Germania e Giappone spingono la varietà di misure e il private label."
+    },
+    "blog/hp-vs-pap-whitening-strips-buyers-guide.html": {
+      "title": "HP, PAP o strisce senza perossido: quale formulazione vende | YADA",
+      "description": "Perossido di idrogeno, PAP e principi attivi senza perossido a confronto: cosa significa per claim, sensibilità e accesso al mercato."
+    },
+    "blog/oem-moq-lead-time-what-drives-it.html": {
+      "title": "Perché il tuo MOQ OEM è più alto del previsto — e come ridurlo | YADA",
+      "description": "Il MOQ raramente dipende dal prodotto: dipende da stampa, tempi di attrezzaggio e packaging. Ecco come pianificare un primo ordine davvero realistico."
+    },
+    "blog/dental-clinic-consumables-sourcing-guide.html": {
+      "title": "Consumabili per studi dentistici: come evitare una confezione diversa ogni volta | YADA",
+      "description": "Per gli studi dentistici conta la costanza: specifica fissa, piani di consegna fissi, documentazione e private label per i kit destinati ai pazienti."
+    },
+    "blog/hotel-travel-oral-care-kits-private-label.html": {
+      "title": "Kit di cura orale per hotel e viaggio: il modo più semplice per entrare nel private label nel 2027 | YADA",
+      "description": "I kit amenity sono un segmento private label accessibile con un buon tasso di riordino. Cosa chiedono le catene alberghiere e come costruire il kit."
+    },
+    "blog/eco-oral-care-2027-pla-bamboo-refill.html": {
+      "title": "Cura orale eco 2027: PLA, bambù, refill e i claim che vendono | YADA",
+      "description": "La sostenibilità passa da bonus a requisito di listino. Cosa significano davvero PLA, bambù, refill e packaging in carta, e quali affermazioni sono dimostrabili."
+    },
+    "blog/how-korean-buyers-search-oral-care-naver.html": {
+      "title": "Come i buyer coreani cercano cura orale su Naver | YADA",
+      "description": "Naver copre circa metà delle ricerche web coreane. Come combinare termini OEM e PB con i nomi prodotto coreani e cosa pubblicare."
+    },
+    "blog/japan-interdental-cleaning-market-seo.html": {
+      "title": "Vendere cura orale in Giappone: perché 歯間ブラシ è la keyword che rende | YADA",
+      "description": "Il Giappone è un mercato in rapida crescita per la pulizia interdentale. Quali termini cercano i buyer giapponesi e quali contenuti servono a una pagina fornitore."
+    },
+    "products/biodegradable-floss-picks.html": {
+      "title": "Stecchini con filo biodegradabili OEM | YADA",
+      "description": "Stecchini con filo biodegradabili a marchio privato: manico in amido di mais, filo vegano, 50 pezzi in sacchetto o scatola kraft. OEM/ODM, campioni su richiesta.",
+      "h1": "Stecchini con filo biodegradabili a marchio privato OEM"
+    },
+    "blog/global-dental-industry-trends-2027.html": {
+      "title": "Settore dentale 2027: IA, stampa 3D e robotica in cifre | YADA",
+      "description": "Le prospettive del settore dentale 2027 in cifre: 60 miliardi di $ di consumabili, crescita oltre il 20% di IA e stampa 3D, impianti robotizzati e agenda WHO."
+    }
   }
 }

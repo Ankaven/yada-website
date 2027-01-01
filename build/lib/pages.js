@@ -64,22 +64,33 @@ function home(ctx) {
   // three clicks of the home page.
   let guideCards = '';
   try {
-    const guides = require('./landing').readLanding().filter((lp) => (lp.data.lang || 'en') === 'en');
+    const landing = require('./landing');
+    // All native landing pages, keyed by language. The home page of each
+    // language shows the guides written for that language, so the cards are
+    // in the visitor's language and point at the localized landing URLs.
+    const allGuides = landing.readLanding();
+    const guides = allGuides.filter((lp) => (lp.data.lang || 'en') === 'en');
     if (guides.length) {
+      const guideCardList = (list, lang) =>
+        list.map((lp) => {
+          const url = landing.landingUrlPath ? landing.landingUrlPath(lp) : ('landing/' + lp.data.slug);
+          const u = String(url).replace(/^\/+/, '').replace(/\.html$/, '');
+          return '        <a class="card card--link" href="/' + esc(u) + '" style="display:block;padding:22px 24px;text-decoration:none">\n' +
+            '          <span class="card__tag">' + esc((lp.data.product_slug || 'guide').replace(/-/g, ' ')) + '</span>\n' +
+            '          <h3 style="margin:8px 0 6px;font-size:1.12rem">' + esc(lp.data.h1 || lp.data.title) + '</h3>\n' +
+            '          <p style="margin:0;color:var(--ink-500);font-size:.95rem">' + esc(lp.data.description || '') + '</p>\n' +
+            '        </a>';
+        }).join('\n');
       guideCards = '  <!-- Buying guides -->\n' +
         '  <section class="section section--alt" id="buying-guides">\n' +
         '    <div class="container">\n' +
         '      <div class="section-head">\n' +
         '        <span class="eyebrow">Buying guides</span>\n' +
         '        <h2>Private label guides by market</h2>\n' +
-        '        <p>Nine languages, one page per product: material, packaging and compliance notes for the market you are buying for.</p>\n' +
+        '        <p>Ten languages, one page per product: material, packaging and compliance notes for the market you are buying for.</p>\n' +
         '      </div>\n' +
         '      <div class="grid grid--3">\n' +
-        guides.map((lp) => '        <a class="card card--link" href="/landing/' + esc(lp.data.slug) + '.html" style="display:block;padding:22px 24px;text-decoration:none">\n' +
-          '          <span class="card__tag">' + esc((lp.data.product_slug || 'guide').replace(/-/g, ' ')) + '</span>\n' +
-          '          <h3 style="margin:8px 0 6px;font-size:1.12rem">' + esc(lp.data.h1 || lp.data.title) + '</h3>\n' +
-          '          <p style="margin:0;color:var(--ink-500);font-size:.95rem">' + esc(lp.data.description || '') + '</p>\n' +
-          '        </a>').join('\n') + '\n' +
+        guideCardList(guides, 'en') + '\n' +
         '      </div>\n' +
         '    </div>\n' +
         '  </section>\n\n';
