@@ -5,7 +5,7 @@ product_slug: dental-floss
 hreflang_group: private-label-dental-floss
 title: "Private Label Dental Floss Supplier — OEM/ODM Factory | YADA"
 h1: "Private Label Dental Floss Supplier"
-description: "Nylon, PTFE, UHMWPE and expanding floss under your brand: any flavour, length and pack format. OEM/ODM from our Shenzhen factory, with samples and documentation."
+description: "Nylon, PTFE, UHMWPE and expanding floss under your brand: any flavour, length and pack format. OEM/ODM from our Shenzhen factory, samples on request."
 cta_primary: "Request a quotation"
 cta_secondary: "See the product range"
 eyebrow: "For importers, retail brands and dental suppliers"

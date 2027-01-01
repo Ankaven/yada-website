@@ -8,8 +8,8 @@ cover: product-interdental.jpg
 cover_alt: Interdental brushes in several sizes with colour-coded caps
 cover_w: 900
 cover_h: 813
-seo_title: "Interdental Brush Market 2026-2027: Trends, Sizing & Private Label Opportunity | YADA"
-seo_description: "Interdental brushes are the fastest-growing part of interdental care. What is driving the shift from string floss, what buyers in Germany and Japan ask for, and how to plan a private label size range."
+seo_title: "Interdental Brush Market 2026-2027: Trends & OEM | YADA"
+seo_description: "Interdental brushes are the fastest-growing part of interdental care. What drives the shift from floss and how to plan a private label size range."
 ---
 
 For thirty years the dental-floss category had one story: floss is the default, picks are a convenience, interdental brushes are the specialist product.

@@ -10,7 +10,7 @@ image: product-interdental.jpg
 image_alt: Blue interdental brushes with dental model demonstrating interdental cleaning
 summary: Straight and angled brushes across a full size range, with hygienic caps and colour-coded sizing for retail clarity.
 seo_title: Interdental Brushes OEM Manufacturer — Private Label | YADA
-seo_description: "Private label interdental brushes from Shenzhen: full size range, straight or angled, colour-coded sizing, hygienic caps and custom packaging for retail and dental clinics."
+seo_description: "Private label interdental brushes from Shenzhen: size range 0–8, straight or angled, colour-coded, hygienic caps and custom packaging."
 intro: Recommended by dental professionals for wider spaces, bridges and orthodontic work. We supply a complete size range with colour coding that makes selection easy at shelf level.
 highlights:
   - Full size range with colour coding for shelf clarity

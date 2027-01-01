@@ -8,8 +8,8 @@ cover: product-interdental.jpg
 cover_alt: Interdental brushes in several sizes with colour-coded caps
 cover_w: 900
 cover_h: 813
-seo_title: "How Korean Buyers Search Oral Care on Naver: OEM & Private Label Keywords | YADA"
-seo_description: "Naver still carries roughly half of Korean web search. Here is how Korean procurement teams search for oral care OEM, private label and wholesale, which keywords matter, and what a supplier should publish."
+seo_title: "How Korean Buyers Search Oral Care on Naver | YADA"
+seo_description: "Naver carries roughly half of Korean web search. How Korean procurement teams search for oral care OEM and private label, and what to publish."
 ---
 
 In Korea, Google is not the front door. Naver handles roughly half of Korean web search, and for a buyer looking up an OEM supplier it is frequently the first stop.

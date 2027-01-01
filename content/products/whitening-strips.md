@@ -9,8 +9,8 @@ category: Whitening
 image: product-whitening.jpg
 image_alt: Black pap+ teeth whitening strips pouches with whitening strips
 summary: Peroxide and peroxide-free formulations with a close-fitting strip. Pouch, box and kit formats for retail and clinic channels.
-seo_title: Teeth Whitening Strips OEM & Private Label Manufacturer | YADA
-seo_description: "OEM teeth whitening strips from a Shenzhen manufacturer: peroxide and peroxide-free formulations, close-fitting strips, pouch, box and retail kit. CE/RoHS documents on request."
+seo_title: "Teeth Whitening Strips OEM & Private Label | YADA"
+seo_description: "OEM teeth whitening strips from Shenzhen: peroxide and peroxide-free formulations, close-fitting strips, pouch, box and retail kit. CE/RoHS on request."
 intro: A high-margin category with real compliance sensitivity. We supply peroxide and peroxide-free formulations, with strip geometry engineered to stay in contact with the tooth surface rather than sliding off.
 highlights:
   - Peroxide and peroxide-free formulations to suit your market rules

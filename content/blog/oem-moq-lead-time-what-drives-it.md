@@ -8,8 +8,8 @@ cover: product-floss-picks.jpg
 cover_alt: Dental floss picks in white and mint green
 cover_w: 900
 cover_h: 813
-seo_title: "Why OEM Oral Care MOQ Is Higher Than You Think: Packaging, Artwork & Lead Time | YADA"
-seo_description: "Most oral care OEM buyers think MOQ is driven by the product. It is usually driven by packaging, artwork and line changeovers. Here is how to structure a first order that actually fits your MOQ."
+seo_title: "Why OEM Oral Care MOQ Is Higher Than You Think | YADA"
+seo_description: "Most OEM buyers think MOQ is driven by the product. It is usually packaging, artwork and line changeovers. How to structure a first order that fits."
 ---
 
 The first question most new oral care brands ask is "what is your MOQ?" The second, after they hear the number, is usually "why is it so high — it is only floss."

@@ -8,8 +8,8 @@ cover: product-toothbrush.jpg
 cover_alt: Four manual toothbrushes standing upright
 cover_w: 900
 cover_h: 813
-seo_title: "OEM Oral Care Order: MOQ, Sample Time, Lead Time Explained | YADA"
-seo_description: What happens at each stage of an OEM oral care order — specification, sampling, artwork, production, inspection and delivery — and what buyers should be asked for.
+seo_title: "OEM Oral Care Order: MOQ, Sample Time, Lead Time | YADA"
+seo_description: "What happens at each stage of an OEM oral care order — specification, sampling, artwork, production, inspection and delivery — and what to ask."
 ---
 
 Most sourcing problems are not caused by bad factories. They are caused by unclear handovers — a buyer assumes something was agreed, a supplier assumes something was understood, and nobody checks until the goods arrive.

@@ -8,8 +8,8 @@ cover: product-whitening.jpg
 cover_alt: Unbranded box of teeth whitening strips with loose strips beside it
 cover_w: 900
 cover_h: 813
-seo_title: "Teeth Whitening Strips Compliance Checklist for Retail Buyers | YADA"
-seo_description: "A practical checklist for teeth whitening strips: active ingredients, concentration limits, labelling, documentation and the questions that prevent a costly relaunch."
+seo_title: "Whitening Strips Compliance Checklist for Retail | YADA"
+seo_description: "A checklist for teeth whitening strips: active ingredients, concentration limits, labelling, documentation and the questions that prevent a costly relaunch."
 ---
 
 Teeth whitening strips are one of the highest-margin categories in oral care — and one of the easiest to get wrong. The product looks simple, but what you are allowed to sell, how you must label it and what you must be able to prove vary significantly between markets.

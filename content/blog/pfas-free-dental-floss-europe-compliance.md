@@ -8,8 +8,8 @@ cover: product-floss.jpg
 cover_alt: Unbranded dental floss containers and loose floss on a neutral background
 cover_w: 900
 cover_h: 813
-seo_title: "PFAS-Free Dental Floss: What EU Retail & Pharmacy Buyers Now Require | YADA"
-seo_description: "EU procurement teams now ask dental floss suppliers for PFAS declarations, coating and wax disclosures before listing. Here is what to prepare, what PTFE means for your claims, and how to document it for a 2027 review."
+seo_title: "PFAS-Free Dental Floss: What EU Buyers Now Require | YADA"
+seo_description: "EU buyers now ask dental floss suppliers for PFAS declarations, coating and wax disclosures before listing. What to prepare and what PTFE means."
 ---
 
 A buyer at a German pharmacy chain put it bluntly: "We can live with an expensive floss. We cannot live with a floss that gets recalled."

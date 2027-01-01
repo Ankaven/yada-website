@@ -8,7 +8,7 @@ cover: about-hero.jpg
 cover_alt: Bright modern oral care showroom and office interior in Shenzhen
 cover_w: 1506
 cover_h: 907
-seo_title: "Founder Story: Dental Hygienist to Oral Care Supplier in Shenzhen | YADA"
+seo_title: "Founder Story: Hygienist to Shenzhen Supplier | YADA"
 seo_description: How a dental hygienist's frustration with what patients could actually buy became a Shenzhen oral care company serving B2B buyers worldwide.
 ---
 

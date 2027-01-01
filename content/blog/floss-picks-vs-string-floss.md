@@ -8,7 +8,7 @@ cover: product-floss-picks.jpg
 cover_alt: Dental floss picks in white and mint green
 cover_w: 900
 cover_h: 813
-seo_title: "Floss Picks vs String Floss: How to Plan a Private Label SKU Range | YADA"
+seo_title: "Floss Picks vs String Floss: Plan Your SKU Range | YADA"
 seo_description: Floss picks and string floss serve different buyers. How to decide what to list, where to place it and what to bundle when planning an oral care range.
 ---
 

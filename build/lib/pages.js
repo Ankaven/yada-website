@@ -236,8 +236,8 @@ function home(ctx) {
     L.head({
       site: site,
       path: '',
-      title: 'Private Label Dental Floss & Whitening Strips Manufacturer | YADA OEM/ODM',
-      description: 'YADA is a private label oral care manufacturer in Shenzhen: OEM dental floss, floss picks, whitening strips, toothbrushes and clinic consumables. Request a quote or samples.',
+      title: 'Private Label Dental Floss & Whitening Strips | YADA',
+      description: 'YADA private label oral care manufacturer in Shenzhen: OEM dental floss, floss picks, whitening strips, toothbrushes and clinic consumables. Request a quote.',
       image: 'assets/img/hero.jpg',
       jsonLd: [L.organizationLd(ctx), L.websiteLd(ctx)]
     }) +
@@ -389,8 +389,8 @@ function productsIndex(ctx) {
     L.head({
       site: site,
       path: 'products.html',
-      title: 'Oral Care Products | Dental Floss, Floss Picks, Whitening Strips',
-      description: 'YADA\'s oral care range: dental floss, floss picks, interdental brushes, whitening strips, toothbrushes, mouthwash and clinic consumables. Private label and OEM/ODM.',
+      title: 'Oral Care Products | Dental Floss, Picks & Whitening Strips',
+      description: 'YADA oral care range: dental floss, floss picks, interdental brushes, whitening strips, toothbrushes, mouthwash and clinic consumables. Private label OEM/ODM.',
       image: 'assets/img/product-floss.jpg',
       jsonLd: [itemList, L.breadcrumbLd(ctx, [{ label: 'Products', href: 'products.html' }])]
     }) +
@@ -819,7 +819,7 @@ function about(ctx) {
       site: site,
       path: 'about.html',
       title: 'About ' + site.brand_full + ' | Oral Care Supplier',
-      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + '. Founded in ' + ctx.company.founded + ', we supply floss, picks, whitening strips and clinic consumables worldwide.',
+      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + '. Founded in ' + ctx.company.founded + ', supplying floss, picks, whitening strips and clinic consumables.',
       image: 'assets/img/about-hero.jpg',
       jsonLd: [aboutLd, L.breadcrumbLd(ctx, [{ label: 'About', href: 'about.html' }])]
     }) +
@@ -921,8 +921,8 @@ function blogIndex(ctx) {
     L.head({
       site: site,
       path: 'blog.html',
-      title: 'Oral Care Sourcing Blog | Materials, Compliance & OEM Guides',
-      description: 'Buyer guides from YADA Oral Care: dental floss materials, teeth whitening strip compliance, private label sourcing, category planning and the OEM process.',
+      title: 'Oral Care Sourcing Blog | Materials, Compliance & OEM',
+      description: 'Buyer guides from YADA Oral Care: dental floss materials, whitening strip compliance, private label sourcing, category planning and the OEM process.',
       image: 'assets/img/product-floss.jpg',
       jsonLd: [blogLd, L.breadcrumbLd(ctx, [{ label: 'Blog', href: 'blog.html' }])]
     }) +

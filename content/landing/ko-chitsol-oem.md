@@ -5,7 +5,7 @@ product_slug: toothbrushes
 hreflang_group: toothbrushes-oem
 title: "칫솔 OEM 제조사·PB 제작 — 심천 공장 | YADA"
 h1: "칫솔 OEM·프라이빗 라벨 제조"
-description: "칫솔 OEM·PB 제조: 성인·시린이·교정·어린이 칫솔 및 전동칫솔 리필 헤드. 심천 공장 OEM/ODM."
+description: "칫솔 OEM·PB 제조: 성인·시린이·교정·어린이 칫솔 및 전동칫솔 리필 헤드. 심천 공장에서 OEM/ODM, 샘플 제공 가능합니다."
 cta_primary: "견적 요청"
 cta_secondary: "칫솔 보기"
 eyebrow: "리테일 브랜드·수입사·치과 유통사 대상"

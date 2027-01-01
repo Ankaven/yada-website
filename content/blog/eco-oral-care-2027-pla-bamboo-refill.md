@@ -8,8 +8,8 @@ cover: product-mouthwash.jpg
 cover_alt: Unbranded mouthwash bottle and cup on a neutral background
 cover_w: 900
 cover_h: 813
-seo_title: "Eco Oral Care 2027: PLA, Bamboo, Refill & the Sustainability Claims That Sell | YADA"
-seo_description: "Sustainability is moving from a bonus to a listing requirement for oral care brands. What PLA, bamboo, refill and paper packaging actually mean for buyers, and which claims are worth putting on the pack."
+seo_title: "Eco Oral Care 2027: PLA, Bamboo & Refill Claims | YADA"
+seo_description: "Sustainability is moving from a bonus to a listing requirement. What PLA, bamboo, refill and paper packaging mean for buyers, and which claims hold."
 ---
 
 Sustainability used to be a nice-to-have line on the back of a carton. In the oral care category, it is becoming the first question a retail buyer asks — and the first thing a consumer sees on the shelf.

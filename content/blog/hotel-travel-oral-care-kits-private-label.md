@@ -8,8 +8,8 @@ cover: product-toothbrush.jpg
 cover_alt: Four manual toothbrushes standing upright
 cover_w: 900
 cover_h: 813
-seo_title: "Hotel & Travel Oral Care Kits: Private Label Amenities Guide for 2027 | YADA"
-seo_description: "Hotel oral care amenity kits are a low-barrier private label category: toothbrush and toothpaste sets, compact floss, travel brushes and branded pouches. What hotel groups and travel retailers ask for, and how to build the kit."
+seo_title: "Hotel & Travel Oral Care Kits: Private Label 2027 | YADA"
+seo_description: "Hotel oral care amenity kits are a low-barrier private label category: toothbrush and toothpaste sets, compact floss and branded pouches."
 ---
 
 Most private label buyers start with one floss SKU and get stuck on MOQ, artwork and the cost of the first order. There is a simpler way in: the **hotel and travel amenity kit**.

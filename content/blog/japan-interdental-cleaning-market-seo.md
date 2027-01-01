@@ -8,8 +8,8 @@ cover: product-interdental.jpg
 cover_alt: Interdental brushes in several sizes with colour-coded caps
 cover_w: 900
 cover_h: 813
-seo_title: "Selling Oral Care in Japan: The 歯間ブラシ Keyword & Interdental Market Guide | YADA"
-seo_description: "Japan is one of the fastest-growing interdental cleaning markets. What Japanese buyers search for — 歯間ブラシ, デンタルフロス, OEM, プライベートブランド — and what a supplier should publish to be found."
+seo_title: "Oral Care in Japan: The 歯間ブラシ Keyword Guide | YADA"
+seo_description: "What Japanese buyers search for — 歯間ブラシ, デンタルフロス, OEM and プライベートブランド — and what a supplier should publish to be found."
 ---
 
 Japan is an ageing, highly health-conscious market where the phrase 「歯間清掃」（interdental cleaning） is part of the daily vocabulary. That makes it one of the most valuable — and most under-served — markets for an oral care exporter.

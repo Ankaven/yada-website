@@ -8,8 +8,8 @@ cover: product-clinic.jpg
 cover_alt: Disposable dental clinic consumables arranged on a clean surface
 cover_w: 900
 cover_h: 813
-seo_title: "Dental Clinic Consumables Sourcing: Consistency, Standing Orders & Private Label | YADA"
-seo_description: "What clinic buyers actually need from consumables suppliers: consistent packs, standing orders, documentation and private label for patient kits. A practical sourcing guide for dental clinics and distributors."
+seo_title: "Clinic Consumables: Standing Orders & Private Label | YADA"
+seo_description: "What clinic buyers need from consumables suppliers: consistent packs, standing orders, documentation and private label for patient kits."
 ---
 
 Ask a clinic manager what they dislike about consumables suppliers and you will hear some version of the same sentence: "Every order is a different pack."

@@ -8,8 +8,8 @@ cover: product-interdental.jpg
 cover_alt: Interdental brushes in several sizes with colour-coded caps
 cover_w: 900
 cover_h: 813
-seo_title: "Oral Care Keywords in 9 Languages: Private Label & OEM Buyer Keyword Map | YADA"
-seo_description: "A working keyword map for oral care suppliers and brand buyers: dental floss, floss picks, interdental brushes, whitening strips, toothbrushes, mouthwash and clinic consumables in English, Japanese, Korean, Thai, German, French, Spanish, Russian and Arabic."
+seo_title: "Oral Care Keywords in 9 Languages: Buyer Map | YADA"
+seo_description: "A keyword map for oral care suppliers and buyers: dental floss, floss picks, whitening strips, toothbrushes, mouthwash and clinic consumables in 9 languages."
 ---
 
 Private label oral care is a search-driven business. You are not competing for the word "floss" — you are competing for "private label dental floss manufacturer", "OEM teeth whitening strips supplier", "wholesale interdental brushes" and their equivalents in eight other languages.

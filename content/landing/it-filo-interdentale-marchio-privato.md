@@ -3,7 +3,7 @@ slug: filo-interdentale-marchio-privato
 lang: it
 product_slug: dental-floss
 hreflang_group: private-label-dental-floss
-title: "Fornitore di filo interdentale a marchio privato — OEM/ODM | YADA"
+title: "Filo interdentale private label — OEM/ODM | YADA"
 h1: "Fornitore di filo interdentale a marchio privato"
 description: "Filo interdentale a marchio privato: nylon, PTFE, UHMWPE o filo che si espande, qualsiasi gusto, lunghezza e confezione."
 cta_primary: "Richiedi un preventivo"

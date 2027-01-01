@@ -5,7 +5,7 @@ product_slug: whitening-strips
 hreflang_group: whitening-strips-oem
 title: "Zahnaufhellungsstreifen OEM — Private Label | YADA"
 h1: "Zahnaufhellungsstreifen OEM & Private Label Hersteller"
-description: "Zahnaufhellungsstreifen in Ihrer Marke: mit oder ohne Peroxid, passgenaue Streifen, Beutel, Box und Retail-Kit. OEM/ODM ab Shenzhen — Marktregeln vor Artwork klären."
+description: "Zahnaufhellungsstreifen in Ihrer Marke: mit oder ohne Peroxid, passgenaue Streifen, Beutel und Box. OEM/ODM ab Shenzhen — Marktregeln vor Artwork klären."
 cta_primary: "Angebot anfragen"
 cta_secondary: "Zahnaufhellungsstreifen ansehen"
 eyebrow: "Für Apotheke, Drogerie und Online-Marken im DACH-Raum"

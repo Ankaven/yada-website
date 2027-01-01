@@ -10,7 +10,7 @@ image: product-mouthwash.jpg
 image_alt: Gift-box mouthwash bottles in green, orange, pink and purple flavours
 summary: Alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.
 seo_title: Private Label Mouthwash OEM & Wholesale Supplier | YADA
-seo_description: "Private label mouthwash manufacturing in Shenzhen: alcohol-free, fluoride and herbal formulations, bottles from 100 ml travel to 1 L, custom branding for retail and clinics."
+seo_description: "Private label mouthwash from Shenzhen: alcohol-free, fluoride and herbal formulations, bottles 100 ml to 1 L, custom branding for retail and clinics."
 intro: Liquid oral care rounds out a range and lifts basket value. We supply alcohol-free and standard formulations in bottle formats sized for retail, travel and clinic use.
 highlights:
   - Alcohol-free, fluoride, cosmetic and herbal formulations

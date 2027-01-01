@@ -3,7 +3,7 @@ slug: consumabili-studi-dentistici-oem
 lang: it
 product_slug: clinic-consumables
 hreflang_group: clinic-consumables-oem
-title: "Fornitore di consumabili per studi dentistici — Ingrosso e OEM | YADA"
+title: "Consumabili per studi dentistici — ingrosso e OEM | YADA"
 h1: "Consumabili per studi dentistici — Fornitura all'ingrosso e OEM"
 description: "Consumabili per studi dentistici da Shenzhen: kit di cura orale monouso, set di esame, rotoli di cotone e bavaglini per riordini ripetuti in studio."
 cta_primary: "Richiedi un preventivo"

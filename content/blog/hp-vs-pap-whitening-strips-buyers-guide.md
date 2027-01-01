@@ -8,8 +8,8 @@ cover: product-whitening.jpg
 cover_alt: Unbranded box of teeth whitening strips with loose strips beside it
 cover_w: 900
 cover_h: 813
-seo_title: "HP vs PAP vs Peroxide-Free Whitening Strips: A Formulation Guide for Brands | YADA"
-seo_description: "Which whitening strip formulation should a private label brand choose? A plain-language comparison of hydrogen peroxide, PAP and peroxide-free formulations, what each means for claims and sensitivity, and how to test before ordering."
+seo_title: "HP vs PAP Whitening Strips: Formulation Guide | YADA"
+seo_description: "A plain-language comparison of hydrogen peroxide, PAP and peroxide-free whitening strips: claims, sensitivity and how to test before ordering."
 ---
 
 Whitening strips are the category where price alone decides who wins — and where the wrong formulation decision is the most expensive mistake a brand can make.

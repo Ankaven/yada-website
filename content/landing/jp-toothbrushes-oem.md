@@ -5,7 +5,7 @@ product_slug: toothbrushes
 hreflang_group: toothbrushes-oem
 title: "歯ブラシ OEM 購入ガイド：タイプ・素材・PB対応 | YADA"
 h1: "歯ブラシのOEM・プライベートブランド製造"
-description: "歯ブラシを御社ブランドで。大人用・知覚過敏・矯正用・子ども用の牙ブラシと電動歯ブラシの替えブラシ。深圳からのOEM/ODM対応。"
+description: "歯ブラシを御社ブランドで。大人用・知覚過敏・矯正用・子ども用の歯ブラシと電動歯ブラシの替えブラシ。深圳からのOEM/ODM対応、サンプル承ります。"
 cta_primary: "見積もりを依頼"
 cta_secondary: "歯ブラシを見る"
 eyebrow: "ドラッグストア・PBブランド・輸入商社向け"

@@ -5,7 +5,7 @@ product_slug: clinic-consumables
 hreflang_group: clinic-consumables-oem
 title: "歯科医院向け消耗品 OEM・卸売 — 深圳 | YADA"
 h1: "歯科医院向け消耗品 — 卸売・OEM供給"
-description: "深圳からの歯科消耗品：使い捨て口腔ケアキット、診査セット、綿ロール、患者用エプロン。医院のリピート発注に合わせた梱包。"
+description: "深圳からの歯科消耗品：使い捨て口腔ケアキット、診査セット、綿ロール、患者用エプロン。医院のリピート発注に合わせた梱包でOEM供給、サンプル承ります。"
 cta_primary: "見積もりを依頼"
 cta_secondary: "消耗品を見る"
 eyebrow: "歯科医院・クリニックグループ・医療卸売向け"

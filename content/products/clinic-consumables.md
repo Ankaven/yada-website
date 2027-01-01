@@ -10,7 +10,7 @@ image: product-clinic.jpg
 image_alt: Disposable dental instrument kit with mirror, cotton and gauze bib
 summary: Disposable oral care kits, examination sets and everyday clinic supplies for dental practices and wholesalers.
 seo_title: Dental Clinic Consumables Wholesale & OEM | Shenzhen | YADA
-seo_description: "Dental clinic consumables wholesale from Shenzhen: disposable oral care kits, examination sets, cotton rolls and patient bibs, packed for clinical workflows and repeat orders."
+seo_description: "Dental clinic consumables wholesale from Shenzhen: disposable oral care kits, examination sets, cotton rolls and patient bibs for repeat orders."
 intro: For dental practices, clinic groups and medical wholesalers. We supply the disposable items that are consumed every day, packed for clinical workflows and stable repeat ordering.
 highlights:
   - Disposable kits, examination sets and everyday consumables

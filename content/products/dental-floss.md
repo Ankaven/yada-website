@@ -9,8 +9,8 @@ category: Floss
 image: product-floss.jpg
 image_alt: Blue tooth-shaped dental floss dispenser with mint leaves
 summary: Nylon, PTFE, UHMWPE and expanding floss. Waxed or unwaxed, flavoured or plain, in spools, boxes or travel cases.
-seo_title: Private Label Dental Floss Manufacturer China | OEM/ODM — YADA
-seo_description: "Private label dental floss manufacturer in Shenzhen, China: waxed or unwaxed nylon, PTFE and UHMWPE floss, custom flavour, length and packaging. OEM/ODM, MOQ and samples on request."
+seo_title: "Private Label Dental Floss Manufacturer China | YADA"
+seo_description: "Private label dental floss manufacturer in Shenzhen: waxed or unwaxed nylon, PTFE and UHMWPE floss, custom flavour, length and packaging."
 intro: Our core category and the one we customise most often. We supply everyday nylon floss through to premium PTFE and expanding floss, in the format your channel expects — from pocket spools for retail to bulk reels for clinic and hotel programmes.
 highlights:
   - Four filament materials, from value nylon to premium PTFE

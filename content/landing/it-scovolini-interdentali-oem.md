@@ -3,9 +3,9 @@ slug: scovolini-interdentali-oem
 lang: it
 product_slug: interdental-brushes
 hreflang_group: interdental-brushes-oem
-title: "Produttore OEM di scovolini interdentali — Private Label | YADA"
+title: "Scovolini interdentali OEM e private label | YADA"
 h1: "Produttore OEM di scovolini interdentali"
-description: "Scovolini interdentali a marchio privato: gamma completa di misure, dritti o angolati, codificati a colori, cappucci igienici. OEM/ODM da Shenzhen con campioni su richiesta."
+description: "Scovolini interdentali a marchio privato: misure 0–8, dritti o angolati, codificati a colori, cappucci igienici. OEM/ODM da Shenzhen, campioni su richiesta."
 cta_primary: "Richiedi un preventivo"
 cta_secondary: "Vedi gli scovolini interdentali"
 eyebrow: "Per farmacie, fornitori dentistici e marchi retail"

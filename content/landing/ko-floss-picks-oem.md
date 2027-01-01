@@ -5,7 +5,7 @@ product_slug: floss-picks
 hreflang_group: floss-picks-oem
 title: "치실 피크 OEM·PB 제조 — 심천 공장 | YADA"
 h1: "치실 피크(치간 치실) OEM·프라이빗 라벨 제조"
-description: "치실 피크를 고객 브랜드로: 단선·복선, 30~200개입, 모든 포장 형태. 심천 공장 OEM/ODM, 샘플 요청 가능."
+description: "치실 피크를 고객 브랜드로: 단선·복선, 30~200개입, 모든 포장 형태. 심천 공장 OEM/ODM, 샘플 요청이 가능합니다."
 cta_primary: "견적 요청"
 cta_secondary: "치실 피크 제품 보기"
 eyebrow: "한국 수입사·드럭스토어 PB 브랜드 대상"

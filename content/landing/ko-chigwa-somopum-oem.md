@@ -5,7 +5,7 @@ product_slug: clinic-consumables
 hreflang_group: clinic-consumables-oem
 title: "치과병원 소모품 OEM·도매 — 심천 공장 | YADA"
 h1: "치과병원 소모품 — 도매 및 OEM 공급"
-description: "심천발 치과 소모품: 일회용 구강케어 키트, 검진 세트, 면롤, 환자용 에이프런. 병원 반복 발주에 맞춘 포장."
+description: "심천발 치과 소모품: 일회용 구강케어 키트, 검진 세트, 면롤, 환자용 에이프런. 병원 반복 발주에 맞춘 포장으로 공급합니다."
 cta_primary: "견적 요청"
 cta_secondary: "소모품 보기"
 eyebrow: "치과 병원·클리닉 그룹·의료 도매상 대상"
