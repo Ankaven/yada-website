@@ -205,10 +205,31 @@ if (!fs.existsSync(sitemapPath)) {
   fail('sitemap.xml missing');
 } else {
   const sitemap = fs.readFileSync(sitemapPath, 'utf8');
+  // /sitemap.xml is a sitemap index (sitemap-en.xml + one per language). Read
+  // the English urlset through it so coverage checks cover the real English URLs.
+  let enSitemap = sitemap;
+  if (sitemap.includes('<sitemapindex')) {
+    const idx = [];
+    const ire = /<loc>([^<]+)<\/loc>/g;
+    let im;
+    while ((im = ire.exec(sitemap))) idx.push(im[1]);
+    const enEntry = idx.find((u) => /sitemap-en\.xml$/.test(u));
+    if (!enEntry) fail('sitemap.xml: sitemap index has no sitemap-en.xml entry');
+    const enFile = path.join(DIST, 'sitemap-en.xml');
+    if (!fs.existsSync(enFile)) fail('sitemap-en.xml missing');
+    else enSitemap = fs.readFileSync(enFile, 'utf8');
+    const expectedCount = 1 + 8; // en + 8 languages
+    if (idx.length < 2) fail('sitemap.xml: index should reference English + language sitemaps, got ' + idx.length);
+    idx.forEach((u) => {
+      const rel = u.replace('https://www.jyyada.com/', '');
+      if (!fs.existsSync(path.join(DIST, rel))) fail('sitemap.xml: index entry missing on disk -> ' + rel);
+    });
+    console.log('  sitemap index: ' + idx.length + ' sitemaps (en + languages)');
+  }
   const locs = [];
   const re = /<loc>([^<]+)<\/loc>/g;
   let m;
-  while ((m = re.exec(sitemap))) locs.push(m[1]);
+  while ((m = re.exec(enSitemap))) locs.push(m[1]);
 
   // The root sitemap.xml lists English pages plus every native landing page
   // (including /<lang>/landing/...). Each language also gets its own

@@ -558,7 +558,7 @@ function build() {
   }
 
   // Config files
-  written.push(write('sitemap.xml', buildSitemap(ctx, routes)));
+  written.push(write('sitemap-en.xml', buildSitemap(ctx, routes)));
   written.push(write('robots.txt', robotsTxt(ctx)));
   // IndexNow key: Bing/Yandex/Seznam/Naver read this file at /<key>.txt to
   // trust URL submissions sent to api.indexnow.org (no account needed).
@@ -618,6 +618,20 @@ function build() {
     };
     walk(DIST);
   })();
+
+  // Sitemap index: /sitemap.xml lists every sitemap (English + 8 languages).
+  // Google Search Console only reports the URLs of the file you submit, so the
+  // root file must be an index once the site has per-language sitemaps.
+  {
+    const sbase = ctx.site.url.replace(/\/$/, '');
+    const today = new Date().toISOString().slice(0, 10);
+    const { languages, source } = i18n.loadLanguages();
+    const list = ['sitemap-en.xml'];
+    languages.filter((l) => l.code !== source).forEach((l) => list.push(l.code + '/sitemap.xml'));
+    const body = list.map((p) => '  <sitemap>\n    <loc>' + sbase + '/' + p + '</loc>\n    <lastmod>' + today + '</lastmod>\n  </sitemap>').join('\n');
+    const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</sitemapindex>\n';
+    fs.writeFileSync(path.join(DIST, 'sitemap.xml'), xml);
+  }
 
   const elapsed = Date.now() - started;
   console.log('Built ' + written.length + ' files + assets in ' + elapsed + ' ms');
