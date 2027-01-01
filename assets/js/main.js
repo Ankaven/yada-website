@@ -306,7 +306,9 @@
     window.__yadaCat = { value: function () { return activeCat; } };
     var hash = (window.location.hash || '').replace(/^#/, '');
     if (hash) {
-      var targetBlock = catBlocks.filter(function (b) { return b.id === hash || b.getAttribute('data-cat') === hash; })[0];
+      var targetBlock = catBlocks.filter(function (b) {
+        return b.id === hash || b.getAttribute('data-cat') === hash || b.querySelector('#' + hash.replace(/[^A-Za-z0-9_-]/g, '')) !== null;
+      })[0];
       if (targetBlock) {
         applyCat(targetBlock.getAttribute('data-cat'), false);
         var t = targetBlock.getBoundingClientRect().top + window.pageYOffset - 96;
