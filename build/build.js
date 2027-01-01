@@ -828,7 +828,9 @@ function buildLanguages(ctx) {
         const metaIndex = path.join(ROOT, 'content', 'i18n', 'meta.json');
         const metaPathsPath = path.join(ROOT, 'content', 'i18n', 'meta-paths.json');
         const metaAll = fs.existsSync(metaIndex) ? (JSON.parse(fs.readFileSync(metaIndex, 'utf8'))[lang.code] || {}) : {};
-        const metaPathAll = fs.existsSync(metaPathsPath) ? (JSON.parse(fs.readFileSync(metaPathsPath, 'utf8'))[lang.code] || {}) : {};
+        const metaJsonAll = fs.existsSync(metaPathsPath) ? (JSON.parse(fs.readFileSync(metaPathsPath, 'utf8'))[lang.code] || {}) : {};
+        // per-language file (content/i18n/meta-paths-<code>.json) overrides meta-paths.json
+        const metaPathAll = Object.assign({}, metaJsonAll, pathMetaForThis);
         const meta = Object.assign({}, metaAll, metaPathAll[rel] ? { ['__path']: metaPathAll[rel] } : {});
         {
           const enTitle = (/<title>([\s\S]*?)<\/title>/.exec(enHtml) || [])[1] || '';

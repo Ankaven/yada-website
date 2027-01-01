@@ -3,7 +3,7 @@ slug: biorazlagaemye-zubochistki-oem
 lang: ru
 product_slug: biodegradable-floss-picks
 hreflang_group: biodegradable-floss-picks-oem
-title: "Биоразлагаемые зубочистки с нитью OEM | YADA"
+title: "Гид покупателя: биоразлагаемые зубочистки с нитью OEM | YADA"
 h1: "Биоразлагаемые зубочистки с нитью — OEM-производитель"
 description: "Биоразлагаемые зубочистки с нитью из Шэньчжэня: ручка из кукурузного крахмала, веганская мятная нить, 50 шт в крафт-пакете или коробке. OEM/ODM."
 cta_primary: "Запросить цену"

@@ -3,7 +3,7 @@ slug: interdental-brushes-supplier
 lang: en
 product_slug: interdental-brushes
 hreflang_group: interdental-brushes-oem
-title: "Interdental Brushes OEM Manufacturer — Private Label | YADA"
+title: "Interdental Brushes OEM Guide: Sizes, Wires & Private Label | YADA"
 h1: "Interdental Brushes OEM Manufacturer"
 description: "Private label interdental brushes: full size range, straight or angled, colour-coded, hygienic caps. OEM/ODM from Shenzhen with samples on request."
 cta_primary: "Request a quotation"

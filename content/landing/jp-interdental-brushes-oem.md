@@ -3,7 +3,7 @@ slug: interdental-brushes-oem
 lang: jp
 product_slug: interdental-brushes
 hreflang_group: interdental-brushes-oem
-title: "歯間ブラシ OEM メーカー・プライベートブランド | YADA"
+title: "歯間ブラシ OEM 購入ガイド：サイズ・ワイヤー・PB対応 | YADA"
 h1: "歯間ブラシのOEM・プライベートブランド製造"
 description: "歯間ブラシを御社ブランドで。サイズ展開豊富、直型・L字型、カラーコーディング、衛生的なキャップ付き。深圳からのOEM/ODM、サンプル対応。"
 cta_primary: "見積もりを依頼"
