@@ -247,6 +247,12 @@ function home(ctx) {
   );
 }
 
+/** Sentence punctuation for a company name that may already end in a dot
+ *  ("Co., Ltd.") — avoids "Ltd.." in the about page intro and meta. */
+function sentenceDot(name) {
+  return /[.!?]$/.test(String(name || '').trim()) ? '' : '.';
+}
+
 /* ---------- Products index ---------- */
 function productsIndex(ctx) {
   const site = ctx.site;
@@ -721,7 +727,7 @@ function about(ctx) {
     '  ' + L.pageHero({
       crumbs: [{ label: 'Home', href: 'index.html' }, { label: 'About' }],
       title: 'Built by someone who spent years looking at patients\' teeth',
-      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + '. We were founded in ' + ctx.company.founded + ' in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.'
+      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + sentenceDot(ctx.company.legal_name) + ' We were founded in ' + ctx.company.founded + ' in Shenzhen with a simple conviction: the products people use every day should be designed by people who understand the mouth.'
     }) +
     '\n  <section class="section">\n' +
     '    <div class="container split">\n' +
@@ -880,7 +886,7 @@ function about(ctx) {
       site: site,
       path: 'about.html',
       title: 'About ' + site.brand_full + ' | Oral Care Supplier',
-      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + '. Founded in ' + ctx.company.founded + ', supplying floss, picks, whitening strips and clinic consumables.',
+      description: 'YADA is the oral care brand of ' + ctx.company.legal_name + sentenceDot(ctx.company.legal_name) + ' Founded in ' + ctx.company.founded + ', supplying floss, picks, whitening strips and clinic consumables.',
       image: 'assets/img/about-hero.jpg',
       jsonLd: [aboutLd, L.breadcrumbLd(ctx, [{ label: 'About', href: 'about.html' }])]
     }) +

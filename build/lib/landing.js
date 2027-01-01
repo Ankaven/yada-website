@@ -144,8 +144,13 @@ const T = {
 };
 
 function localizeChrome(html, lang, ctx) {
+  // English is the source language of the shared header/footer: its markup
+  // is already English, so the English T entry carries only the market
+  // labels and has no nav strings (home/products/... would be undefined).
+  // Leave English pages untouched; every other language gets its full T entry.
+  if (lang === 'en') return html;
   const t = T[lang];
-  if (!t) return html;
+  if (!t || !t.home) return html;
   // Reusable: replacer on a RegExp and a literal string.
   const rep = (re, to) => { html = html.replace(re, to); };
   // Header nav labels
@@ -366,6 +371,34 @@ function renderLanding(ctx, page, urlPath) {
   return html;
 }
 
+/** Header language switcher for a landing page: the same menu as every other
+ *  page, but each entry points at this product's landing page in that language
+ *  (taken from the hreflang_group members). */
+function landingSwitcher(ctx, allPages, page) {
+  const { languages, source } = i18n.loadLanguages();
+  const base = ctx.site.url.replace(/\/$/, '');
+  const group = page.data.hreflang_group || page.data.slug;
+  const members = allPages.filter((p) => (p.data.hreflang_group || p.data.slug) === group);
+  const byLang = {};
+  members.forEach((m) => { byLang[m.data.lang || 'en'] = m; });
+  const current = page.data.lang || 'en';
+  const self = languages.find((l) => l.code === current) || languages[0];
+  const items = languages.map((l) => {
+    const m = byLang[l.code];
+    if (!m) return '';
+    const href = base + '/' + landingUrlPath(m);
+    const active = l.code === current ? ' aria-current="true"' : '';
+    return '<li><a href="' + href + '"' + active + '>' + l.native + '</a></li>';
+  }).filter(Boolean).join('\n        ');
+  return (
+    '<div class="lang-switch-wrap" style="display:inline-flex;align-items:center;margin-inline-start:auto"><div class="lang-switch" aria-label="Language">\n' +
+    '      <button type="button" class="lang-switch__toggle" aria-haspopup="true" aria-expanded="false">' +
+    '🌐 ' + self.native + '</button>\n' +
+    '      <ul class="lang-switch__menu">\n        ' + items + '\n      </ul>\n' +
+    '    </div></div>\n    '
+  );
+}
+
 /** Primary hreflang block for a landing page, built from all pages in the same group. */
 function landingAlternates(ctx, allPages, page) {
   const base = ctx.site.url.replace(/\/$/, '');
@@ -486,6 +519,14 @@ function finalizeLanding(ctx, allPages, page, html) {
   html = html.replace(/\n?<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, '');
   const alts = landingAlternates(ctx, allPages, page);
   html = html.replace('</head>', alts + '\n</head>');
+  // Header language switcher: jump to the same product's landing page in any
+  // of the 10 languages. Only when the landing page actually has siblings.
+  try {
+    if (allPages && allPages.length && html.indexOf('class="lang-switch"') === -1) {
+      const sw = landingSwitcher(ctx, allPages, page);
+      html = html.replace(/<div class="header-cta">/, (m) => sw + m);
+    }
+  } catch (e) { /* switcher is optional */ }
   // Internal links to the same product's pages in other languages.
   const market = marketSection(ctx, page, allPages);
   if (market) html = html.replace('</main>', market + '</main>');

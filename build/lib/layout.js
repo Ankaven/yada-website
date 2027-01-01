@@ -269,6 +269,13 @@ function shareTextJs() {
   };
 }
 
+/** Bare company name -> sentence punctuation. Legal names such as
+ *  "Shenzhen JiaYu Medical Devices Co., Ltd." already end with a dot, so the
+ *  copyright line must not add a second one ("Ltd.."). */
+function copyrightDot(name) {
+  return /[.!?]$/.test(String(name || '').trim()) ? '' : '.';
+}
+
 function footer(ctx, depth) {
   const site = ctx.site;
   const contact = ctx.contact;
@@ -342,8 +349,8 @@ function footer(ctx, depth) {
     '      </div>\n' +
     '    </div>\n\n' +
     '    <div class="footer-bottom">\n' +
-    '      <div>&copy; <span data-year>2026</span> ' + esc(ctx.company.legal_name) + '. All rights reserved. ' +
-    esc(site.brand) + ' is a brand of ' + esc(ctx.company.legal_name) + '.</div>\n' +
+    '      <div>&copy; <span data-year>2026</span> ' + esc(ctx.company.legal_name) + copyrightDot(ctx.company.legal_name) + ' All rights reserved. ' +
+    esc(site.brand) + ' is a brand of ' + esc(ctx.company.legal_name) + copyrightDot(ctx.company.legal_name) + '</div>\n' +
     '      <nav aria-label="Legal">\n' +
     '        <a href="' + prefix + 'privacy.html">Privacy Policy</a>\n' +
     '        <a href="' + prefix + 'terms.html">Terms of Use</a>\n' +

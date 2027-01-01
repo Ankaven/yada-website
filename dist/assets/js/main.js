@@ -300,8 +300,8 @@
     });
 
     // Deep link: /products#cat-whitening (or #cat-gloss) opens that category.
-    // Slice by key: "#cat-floss" -> the block with data-cat="cat-floss", or a
-    // product grid left over after a hash-based scroll. Unknown hashes are
+    // Deep link targets: "#cat-floss" (category), "#dental-floss" (product
+    // inside a category) or a share link with "#cat-xxx". Unknown hashes are
     // ignored so the list is never collapsed.
     window.__yadaCat = { value: function () { return activeCat; } };
     var hash = (window.location.hash || '').replace(/^#/, '');

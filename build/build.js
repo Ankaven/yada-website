@@ -642,8 +642,15 @@ function build() {
         html = html.replace(/(href=")(index)\.html((?:#[^"]*)?)(")/g, '$1./$3$4');
         // any other *.html link -> drop the suffix
         html = html.replace(/(href|src)="([^"]*?)\.html((?:[?#][^"]*)?)"/g, '$1="$2$3"');
+    // Language switchers inserted per page (landing pages) point at absolute
+    // canonical URLs that still carried ".html"; strip it there as well.
+    html = html.replace(new RegExp('href="(https://www[.]jyyada[.]com/[^"]*?)[.]html"', 'g'), 'href="$1"');
         // absolute site URLs inside JSON-LD (@id, item, url) -> clean URL
         html = html.replace(/https:\/\/www\.jyyada\.com\/([^"\\]*?)\.html(?=["\\])/g, 'https://www.jyyada.com/$1');
+        // The web app manifest only exists at the site root: make every
+        // manifest link root-absolute so /xx/products and /de/landing/xx
+        // (two levels deep) still resolve.
+        html = html.replace(/(<link\b[^>]*rel="manifest"[^>]*href=")[^"]*"/g, '$1/site.webmanifest"');
         if (html !== before) fs.writeFileSync(p, html);
       }
     };
