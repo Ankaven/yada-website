@@ -100,6 +100,13 @@ function loadContext() {
   };
 }
 
+// Standalone special pages (content/special/<folder>/index.html) and the
+// directory-style URL path they are served at.
+const SPECIAL_DIRS = {
+  'implantology-consulting': 'landing/implantology-consulting',
+  'implant-restorative-consumables': 'products/implant-restorative-consumables',
+};
+
 /* ---------- sitemap ---------- */
 
 /** Normalise any date-ish value to W3C date (YYYY-MM-DD) for sitemap lastmod. */
@@ -125,7 +132,7 @@ function buildSitemap(ctx, routes) {
       // Cloudflare serves clean URLs and 307s *.html, so every <loc> and
       // xhtml:link href must be the suffix-less form.
       const clean = r.path === 'index.html' ? '' : r.path.replace(/\.html$/, '');
-      const loc = base + '/' + clean;
+      const loc = base + '/' + clean + (r.trailingSlash ? '/' : '');
       // lastmod must be W3C datetime (YYYY-MM-DD). Blog posts carry a JS Date
       // (toString() -> "Wed Sep 16 2026 08:00:00 GMT+0800 ..."), which Google
       // Search Console rejects as "invalid date" — normalise every value here.
@@ -143,7 +150,7 @@ function buildSitemap(ctx, routes) {
           .join('');
         const xd = r.alternates.find((a) => a.xdefault);
         if (xd) alternates += '\n    <xhtml:link rel="alternate" hreflang="x-default" href="' + xd.href + '"/>';
-      } else if (languages.length > 1) {
+      } else if (languages.length > 1 && !r.trailingSlash) {
         alternates = languages
           .map((l) => {
             const href = base + '/' + (l.code === source ? '' : l.code + '/') + clean;
@@ -269,6 +276,11 @@ function llmsTxt(ctx) {
   ctx.products.forEach((p) => {
     lines.push('- [' + p.data.title + '](' + base + '/products/' + p.data.slug + '): ' + ((p.data.h1 || p.data.title) + ' — ' + (p.data.summary || '')).replace(/\s+/g, ' ').trim());
   });
+  // Implant restorative consumables line (English-only special pages).
+  if (fs.existsSync(path.join(ROOT, 'content', 'special', 'implant-restorative-consumables', 'index.html'))) {
+    lines.push('- [Implant Restorative Consumables](' + base + '/products/implant-restorative-consumables/): B2B implant restorative consumables — prosthetic accessories, restorative consumables, guided surgery supplies and digital workflow items. Private label, OEM/ODM and wholesale; clinics and distributors only.');
+    lines.push('- [Implantology consumables — programme overview](' + base + '/landing/implantology-consulting/): what YADA supplies in implant restorative consumables, target buyers, scope statement and buyer questions.');
+  }
   lines.push('');
   lines.push('### Product specifications (key facts)');
   lines.push('');
@@ -539,6 +551,28 @@ function build() {
     }
   });
 
+  // Standalone special pages (content/special/<folder>/index.html) — e.g.
+  // implant restorative consumables, delivered as self-contained HTML pages
+  // served at directory URLs (/<folder>/). Copied verbatim; excluded from the
+  // language clone so they are not machine-translated.
+  const specialIndex = [];
+  (function copySpecial() {
+    const dir = path.join(ROOT, 'content', 'special');
+    if (!fs.existsSync(dir)) return;
+    for (const name of fs.readdirSync(dir)) {
+      const src = path.join(dir, name, 'index.html');
+      if (!fs.existsSync(src)) continue;
+      const html = fs.readFileSync(src, 'utf8');
+      // URL path: folder name under landing/ or products/ is encoded in the
+      // folder name pattern below; default is /<name>/ at site root.
+      const urlDir = SPECIAL_DIRS[name] || name;
+      const rel = urlDir + '/index.html';
+      written.push(write(rel, html));
+      routes.push({ path: urlDir, priority: '0.8', changefreq: 'monthly', lastmod: '2027-01-01', trailingSlash: true });
+      specialIndex.push(rel);
+    }
+  })();
+
   // Build hreflang alternates for a landing page from all pages in its group.
   function landingAlternatesFor(allPages, page) {
     const group = page.data.hreflang_group || page.data.slug;
@@ -679,7 +713,9 @@ function buildLanguages(ctx) {
   // Pages that should NOT be duplicated/translated (admin, 404 is fine to keep).
   // Landing pages are written natively in their own language later; never clone
   // the English /landing/* pages into /<lang>/landing/.
-  const pageList = allPages.filter((p) => !p.startsWith('admin/') && !p.startsWith('landing/') && !p.includes('/landing/'));
+  // Special standalone pages (content/special) are English-only: never clone.
+  const specialRels = new Set(Object.values(SPECIAL_DIRS).map((d) => d + '/index.html'));
+  const pageList = allPages.filter((p) => !p.startsWith('admin/') && !p.startsWith('landing/') && !p.includes('/landing/') && !specialRels.has(p));
 
   // Rewrite a page for a target language. `code` is the language code.
   function localize(html, pagePath, code) {
@@ -689,6 +725,12 @@ function buildLanguages(ctx) {
     const st = { hits: 0, missing: 0 };
 
     let out = isSource ? html : i18n.translateHtml(html, dict, st);
+
+    // English-only blocks (implant line links on the quality page) are removed
+    // from every translated clone: those pages are English-only.
+    if (!isSource) {
+      out = out.replace(/<!--IMPLANT-EN-ONLY-->[\s\S]*?<!--\/IMPLANT-EN-ONLY-->\s*/g, '');
+    }
 
     // <html lang="en"> -> <html lang="ru" dir="ltr">
     // html lang uses the BCP-47 language tag (e.g. /jp/ -> lang="ja"), not the

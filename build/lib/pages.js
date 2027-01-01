@@ -379,6 +379,21 @@ function productsIndex(ctx) {
     '      </div>\n' +
     '    </div>\n' +
     '  </section>\n\n' +
+    '  <!--IMPLANT-EN-ONLY-->' +
+    '<section class="section">\n' +
+    '    <div class="container">\n' +
+    '      <div class="section-head">\n' +
+    '        <span class="eyebrow">Implant restorative consumables</span>\n' +
+    '        <h2>Implant restorative consumables</h2>\n' +
+    '        <p>Alongside our oral care range we supply implant restorative consumables for dental clinics and distributors: prosthetic accessories, restorative consumables, guided surgery supplies and digital workflow items — B2B only, under your specification.</p>\n' +
+    '      </div>\n' +
+    '      <div class="btn-row">\n' +
+    '        <a class="btn btn--outline" href="/products/implant-restorative-consumables/">Implant restorative consumables</a>\n' +
+    '        <a class="btn btn--ghost" href="/landing/implantology-consulting/">Implantology consumables — programme overview</a>\n' +
+    '      </div>\n' +
+    '    </div>\n' +
+    '  </section>\n' +
+    '  <!--/IMPLANT-EN-ONLY-->\n\n' +
     '  ' + L.ctaBand({
       title: 'Need a sample before you commit?',
       description: 'Tell us which category and market you are targeting. We will confirm what we can sample and how quickly.',
@@ -616,6 +631,21 @@ function quality(ctx) {
     '      <div class="prose prose--wide">' + page.html + '</div>\n' +
     '    </div>\n' +
     '  </section>\n\n' +
+    '  <!--IMPLANT-EN-ONLY-->' +
+    '<section class="section section--alt">\n' +
+    '    <div class="container">\n' +
+    '      <div class="section-head">\n' +
+    '        <span class="eyebrow">Also from YADA</span>\n' +
+    '        <h2>Implant restorative consumables</h2>\n' +
+    '        <p>The same specification-led process applies to our implant restorative consumables line: prosthetic accessories, restorative consumables, guided surgery supplies and digital workflow items for clinics and distributors. Scope and documentation are confirmed per market.</p>\n' +
+    '      </div>\n' +
+    '      <div class="btn-row">\n' +
+    '        <a class="btn btn--outline" href="/products/implant-restorative-consumables/">Implant restorative consumables</a>\n' +
+    '        <a class="btn btn--ghost" href="/landing/implantology-consulting/">Implantology consumables — programme overview</a>\n' +
+    '      </div>\n' +
+    '    </div>\n' +
+    '  </section>\n' +
+    '  <!--/IMPLANT-EN-ONLY-->\n' +
     '  ' + L.ctaBand({
       title: 'Need something specific for your market?',
       description: 'Tell us which market you are selling into and what documentation you need. We will confirm clearly what we can support.',

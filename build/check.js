@@ -253,7 +253,8 @@ if (!fs.existsSync(sitemapPath)) {
 
   expected.forEach((rel) => {
     const url = rel === 'index.html' ? '' : rel;
-    const match = locs.some((loc) => loc.endsWith('/' + url) || loc.endsWith('/' + url.replace(/\.html$/, '')));
+    const noExt = url.replace(/\.html$/, '').replace(/\/index$/, '');
+    const match = locs.some((loc) => loc.endsWith('/' + url) || loc.endsWith('/' + noExt) || loc.endsWith('/' + noExt + '/'));
     if (!match) fail('sitemap.xml: missing entry for ' + rel);
   });
 
