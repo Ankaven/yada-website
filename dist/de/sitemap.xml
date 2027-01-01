@@ -196,6 +196,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.jyyada.com/de/products/purple-whitening-strips</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.jyyada.com/de/products/teeth-whitening-gel-kit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -206,7 +211,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.jyyada.com/de/products/whitening-kits</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/de/products/whitening-mouthwash</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.jyyada.com/de/products/whitening-strips</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jyyada.com/de/products/whitening-toothpaste</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -7,7 +7,7 @@ order: "6"
 tag: Whitening strips
 category: Whitening
 image: product-whitening.jpg
-image_alt: Black pap+ teeth whitening strips pouches with whitening strips
+image_alt: White teeth whitening strips pouches with blue branding and a strip sample
 summary: Peroxide and peroxide-free formulations with a close-fitting strip. Pouch, box and kit formats for retail and clinic channels.
 seo_title: "Teeth Whitening Strips OEM & Private Label | YADA"
 seo_description: "OEM teeth whitening strips from Shenzhen: peroxide and peroxide-free formulations, close-fitting strips, pouch, box and retail kit. CE/RoHS on request."

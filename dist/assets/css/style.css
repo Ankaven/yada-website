@@ -345,6 +345,7 @@ p:last-child { margin-bottom: 0; }
 .product-category:first-of-type { border-top: 0; }
 .category-head { padding-top: clamp(36px, 5vw, 64px); }
 .category-head h2 { margin: 0; }
+.category-intro { max-width: 70ch; margin: 14px 0 0; color: var(--ink-500); font-size: 1.02rem; }
 
 .product-block { padding: clamp(44px, 6vw, 80px) 0; border-bottom: 1px solid var(--line); }
 .product-block:last-of-type { border-bottom: 0; }

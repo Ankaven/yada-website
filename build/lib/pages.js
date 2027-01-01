@@ -318,11 +318,15 @@ function productsIndex(ctx) {
     })
     .join('\n');
 
+    const CATEGORY_INTRO = {
+      Whitening: 'Teeth whitening under your brand: whitening strips, purple colour-correcting strips, whitening toothpaste, whitening mouthwash and whitening kits — peroxide or peroxide-free, private label and OEM/ODM.'
+    };
     return (
       '  <div class="product-category" id="' + esc(c.id) + '">\n' +
       '    <div class="container category-head">\n' +
       '      <span class="eyebrow">Category</span>\n' +
       '      <h2>' + esc(c.name) + '</h2>\n' +
+      (CATEGORY_INTRO[c.name] ? '      <p class="category-intro">' + esc(CATEGORY_INTRO[c.name]) + '</p>\n' : '') +
       '    </div>\n' +
       items +
       '  </div>\n'
@@ -432,7 +436,13 @@ function productDetail(ctx, product) {
     .join('\n              ');
 
   const related = d.related_post ? ctx.posts.find((p) => p.data.slug === d.related_post) : null;
-  const siblings = ctx.products.filter((p) => p.data.slug !== d.slug).slice(0, 3);
+  // Same-category siblings: shows the rest of this product's family so the
+  // whitening range (strips, purple strips, mouthwash, toothpaste, kits, gel
+  // kit) links to each other instead of only to the first products in the list.
+  const sameCategory = ctx.products.filter((p) => p.data.slug !== d.slug && p.data.category === d.category).slice(0, 4);
+  const siblings = ctx.products
+    .filter((p) => p.data.slug !== d.slug && p.data.category !== d.category)
+    .slice(0, 3);
 
   // Country/language landing pages for this product (content/landing/*.md).
   let landingLinks = '';
@@ -566,6 +576,19 @@ function productDetail(ctx, product) {
         '      <div class="grid grid--2">\n' +
         landingLinks +
         '\n      </div>\n' +
+        '    </div>\n' +
+        '  </section>\n\n'
+      : '') +
+    (sameCategory.length
+      ? '  <section class="section section--alt">\n' +
+        '    <div class="container">\n' +
+        '      <div class="section-head">\n' +
+        '        <span class="eyebrow">Same category</span>\n' +
+        '        <h2>' + esc(d.category) + ' — more from this range</h2>\n' +
+        '      </div>\n' +
+        '      <div class="grid grid--3">\n' +
+        '        ' + sameCategory.map((p) => L.productCard(p, '../')).join('\n\n        ') + '\n' +
+        '      </div>\n' +
         '    </div>\n' +
         '  </section>\n\n'
       : '') +
@@ -903,6 +926,45 @@ function relatedGuides(post) {
   } catch (e) { return ''; }
 }
 
+/** Related products for an article — matches the article's topic to product
+ *  categories so whitening/pick/floss articles link straight to the SKUs that
+ *  answer the buyer's question (incl. the new whitening range). */
+function relatedProducts(post, ctx) {
+  try {
+    const d = post.data;
+    const hay = ((d.title || '') + ' ' + (d.seo_description || '') + ' ' + (d.category || '')).toLowerCase();
+    const categoryMap = [
+      [/whiten|bleach|pap|peroxide|strip\b/, 'Whitening'],
+      [/floss pick|pick\b|picks\b/, 'Floss picks'],
+      [/interdental/, 'Interdental care'],
+      [/dental floss|floss material|pfas|string floss/, 'Floss'],
+      [/toothbrush/, 'Brush & rinse'],
+      [/mouthwash|rinse/, 'Whitening'],
+      [/clinic|consumable/, 'Clinic supplies'],
+      [/denture/, 'Denture care'],
+    ];
+    const cats = [];
+    categoryMap.forEach(([re, cat]) => { if (re.test(hay) && cats.indexOf(cat) === -1) cats.push(cat); });
+    if (!cats.length) return '';
+    let prods = ctx.products.filter((p) => cats.indexOf(p.data.category) !== -1);
+    if (!prods.length) return '';
+    prods = prods.slice(0, 6);
+    return (
+      '\n  <section class="section">\n' +
+      '    <div class="container">\n' +
+      '      <div class="section-head">\n' +
+      '        <span class="eyebrow">Related products</span>\n' +
+      '        <h2>Products mentioned in this guide</h2>\n' +
+      '      </div>\n' +
+      '      <div class="grid grid--3">\n' +
+      prods.map((p) => L.productCard(p, '../')).join('\n\n        ') + '\n' +
+      '      </div>\n' +
+      '    </div>\n' +
+      '  </section>\n'
+    );
+  } catch (e) { return ''; }
+}
+
 function blogIndex(ctx) {
   const site = ctx.site;
   const cards = ctx.posts.map((p) => L.postCard(p, '')).join('\n\n        ');
@@ -1033,7 +1095,8 @@ function blogPost(ctx, post, index) {
     '      ' + nextLink + '\n' +
     '    </nav>\n' +
     '  </article>\n' +
-    relatedGuides(post);
+    relatedGuides(post) +
+    relatedProducts(post, ctx);
 
   return (
     L.head({
