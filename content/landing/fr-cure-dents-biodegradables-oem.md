@@ -40,6 +40,24 @@ Une gamme éco a besoin d'un cure-dent qui tienne la promesse du pack. Manche en
 
 **À côté du cure-dent standard.** La plupart des acheteurs lancent la référence bio à côté du standard comme ligne éco premium, puis la développent une fois qu'elle tourne.
 
+## Ce qui rend vraiment le cure-dent biodégradable
+
+**Poignée.** Moulée en mélange amidon de maïs (base PLA) plutôt qu'en plastique pétrolier. C'est la majeure partie du produit : ce seul choix porte l'essentiel de l'allégation.
+
+**Fil.** Filament vegan à la menthe ; ciré ou non, compatible avec la poignée en amidon.
+
+**Emballage.** Sachet ou boîte en papier kraft recyclé, 50 pièces par pack. Le papier recyclé complète l'histoire : une poignée biodégradable dans un sac plastique ne soutiendrait pas le message.
+
+**Formulation de l'allégation.** Les allégations de compostabilité et de biodégradation sont encadrées par marché. Indiquez la destination avant impression pour que les mots correspondent à ce que ce marché accepte.
+
+## Pourquoi cette gamme se vend en retail et pharmacie
+
+**Placement.** Elle cohabite avec les cure-dents standards comme la marche éco, pas comme le remplacement : même rayon, prix supérieur, une raison de choisir. 50 pièces par sachet ou boîte est le format d'essai courant.
+
+**Logos et couleurs.** Impression marque privée sur sachet ou boîte, ou logo moulé sur la poignée. Le message de tri et les textes multilingues se fixent avec le design.
+
+**À contrôler sur l'échantillon.** Flexibilité et aspect de la poignée amidon, le nœud du fil, l'impression sur kraft et le texte d'allégation au verso.
+
 > Conditions : EXW, FOB, CIF et porte-à-porte. Documentation (CE/RoHS) sur demande. Échantillons avant lancement.
 
 À lire aussi : [Hygiène buccale éco 2027 : PLA, bambou et recharge](https://www.jyyada.com/fr/blog/eco-oral-care-2027-pla-bamboo-refill) et [Cure-dents à fil vs fil dentaire](https://www.jyyada.com/fr/blog/floss-picks-vs-string-floss).

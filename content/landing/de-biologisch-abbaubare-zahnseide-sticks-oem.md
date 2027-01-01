@@ -40,6 +40,24 @@ Eco-Sortimente brauchen einen Stick, der zum Versprechen auf der Packung passt. 
 
 **Neben dem Standard-Stick führen.** Die meisten Kunden starten den Bio-SKU neben dem Standard als Premium-Eco-Linie und bauen ihn aus, sobald er läuft.
 
+## Was das Stäbchen wirklich biologisch abbaubar macht
+
+**Griff.** Gespritzt aus einem Maisstärke-Blend (PLA-basiert) statt aus Erdölplastik. Der Griff ist der Hauptanteil des Produkts — diese eine Wahl trägt den Großteil der Aussage.
+
+**Faden.** Veganer Faden mit Minz-Aroma; gewachst oder ungewachst, beides mit dem Stärkegriff kompatibel.
+
+**Verpackung.** Beutel oder Box aus recyceltem Kraftpapier, 50 Stück pro Packung. Recyceltes Papier rundet die Geschichte ab — ein abbaubarer Griff in einer Plastiktüte trägt die Aussage nicht.
+
+**Wortlaut der Aussage.** Kompostier- und Abbauaussagen sind je Markt geregelt. Nennen Sie das Zielland vor dem Druck, damit die Worte auf der Packung dem entsprechen, was der Markt akzeptiert.
+
+## Warum die Serie im Handel und in der Apotheke funktioniert
+
+**Regalplatz.** Funktioniert neben den Standard-Sticks als Öko-Stufe, nicht als Ersatz: gleiches Regal, höherer Preis, ein klarer Grund zur Wahl. 50 Stück pro Beutel oder Box ist die übliche Testportion.
+
+**Logo und Farben.** Private-Label-Druck auf Beutel oder Box oder gespritztes Logo am Griff. Hinweise zur Entsorgung und mehrsprachige Texte werden mit dem Design festgelegt.
+
+**Was am Muster zu prüfen ist.** Flexibilität und Oberfläche des Stärke-Griffs, Fadenknoten, Druck auf Kraftpapier und der Aussagetext auf der Rückseite.
+
 > Lieferung: EXW, FOB, CIF und door-to-door. Dokumentation (CE/RoHS) auf Anfrage. Muster vor Serienauftrag möglich.
 
 Weiterlesen: [Eco-Mundpflege 2027: PLA, Bambus und Nachfüllen](https://www.jyyada.com/de/blog/eco-oral-care-2027-pla-bamboo-refill) und [Zahnseidesticks vs. Zahnseide](https://www.jyyada.com/de/blog/floss-picks-vs-string-floss).

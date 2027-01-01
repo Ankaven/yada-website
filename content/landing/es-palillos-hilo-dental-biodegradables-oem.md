@@ -40,6 +40,24 @@ Una gama eco necesita un palillo que sostenga la promesa del pack. Mango de almi
 
 **Junto al palillo estándar.** La mayoría de compradores lanzan la referencia bio junto al estándar como línea eco premium y la amplían cuando funciona.
 
+## Qué hace que el palillo sea realmente biodegradable
+
+**Mango.** Moldeado en mezcla de almidón de maíz (base PLA) en lugar de plástico petrolero. El mango es la mayor parte del producto: esta sola elección sostiene la mayor parte de la declaración.
+
+**Hilo.** Filamento vegano con menta; encerado o sin encerar, ambos compatibles con el mango de almidón.
+
+**Embalaje.** Bolsa o caja de papel kraft reciclado, 50 piezas por pack. El papel reciclado completa la historia: un mango biodegradable dentro de una bolsa de plástico no sostendría el mensaje.
+
+**Redacción de la declaración.** Las declaraciones de compostabilidad y biodegradación se regulan por mercado. Indíquenos el destino antes de imprimir para que las palabras correspondan a lo que ese mercado acepta.
+
+## Por qué esta gama vende en retail y farmacia
+
+**Ubicación.** Convive con los palillos estándar como el escalón eco, no como sustituto: mismo estante, mayor precio, una razón para elegir. 50 piezas por bolsa o caja es el formato de prueba habitual.
+
+**Logos y colores.** Impresión de marca privada en bolsa o caja, o logo moldeado en el mango. Las notas de reciclaje y los textos multilingües se definen con el diseño.
+
+**Qué revisar en la muestra.** Flexibilidad y acabado del mango de almidón, el nudo del hilo, la impresión sobre kraft y la redacción de la declaración en el dorso.
+
 > Condiciones: EXW, FOB, CIF y puerta a puerta. Documentación (CE/RoHS) a solicitud. Muestras antes de la producción.
 
 Leer a continuación: [Higiene bucal eco 2027: PLA, bambú y recambio](https://www.jyyada.com/es/blog/eco-oral-care-2027-pla-bamboo-refill) y [Palillos de hilo vs seda dental](https://www.jyyada.com/es/blog/floss-picks-vs-string-floss).

@@ -60,6 +60,32 @@ function home(ctx) {
 
   const postCards = ctx.posts.slice(0, 3).map((p) => L.postCard(p, '')).join('\n\n        ');
 
+  // English landing guides, one card per product — keeps each guide within
+  // three clicks of the home page.
+  let guideCards = '';
+  try {
+    const guides = require('./landing').readLanding().filter((lp) => (lp.data.lang || 'en') === 'en');
+    if (guides.length) {
+      guideCards = '  <!-- Buying guides -->\n' +
+        '  <section class="section section--alt" id="buying-guides">\n' +
+        '    <div class="container">\n' +
+        '      <div class="section-head">\n' +
+        '        <span class="eyebrow">Buying guides</span>\n' +
+        '        <h2>Private label guides by market</h2>\n' +
+        '        <p>Nine languages, one page per product: material, packaging and compliance notes for the market you are buying for.</p>\n' +
+        '      </div>\n' +
+        '      <div class="grid grid--3">\n' +
+        guides.map((lp) => '        <a class="card card--link" href="/landing/' + esc(lp.data.slug) + '.html" style="display:block;padding:22px 24px;text-decoration:none">\n' +
+          '          <span class="card__tag">' + esc((lp.data.product_slug || 'guide').replace(/-/g, ' ')) + '</span>\n' +
+          '          <h3 style="margin:8px 0 6px;font-size:1.12rem">' + esc(lp.data.h1 || lp.data.title) + '</h3>\n' +
+          '          <p style="margin:0;color:var(--ink-500);font-size:.95rem">' + esc(lp.data.description || '') + '</p>\n' +
+          '        </a>').join('\n') + '\n' +
+        '      </div>\n' +
+        '    </div>\n' +
+        '  </section>\n\n';
+    }
+  } catch (e) { guideCards = ''; }
+
   const body =
     '  <!-- Hero -->\n' +
     '  <section class="hero">\n' +
@@ -170,6 +196,7 @@ function home(ctx) {
     '      </div>\n' +
     '    </div>\n' +
     '  </section>\n\n' +
+    guideCards +
     '  <!-- Blog -->\n' +
     '  <section class="section" id="insights">\n' +
     '    <div class="container">\n' +
@@ -228,6 +255,17 @@ function productsIndex(ctx) {
     .map((c) => '<a class="chip" href="#' + esc(c.id) + '">' + esc(c.name) + '</a>')
     .join('\n        ');
 
+  // Landing guide of the same product (English variant): products → guides,
+  // putting the localized landing pages one hop closer to the home page.
+  const guideByProduct = {};
+  try {
+    require('./landing').readLanding().forEach((lp) => {
+      if ((lp.data.lang || 'en') !== 'en') return;
+      const ps = lp.data.product_slug || 'dental-floss';
+      if (!guideByProduct[ps]) guideByProduct[ps] = '/landing/' + lp.data.slug + '.html';
+    });
+  } catch (e) { /* landing module optional */ }
+
   let n = 0;
   const blocks = categories.map((c) => {
     const items = c.items
@@ -235,6 +273,7 @@ function productsIndex(ctx) {
       n += 1;
       const d = p.data;
       const num = String(n).padStart(2, '0');
+      const guideHref = guideByProduct[d.slug] || '';
       const rows = (d.specs || [])
         .map((s) => '<tr><th>' + esc(s.label) + '</th><td>' + esc(s.value) + '</td></tr>')
         .join('\n            ');
@@ -259,6 +298,7 @@ function productsIndex(ctx) {
         '        <div class="btn-row" style="margin-top:26px">\n' +
         '          <a class="btn btn--primary btn--sm" href="contact.html#enquiry">Enquire about ' + esc(d.title.toLowerCase()) + '</a>\n' +
         '          <a class="btn btn--outline btn--sm" href="products/' + esc(d.slug) + '.html">Full details</a>\n' +
+        (guideHref ? '          <a class="btn btn--ghost btn--sm" href="' + esc(guideHref) + '">Private label guide</a>\n' : '') +
         '        </div>\n' +
         '      </div>\n' +
         '    </div>\n' +
@@ -779,6 +819,49 @@ function about(ctx) {
 }
 
 /* ---------- Blog index ---------- */
+
+/** Landing guides ("by market") related to an article — connects the blog
+ *  cluster with the localized landing pages in both directions. */
+function relatedGuides(post) {
+  try {
+    const d = post.data;
+    const hay = ((d.title || '') + ' ' + (d.seo_description || '') + ' ' + (d.category || '')).toLowerCase();
+    const keywordMap = [
+      ['dental-floss', /dental floss|floss material|pfas/],
+      ['floss-picks', /floss pick|picks/],
+      ['biodegradable-floss-picks', /biodegradable|eco|pla|bamboo/],
+      ['interdental-brushes', /interdental/],
+      ['whitening-strips', /whiten|bleach|pap|peroxide/],
+      ['toothbrushes', /toothbrush/],
+      ['mouthwash', /mouthwash|rinse/],
+      ['clinic-consumables', /clinic|consumable/],
+    ];
+    const matched = keywordMap.filter(([, re]) => re.test(hay)).map(([slug]) => slug);
+    if (!matched.length) return '';
+    const guides = require('./landing').readLanding().filter(
+      (lp) => (lp.data.lang || 'en') === 'en' && matched.includes(lp.data.product_slug)
+    );
+    if (!guides.length) return '';
+    return (
+      '\n  <section class="section section--alt">\n' +
+      '    <div class="container">\n' +
+      '      <div class="section-head">\n' +
+      '        <span class="eyebrow">Buying guides</span>\n' +
+      '        <h2>Private label guides by market</h2>\n' +
+      '      </div>\n' +
+      '      <div class="grid grid--3">\n' +
+      guides.map((lp) => '        <a class="card card--link" href="/landing/' + esc(lp.data.slug) + '.html" style="display:block;padding:22px 24px;text-decoration:none">\n' +
+        '          <span class="card__tag">' + esc((lp.data.product_slug || 'guide').replace(/-/g, ' ')) + '</span>\n' +
+        '          <h3 style="margin:8px 0 6px;font-size:1.12rem">' + esc(lp.data.h1 || lp.data.title) + '</h3>\n' +
+        '          <p style="margin:0;color:var(--ink-500);font-size:.95rem">' + esc(lp.data.description || '') + '</p>\n' +
+        '        </a>').join('\n') + '\n' +
+      '      </div>\n' +
+      '    </div>\n' +
+      '  </section>\n'
+    );
+  } catch (e) { return ''; }
+}
+
 function blogIndex(ctx) {
   const site = ctx.site;
   const cards = ctx.posts.map((p) => L.postCard(p, '')).join('\n\n        ');
@@ -908,7 +991,8 @@ function blogPost(ctx, post, index) {
     '      <a href="../blog.html">&larr; Back to all articles</a>\n' +
     '      ' + nextLink + '\n' +
     '    </nav>\n' +
-    '  </article>\n';
+    '  </article>\n' +
+    relatedGuides(post);
 
   return (
     L.head({

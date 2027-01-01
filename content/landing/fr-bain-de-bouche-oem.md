@@ -40,6 +40,24 @@ Le bain de bouche fait monter le panier et complète une gamme d'hygiène bucco-
 
 **Le liquide est un produit de bundle.** Il s'associe au fil et aux brosses ; les packs de trois écoulent les stocks lents sans remise.
 
+## Formule et flacon : les choix qui comptent
+
+**Sans alcool par défaut.** Plus facile à positionner pour la famille et les enfants sur la plupart des marchés. Les formules alcoolisées gardent leur place là où une position « forte » se vend.
+
+**Fluor et actifs.** Formules au fluor, aux plantes ou cosmétiques. Toute allégation fluor ou plaque est propre au marché — la liste des ingrédients et le texte d'allégation se fixent ensemble, avant le visuel.
+
+**Contenances.** De 100 ml voyage à 1000 ml famille et cabinet. Le format du flacon décide du nombre par carton et de la mise en avant : petit en coffret voyage, grand pour famille et cabinet.
+
+**Bouchage.** Capuchon rabattable, bouchon vissé ou bouchon doseur — le doseur est le favori pharmacie et cabinet.
+
+## Arôme, couleur et étiquette
+
+**Arôme et couleur.** Menthe, menthe verte, doux ou sur mesure — la couleur du liquide suit l'arôme.
+
+**Étiquette ou impression directe.** Étiquette imprimée avec panneaux spécifiques marché ou impression directe sur le flacon. Ingrédients, avertissements et allégations fluor se fixent par destination avant le premier tirage.
+
+**Logique de bundle.** Le bain de bouche s'associe naturellement aux fils et brosses ; un trio fait tourner le stock lent sans remise. Le bundle se planifie avec le flacon, pas après.
+
 > Conditions : EXW, FOB, CIF et porte-à-porte. Documentation (CE/RoHS) sur demande. Échantillons avant lancement.
 
 À lire aussi : [Ce qui fixe le MOQ et le délai OEM](https://www.jyyada.com/fr/blog/oem-moq-lead-time-what-drives-it) et [Process OEM, MOQ et délais](https://www.jyyada.com/fr/blog/oem-process-moq-lead-time).

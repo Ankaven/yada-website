@@ -40,6 +40,30 @@ Für Eigenmarken im DACH-Raum zählt nicht der billigste Meter, sondern ein Sort
 
 **Sprachen.** Sprechen Sie Deutsch? Schreiben Sie uns — Anfragen auf Deutsch, Englisch oder Chinesisch werden im selben Team bearbeitet.
 
+## Die Fadenwahl: Nylon, PTFE, UHMWPE oder Expanding
+
+**Nylon (Multifilament).** Standard für Supermarkt-Eigenmarken und Value-Retail: gewachstes Minz-Nylon ist kostengünstig und verzeiht Produktionstoleranzen. Als Multifilament kann es an scharfen Füllungen ausfransen oder reißen.
+
+**PTFE (Monofilament).** Ein glatter Einzelfaden, der zwischen engen Kontaktpunkten gleitet, ohne zu reißen. Eine Preislage über Nylon und ein Komfortvorteil — die übliche Premium-Apothekenwahl.
+
+**UHMWPE.** Belastbarer als Nylon bei ähnlicher Stärke, mit glatter Oberfläche — der Schritt zwischen Nylon und PTFE.
+
+**Expanding-Floss.** Ein Flach- oder Gewebeband, das sich am Kontaktpunkt weitet und die Zahnoberfläche mitreinigt. Die Form, die Zahnarzt- und Klinikkanäle am häufigsten anfragen, weil sie zur Empfehlung passt, einmal täglich am Zahnfleischrand zu reinigen.
+
+## Diese Spezifikationspunkte sollten Sie vor dem Muster schließen
+
+**Faden und Finish.** Multifilament oder Monofilament; gewachst, leicht gewachst oder ungewachst; beschichtet (Whitening, Fluorid, Kräuter) oder glatt. Die Beschichtung erscheint auf der Zutatenliste — klären Sie sie vor dem Artwork.
+
+**Länge und Spender.** 25 m bis 100 m sind gängige Handelslängen. Spule mit Cutter, Spenderbox, Reiseetui und Bulk-Rolle sind als Packform möglich; jede Form bestimmt Stückzahl pro Karton und Displayeinheit.
+
+**Verpackung.** Blister, Faltschachtel, Beutel oder Displaybox. Bedruckte Schachteln und Blister haben höhere Werkzeug- und Mindestmengen als ein neutraler Beutel — für die erste Testcharge ist der neutrale Beutel möglich, bevor das Druckformat bestellt wird.
+
+**Aroma und Aussage.** Minze, Spearmint, Frucht oder unaromatisiert. Jede Gesundheitsaussage (Fluorid, Aufhellung) ist marktspezifisch und muss vor dem Druck geklärt sein.
+
+## Was eine Musterrunde üblicherweise abdeckt
+
+**Erst Muster, dann Artwork.** Muster entstehen aus dem gewählten Faden und der Packform, bevor die erste bedruckte Charge läuft — Griffigkeit, Cutter und Kartonpassung werden geprüft, bevor Geld in Druckplatten fließt. Die meisten Kunden testen zwei bis drei SKUs (gewachstes Nylon, PTFE und ein Expanding), um die Tiefe der Serie vorzubereiten.
+
 > Lieferung: EXW, FOB, CIF und door-to-door. Dokumentation (CE/RoHS) auf Anfrage. Muster vor Serienauftrag möglich.
 
 Weiterlesen: [So wählen Sie einen Private-Label-Zahnseide-Lieferanten](https://www.jyyada.com/de/blog/private-label-dental-floss-partner) und [PFAS-freie Zahnseide für EU-Käufer](https://www.jyyada.com/de/blog/pfas-free-dental-floss-europe-compliance).

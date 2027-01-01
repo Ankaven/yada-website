@@ -40,6 +40,24 @@ Los cepillos interdentales son el segmento de mayor crecimiento en Europa y Asia
 
 **La talla vende.** Un código de color claro y una tabla de tallas en el envase reducen las devoluciones.
 
+## Las tallas: la gama es el producto
+
+**Tallas con código de color.** Los cepillos interdentales solo funcionan si la talla coincide con el espacio. Una gama completa de fina a extra-ancha, con código de color y tabla de tallas impresa en el pack, permite elegir en la estantería sin dentista.
+
+**Recto, en ángulo, cuello flexible.** Recto para espacios anteriores; en ángulo y flexible para molares y detrás de puentes. La construcción del cuello separa un cepillo usable de uno incómodo.
+
+**Cerdas y alambre.** Cerdas de nailon suave sobre alambre inoxidable o recubierto. El alambre recubierto es el argumento de mejora para pacientes sensibles a metales o con implantes.
+
+**Tapones higiénicos y multipacks.** Los tapones de viaje y los lotes de tallas mixtas resuelven el «¿qué talla cogí?» y favorecen la recompra.
+
+## Quién compra y qué debe decir el pack
+
+**Canales.** Las clínicas los entregan en el seguimiento periodontal; las farmacias los venden en autoservicio. Ambos necesitan la tabla de tallas en el pack y en el borde de estantería.
+
+**Marca privada.** Blíster, bolsa, caja o multipack mixto con el marcado en el pack o en la caja.
+
+**Control de muestra.** Consistencia de diámetro y color en el lote, cómo aguantan la forma las cerdas tras el uso y si la punta del alambre está protegida.
+
 > Condiciones: EXW, FOB, CIF y puerta a puerta. Documentación (CE/RoHS) a solicitud. Muestras antes de la producción.
 
 Leer a continuación: [Tendencias del mercado de cepillos interdentales 2026](https://www.jyyada.com/es/blog/interdental-brushes-market-trends-2026) y [Guía de materiales de seda dental](https://www.jyyada.com/es/blog/dental-floss-materials-guide).

@@ -40,6 +40,30 @@ Pour une marque de distribution, le mètre le moins cher n'est pas le critère :
 
 **Langues.** Vous écrivez en français ? Écrivez-nous — les demandes en français, anglais ou chinois sont traitées par la même équipe.
 
+## Choisir le filament : nylon, PTFE, UHMWPE ou expansible
+
+**Nylon (multifilament).** Le choix par défaut des marques distributeur et du hard-discount : le nylon mentholé ciré est économique et tolérant aux tolérances de production. En multifilament, il peut s'effilocher ou casser sur une restauration saillante.
+
+**PTFE (monofilament).** Un filament unique et lisse qui glisse entre des contacts serrés sans s'effilocher. Un cran de prix et de confort au-dessus — le choix habituel en pharmacie premium.
+
+**UHMWPE.** Plus résistant que le nylon à épaisseur comparable, avec une finition à faible frottement — l'étape intermédiaire.
+
+**Fil expansible.** Un ruban plat ou tissé qui s'élargit au contact pour nettoyer le côté de la dent. Le format le plus demandé en canal clinique et dentaire, car il correspond au conseil d'usage quotidien au bord de la gencive.
+
+## Les points à verrouiller avant l'échantillon
+
+**Filament et finition.** Multifilament ou monofilament ; ciré, légèrement ciré ou non ciré ; enrobé (blanchissant, fluor, plantes) ou nu. L'enrobage figure sur la liste des ingrédients : à valider avant le visuel.
+
+**Longueur et distributeur.** 25 m à 100 m sont les longueurs courantes. Bobine avec coupe-fil, boîte distributrice, étui de voyage et rouleau en vrac existent ; le format détermine le nombre par carton et l'unité de présentation.
+
+**Emballage.** Blister, boîte pliante, sachet ou présentoir. Les boîtes imprimées et blisters ont des minimums et des outillages plus élevés qu'un sachet neutre — pour un premier lot d'essai, le sachet neutre est possible avant la commande du format imprimé.
+
+**Arôme et allégation.** Menthe, menthe verte, fruit ou sans arôme. Toute allégation santé (fluor, blanchiment) est propre au marché et doit être validée avant l'impression.
+
+## Ce que couvre en général une phase d'échantillons
+
+**D'abord l'échantillon, ensuite le visuel.** Les échantillons sont réalisés avec le filament et le format choisis avant le premier tirage imprimé : prise en main, coupe-fil et ajustement de la boîte sont vérifiés avant d'engager les plaques d'impression. La plupart des acheteurs testent deux ou trois références (nylon ciré, PTFE et un expansible) avant de commander en profondeur.
+
 > Conditions : EXW, FOB, CIF et porte-à-porte. Documentation (CE/RoHS) sur demande. Échantillons avant lancement.
 
 À lire aussi : [Choisir un fournisseur de fil dentaire en marque privée](https://www.jyyada.com/fr/blog/private-label-dental-floss-partner) et [Fil dentaire sans PFAS pour acheteurs UE](https://www.jyyada.com/fr/blog/pfas-free-dental-floss-europe-compliance).

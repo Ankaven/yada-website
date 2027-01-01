@@ -40,6 +40,24 @@ Les brossettes interdentaires sont le segment qui croît le plus vite en Europe 
 
 **La taille fait vendre.** Un code couleur clair et un tableau des tailles sur l'emballage réduisent les retours.
 
+## Le calibrage : la gamme est le produit
+
+**Tailles à code couleur.** Les brossettes ne fonctionnent que si la taille correspond à l'espace. Une gamme complète du fin à l'extra-large, codée couleur et imprimée avec un tableau de tailles sur le pack, permet de choisir seul en rayon.
+
+**Droit, coudé, col flexible.** Droit pour les espaces antérieurs ; coudé et flexible pour les molaires et derrière les bridges. La construction du col fait la différence entre une brossette utilisable et une brossette pénible.
+
+**Poils et fil.** Poils nylon souples sur fil inox ou enrobé. Le fil enrobé est l'argument d'amélioration pour les patients sensibles aux métaux ou implantés.
+
+**Capuchons hygiéniques et multipacks.** Les capuchons de voyage et les lots mélangés de tailles résolvent le « quelle taille avais-je prise ? » et favorisent le rachat.
+
+## Qui achète, et ce que le pack doit dire
+
+**Canaux.** Les cabinets dentaires les remettent dans le suivi parodontal ; les pharmacies les vendent en libre-service. Les deux ont besoin du tableau des tailles sur le pack et en bord de rayon.
+
+**Marque privée.** Blister, sachet, boîte ou multipack multi-tailles avec le marquage sur pack ou carton.
+
+**Contrôle échantillon.** Régularité du diamètre et des couleurs sur le lot, tenue des poils en bouche et protection de l'extrémité du fil.
+
 > Conditions : EXW, FOB, CIF et porte-à-porte. Documentation (CE/RoHS) sur demande. Échantillons avant lancement.
 
 À lire aussi : [Tendances du marché des brossettes 2026](https://www.jyyada.com/fr/blog/interdental-brushes-market-trends-2026) et [Guide des matériaux de fil dentaire](https://www.jyyada.com/fr/blog/dental-floss-materials-guide).

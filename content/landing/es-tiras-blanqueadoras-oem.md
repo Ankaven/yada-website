@@ -40,6 +40,24 @@ Las tiras blanqueadoras son una categoría de alto margen y muy sensible a la no
 
 **La adhesión vende.** La queja más común es una tira que se desliza. Evalúe la adhesión en la fase de muestra, no en la estantería.
 
+## La formulación es la decisión de cumplimiento
+
+**Peróxido de hidrógeno (HP).** El activo clásico: mecanismo claro, datos clínicos y una concentración que decide en qué mercados puede venderse. Muchos mercados limitan el peróxido para uso doméstico y exigen una advertencia.
+
+**PAP (ácido ftalimidoperoxicaproico).** Activo sin peróxido, perfil de sensibilidad más suave y una vía de entrada a mercados que restringen el peróxido. Las declaraciones de eficacia deben mantenerse dentro de lo que el mercado permite.
+
+**Sin peróxido (no oxidante).** Vía cosmética para los mercados más estrictos. Contar una historia blanqueadora fuerte es más difícil; se vende por suavidad y tolerancia.
+
+**Primero el mercado, luego la fórmula.** Activo, concentración y declaraciones se fijan juntos, antes del arte. Una tira vendida en dos mercados suele necesitar dos etiquetas.
+
+## Dónde fallan las tiras en la estantería y cómo probarlo
+
+**Adhesión.** La tira que se resbala de los incisivos es la primera queja. La geometría — grosor, forma, cómo abraza el contacto — pesa más que el activo en el informe de prueba.
+
+**Sabor y tamaño.** Las tiras se llevan minutos: importan el sabor y el ajuste. Pruebe fórmulas con peróxido y sin peróxido si la gama apunta a varios mercados.
+
+**Estantería y kit.** Bolsa, caja o kit: el kit (tiras más guía de tonos) es habitual en dispensación clínica; la bolsa encaja en farmacia. El orden de las muestras en la caja se fija con el pack.
+
 > Condiciones: EXW, FOB, CIF y puerta a puerta. Documentación (CE/RoHS) a solicitud. Muestras antes de la producción.
 
 Leer a continuación: [Lista de verificación de cumplimiento de tiras blanqueadoras](https://www.jyyada.com/es/blog/teeth-whitening-strips-compliance) y [HP vs PAP: guía del comprador de tiras blanqueadoras](https://www.jyyada.com/es/blog/hp-vs-pap-whitening-strips-buyers-guide).

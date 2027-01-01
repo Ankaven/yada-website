@@ -40,6 +40,24 @@ El enjuague bucal eleva el ticket y completa una gama de higiene bucal. No se ga
 
 **El líquido es producto de pack.** Combina con seda y cepillos; los packs de tres mueven stock lento sin descuentos.
 
+## Formulación y envase: las decisiones que importan
+
+**Sin alcohol por defecto.** Más fácil de posicionar para familia y niños en la mayoría de los mercados. Las fórmulas con alcohol mantienen su sitio donde vende una posición «fuerte».
+
+**Flúor y activos.** Fórmulas con flúor, herbal o cosméticas. Toda declaración de flúor o placa es específica del mercado — la lista de ingredientes y el texto se fijan juntos, antes del arte.
+
+**Tamaños.** De 100 ml viaje a 1000 ml familia y clínica. El envase decide el número por caja y la comercialización: pequeño para sets de viaje, grande para familia y clínica.
+
+**Cierre.** Tapa abatible, tapón de rosca o vaso medidor — el medidor es el favorito en farmacia y clínica.
+
+## Aroma, color y etiqueta
+
+**Aroma y color.** Menta, hierbabuena, suave o a medida — el color del líquido sigue al aroma.
+
+**Etiqueta o impresión directa.** Etiqueta impresa con paneles específicos de mercado o impresión directa sobre el envase. Ingredientes, advertencias y declaraciones de flúor se fijan por destino antes del primer tiraje.
+
+**Lógica de bundle.** El enjuague combina con hilo y cepillos; un trío mueve stock lento sin descuento. El bundle se planifica con el envase, no después.
+
 > Condiciones: EXW, FOB, CIF y puerta a puerta. Documentación (CE/RoHS) a solicitud. Muestras antes de la producción.
 
 Leer a continuación: [Qué define el MOQ y el plazo OEM](https://www.jyyada.com/es/blog/oem-moq-lead-time-what-drives-it) y [Proceso OEM, MOQ y plazo](https://www.jyyada.com/es/blog/oem-process-moq-lead-time).

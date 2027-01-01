@@ -40,6 +40,28 @@ El cepillo de dientes es la entrada en volumen de una gama de higiene bucal. No 
 
 **Cerdas y mango deciden la retención.** El patrón de cerdas fija el tacto y la durabilidad; el mango decide si el cliente sigue.
 
+## La gama de cepillos que debería poder ofrecer
+
+**Adulto.** Cerdas suaves y medias, cabezales completo y compacto — el SKU de volumen de cualquier gama oral.
+
+**Sensible.** Cerdas extra suaves y cabezal pequeño para encías sensibles — por encima del cepillo estándar.
+
+**Ortodoncia.** Una muesca en el campo de cerdas para liberar los brackets — artículo de clínica tanto como de retail.
+
+**Niños.** Cabezales más pequeños, cerdas más suaves, color y dirección de personaje; sets y multipacks son el formato habitual.
+
+**Cabezales de recambio eléctricos.** Un SKU propio de mayor valor — compruebe la interfaz con el mango antes de cotizar.
+
+## Cerdas, mango y cómo especificarlos
+
+**Patrón de cerdas.** La disposición de los penachos define el tacto y la limpieza; un patrón multinivel o inclinado separa el cepillo económico del de gama media.
+
+**Mango.** Forma de agarre y apoyo del pulgar, material y color. Logo moldeado, impreso o en la tarjeta.
+
+**Tarjeta y caja.** Blíster, bolsa o caja; los textos — idiomas, declaraciones, reciclaje — se fijan por mercado de destino.
+
+**Control de muestra.** Fuerza de extracción de las cerdas, suavidad de las fibras y ajuste del cabezal en un SKU de recambio.
+
 > Condiciones: EXW, FOB, CIF y puerta a puerta. Documentación (CE/RoHS) a solicitud. Muestras antes de la producción.
 
 Leer a continuación: [Proceso OEM, MOQ y plazo](https://www.jyyada.com/es/blog/oem-process-moq-lead-time) y [Kits bucodentales para hoteles y viaje](https://www.jyyada.com/es/blog/hotel-travel-oral-care-kits-private-label).

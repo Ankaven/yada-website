@@ -40,6 +40,24 @@ Zahnseidenstäbchen (auch Floss Picks) senken die Einstiegshürde: kein Aufwicke
 
 **Material und Nachhaltigkeit.** Neben klassischen PP-Griffen sind Varianten aus Maisstärke oder Bambus möglich — nennen Sie uns die gewünschte Materialrichtung und wir sagen, was sich in Ihrer Stückzahl umsetzen lässt.
 
+## Die drei Stäbchen-Bauformen und wofür sie stehen
+
+**Single-Line.** Ein flacher Stick mit durchgezogenem Faden. Am günstigsten zu spritzen und am häufigsten in Value-Packs. Fadenqualität und Zinkenbreite entscheiden über die Bruchrate.
+
+**Dual-Line.** Zwei Fäden oder gekreuzter Faden an den Zinkenspitzen für besseren Kontakt am Zahnfleischrand — die übliche Wahl für Mittel- und Premiumklasse.
+
+**Gezahnte Spitze.** Das angespitzte Ende dient zusätzlich als Zahnstocher für Speisereste — ein Stick, zwei Aufgaben, beliebt in Multipacks für Tasche und Schreibtisch.
+
+**Griff und Hals.** Lebensmitteltaugliches PP mit Anti-Rutsch-Struktur; der Hals kann abgewinkelt sein, um die Backenzähne zu erreichen. Farbe und Logo lassen sich in den Griff spritzen, nicht nur auf die Packung drucken.
+
+## Packform und Kartonplanung
+
+**Stückzahlen und Kartons.** 30 bis 200 Stück pro Packung sind üblich. Polybeutel, Box, Blisterkarte, Reiseetui oder Bulk-Karton verändern die Stückzahl im Umkarton — der Kartonplan wird mit der Packung festgelegt, nicht danach.
+
+**Faden und Aroma.** Nylon- oder UHMWPE-Faden, gewachst oder ungewachst, mit Aromaoptionen. Faden am Muster bestätigen, damit Wachs und Aroma nach dem Druck nicht wechseln.
+
+**Kanten und Entgratung.** Der Stick wird nahe an den Zähnen gehalten — scharfe Kanten oder ein Grat an der Trennebene führen zu Reklamationen. Entgratung in die Vorversandkontrolle aufnehmen.
+
 > Lieferung: EXW, FOB, CIF und door-to-door. Dokumentation (CE/RoHS) auf Anfrage. Muster vor Serienauftrag möglich.
 
 Weiterlesen: [Floss picks vs. string floss — Sortimentsplanung](https://www.jyyada.com/de/blog/floss-picks-vs-string-floss) und [Nachhaltige Mundhygiene 2027](https://www.jyyada.com/de/blog/eco-oral-care-2027-pla-bamboo-refill).

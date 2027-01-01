@@ -40,6 +40,24 @@ Clinics and wholesalers buy consumables every month, so the supplier that disapp
 
 **Consistency is the product.** Agree the specification once, then re-order the same item at the same pack size — no re-training, no extra stock.
 
+## What a clinic actually re-orders
+
+**Disposable oral care kits.** Mirror, probe, tweezers and a bib packed together for one-patient-one-kit hygiene. The kit is what clinics want consistent — same contents, same order, every month.
+
+**Examination sets.** Single-use instrument sets for triage and check-ups.
+
+**Soft consumables.** Cotton rolls, gauze and patient bibs. Bulky, ordered in quantity, and the item that quietly drives the re-order cycle.
+
+**Packing for the clinic.** Bulk in polybags for stock, or pre-packed kits for chairside. The packing format decides whether the practice manager re-orders.
+
+## Why consistency beats price on monthly re-orders
+
+**Spec stability.** A clinic that re-orders every month cannot absorb a different pack, count or instrument each time. Constant batch-to-batch specifications are the real product.
+
+**Documentation.** CE/RoHS and material documentation per market; labels and paperwork follow the destination's rules for single-use supplies.
+
+**Sample check.** Kit contents against the list, seal and packing integrity, fibre quality of cotton and gauze, and weight count per bag.
+
 > Shipping terms: EXW, FOB, CIF and door-to-door. Documentation (CE/RoHS) available on request. Samples before a production run.
 
 Read next: [Dental clinic consumables sourcing guide](https://www.jyyada.com/blog/dental-clinic-consumables-sourcing-guide) and [OEM process, MOQ and lead time](https://www.jyyada.com/blog/oem-process-moq-lead-time).

@@ -40,6 +40,24 @@ Les cabinets et les grossistes achètent des consommables chaque mois : le fourn
 
 **La constance est le produit.** Une spécification fixée une fois, puis la même référence à la même taille de pack — pas de reformation, pas de stock en plus.
 
+## Ce qu'un cabinet recommande vraiment
+
+**Kits bucco-dentaires jetables.** Miroir, sonde, précelles et bavette réunis pour l'hygiène un patient-un kit. Le cabinet veut de la régularité : même contenu, même commande, chaque mois.
+
+**Sets d'examen.** Sets d'instruments jetables pour le dépistage et les contrôles.
+
+**Consommables souples.** Rouleaux de coton, compresses et bavettes. Volumineux, commandés en quantité, et l'article qui fait tourner le cycle de réassort.
+
+**Conditionnement cabinet.** Vrac en sachet pour le stock ou kits préconditionnés au fauteuil. Le format décide si l'assistante recommande.
+
+## Pourquoi la régularité bat le prix sur les commandes mensuelles
+
+**Stabilité de la spécification.** Un cabinet qui recommande chaque mois ne peut absorber un pack, un nombre ou un instrument différent à chaque fois. La constance entre lots est le vrai produit.
+
+**Documentation.** Documents CE/RoHS et matières par marché ; étiquettes et papiers suivent les règles de la destination pour les consommables à usage unique.
+
+**Contrôle échantillon.** Contenu du kit par rapport à la liste, intégrité de scellage et d'emballage, qualité des fibres de coton et de gaze, poids par sachet.
+
 > Conditions : EXW, FOB, CIF et porte-à-porte. Documentation (CE/RoHS) sur demande. Échantillons avant lancement.
 
 À lire aussi : [Guide de sourcing des consommables dentaires](https://www.jyyada.com/fr/blog/dental-clinic-consumables-sourcing-guide) et [Process OEM, MOQ et délais](https://www.jyyada.com/fr/blog/oem-process-moq-lead-time).

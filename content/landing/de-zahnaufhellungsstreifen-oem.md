@@ -40,6 +40,24 @@ Zahnaufhellungsstreifen sind eine margenstarke Kategorie mit echter Regulierungs
 
 **Haftung ist Verkaufsargument.** Die häufigste Reklamation ist ein Streifen, der abrutscht. Bewerten Sie die Haftung in der Musterphase — nicht erst am Regal.
 
+## Die Rezeptur ist die Compliance-Entscheidung
+
+**Wasserstoffperoxid (HP).** Der Klassiker: klarer Wirkmechanismus, klinische Datenlage, und eine Konzentration, die entscheidet, welche Märkte sie verkaufen dürfen. Viele Märkte begrenzen den Peroxidanteil für Verbraucher und verlangen einen Warnhinweis.
+
+**PAP (Phthalimidoperoxycapronsäure).** Peroxidfreier Wirkstoff, milderes Sensibilitätsprofil und ein Weg in Märkte, die Peroxid beschränken. Wirkaussagen müssen im Rahmen des Marktes bleiben.
+
+**Peroxidfrei (nicht oxidierend).** Kosmetischer Weg für die strengsten Märkte. Eine starke Aufhellungsgeschichte ist schwerer — verkauft wird über Milde und Verträglichkeit.
+
+**Erst Markt, dann Rezeptur.** Wirkstoff, Konzentration und Aussagen zusammen festlegen, vor dem Artwork. Ein Strip für zwei Märkte braucht oft zwei verschiedene Etiketten.
+
+## Wo Strips im Regal scheitern — und wie man es prüft
+
+**Haftung.** Ein Streifen, der von den Schneidezähnen rutscht, ist die häufigste Reklamation. Geometrie — Dicke, Form, das Umfassen des Kontaktpunkts — zählt im Test mehr als der Wirkstoff.
+
+**Geschmack und Größe.** Strips wirken einige Minuten, also zählen Geschmack und Passform. Prüfen Sie Peroxid- und peroxidfreie Rezepturen, wenn die Serie für mehrere Märkte gedacht ist.
+
+**Regal und Musterset.** Beutel, Box oder Retail-Kit: Das Kit (Streifen plus Farbmuster) wird häufig in der Praxis abgegeben, der Beutel passt ins Apothekenregal. Die Reihenfolge im Umkarton wird mit der Packung festgelegt.
+
 > Lieferung: EXW, FOB, CIF und door-to-door. Dokumentation auf Anfrage. Muster vor Serienauftrag möglich.
 
 Weiterlesen: [Compliance-Checkliste für Zahnaufhellungsstreifen](https://www.jyyada.com/de/blog/teeth-whitening-strips-compliance) und [HP vs. PAP — Leitfaden für Einkäufer](https://www.jyyada.com/de/blog/hp-vs-pap-whitening-strips-buyers-guide).

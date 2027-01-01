@@ -38,6 +38,10 @@ function navLabels(lang) {
  *  We reuse the English layout templates and swap the visible labels after. */
 /** Locale-specific chrome labels for landing pages (native copy). */
 const T = {
+  en: {
+    marketEyebrow: 'By market', marketTitle: 'The same product for every market',
+    marketIntro: 'The same product written for each market — pick the language you sell in.'
+  },
   de: {
     home: 'Startseite', products: 'Produkte', quality: 'Qualität', about: 'Über uns', blog: 'Blog', contact: 'Kontakt',
     cta: 'Angebot anfragen', toggle: 'Menü umschalten', primarynav: 'Hauptnavigation', skip: 'Zum Hauptinhalt springen',
@@ -45,7 +49,10 @@ const T = {
     founder: 'Gründergeschichte', privacy: 'Datenschutzerklärung', terms: 'Nutzungsbedingungen', map: 'Standort auf Google Maps ansehen',
     legal: 'Rechtliches', rights: 'Alle Rechte vorbehalten.', isBrandOf: 'ist eine Marke von',
     accept: 'Akzeptieren', essential: 'Nur essenziell', facebook: 'YADA Oral Care auf Facebook', linkedin: 'YADA Oral Care auf LinkedIn',
-    whatsapp: 'Chatten Sie mit uns auf WhatsApp', email: 'E-Mail an ', cookieNotice: 'Cookie-Hinweis'
+    whatsapp: 'Chatten Sie mit uns auf WhatsApp', email: 'E-Mail an ', cookieNotice: 'Cookie-Hinweis',
+    marketEyebrow: '시장별', marketTitle: '같은 제품, 각 시장에 맞춰', marketIntro: '같은 제품을 판매 지역 언어로 안내합니다. 판매하실 국가를 선택하세요.',
+    marketEyebrow: '市場別', marketTitle: '同じ製品を各市場向けに', marketIntro: '同じ製品を販売先の言語でご用意しています。販売する国を選んでください。',
+    marketEyebrow: 'Nach Markt', marketTitle: 'Dasselbe Produkt für jeden Markt', marketIntro: 'Dieselbe Produktseite in der Sprache Ihres Zielmarkts — wählen Sie das Land, in dem Sie verkaufen.',
   },
   jp: {
     home: 'ホーム', products: '製品', quality: '品質', about: '会社概要', blog: 'ブログ', contact: 'お問い合わせ',
@@ -72,7 +79,8 @@ const T = {
     founder: "L'histoire du fondateur", privacy: 'Politique de confidentialité', terms: "Conditions d'utilisation", map: 'Voir le site sur Google Maps',
     legal: 'Mentions légales', rights: 'Tous droits réservés.', isBrandOf: 'est une marque de',
     accept: 'Accepter', essential: 'Essentiels uniquement', facebook: 'YADA Oral Care sur Facebook', linkedin: 'YADA Oral Care sur LinkedIn',
-    whatsapp: 'Discuter avec nous sur WhatsApp', email: 'E-mail à ', cookieNotice: 'Avis relatif aux cookies'
+    whatsapp: 'Discuter avec nous sur WhatsApp', email: 'E-mail à ', cookieNotice: 'Avis relatif aux cookies',
+    marketEyebrow: 'Par marché', marketTitle: 'Le même produit pour chaque marché', marketIntro: 'Le même produit rédigé pour chaque marché — choisissez la langue dans laquelle vous vendez.',
   },
   es: {
     home: 'Inicio', products: 'Productos', quality: 'Calidad', about: 'Sobre nosotros', blog: 'Blog', contact: 'Contacto',
@@ -81,7 +89,8 @@ const T = {
     founder: 'Historia del fundador', privacy: 'Política de privacidad', terms: 'Términos de uso', map: 'Ver ubicación en Google Maps',
     legal: 'Aviso legal', rights: 'Todos los derechos reservados.', isBrandOf: 'es una marca de',
     accept: 'Aceptar', essential: 'Solo esenciales', facebook: 'YADA Oral Care en Facebook', linkedin: 'YADA Oral Care en LinkedIn',
-    whatsapp: 'Chatea con nosotros en WhatsApp', email: 'Correo a ', cookieNotice: 'Aviso de cookies'
+    whatsapp: 'Chatea con nosotros en WhatsApp', email: 'Correo a ', cookieNotice: 'Aviso de cookies',
+    marketEyebrow: 'Por mercado', marketTitle: 'El mismo producto para cada mercado', marketIntro: 'El mismo producto redactado para cada mercado: elija el idioma en el que vende.',
   },
   ru: {
     home: 'Главная', products: 'Продукция', quality: 'Качество', about: 'О компании', blog: 'Блог', contact: 'Контакты',
@@ -90,7 +99,8 @@ const T = {
     founder: 'История основателя', privacy: 'Политика конфиденциальности', terms: 'Условия использования', map: 'Посмотреть на Google Картах',
     legal: 'Правовая информация', rights: 'Все права защищены.', isBrandOf: 'является брендом',
     accept: 'Принять', essential: 'Только необходимые', facebook: 'YADA Oral Care в Facebook', linkedin: 'YADA Oral Care в LinkedIn',
-    whatsapp: 'Написать нам в WhatsApp', email: 'Письмо на ', cookieNotice: 'Уведомление о файлах cookie'
+    whatsapp: 'Написать нам в WhatsApp', email: 'Письмо на ', cookieNotice: 'Уведомление о файлах cookie',
+    marketEyebrow: 'По рынкам', marketTitle: 'Один продукт — для каждого рынка', marketIntro: 'Тот же продукт на языке вашего рынка — выберите страну, где вы продаёте.',
   },
   ar: {
     home: 'الرئيسية', products: 'المنتجات', quality: 'الجودة', about: 'من نحن', blog: 'المدونة', contact: 'اتصل بنا',
@@ -99,7 +109,8 @@ const T = {
     founder: 'قصة المؤسس', privacy: 'سياسة الخصوصية', terms: 'شروط الاستخدام', map: 'عرض الموقع على خرائط Google',
     legal: 'معلومات قانونية', rights: 'كل الحقوق محفوظة.', isBrandOf: 'علامة تجارية تابعة لـ',
     accept: 'موافق', essential: 'الأساسية فقط', facebook: 'YADA Oral Care على فيسبوك', linkedin: 'YADA Oral Care على لينكدإن',
-    whatsapp: 'تحدث معنا على واتساب', email: 'أرسل بريدًا إلى ', cookieNotice: 'إشعار ملفات تعريف الارتباط'
+    whatsapp: 'تحدث معنا على واتساب', email: 'أرسل بريدًا إلى ', cookieNotice: 'إشعار ملفات تعريف الارتباط',
+    marketEyebrow: 'حسب السوق', marketTitle: 'نفس المنتج لكل سوق', marketIntro: 'نفس المنتج مكتوبًا لكل سوق — اختر اللغة التي تبيع بها.',
   },
   th: {
     home: 'หน้าแรก', products: 'สินค้า', quality: 'คุณภาพ', about: 'เกี่ยวกับเรา', blog: 'บล็อก', contact: 'ติดต่อ',
@@ -108,7 +119,8 @@ const T = {
     founder: 'เรื่องราวของผู้ก่อตั้ง', privacy: 'นโยบายความเป็นส่วนตัว', terms: 'ข้อกำหนดการใช้งาน', map: 'ดูตำแหน่งบน Google Maps',
     legal: 'ข้อมูลทางกฎหมาย', rights: 'สงวนลิขสิทธิ์ทั้งหมด.', isBrandOf: 'เป็นแบรนด์ของ',
     accept: 'ยอมรับ', essential: 'จำเป็นเท่านั้น', facebook: 'YADA Oral Care บน Facebook', linkedin: 'YADA Oral Care บน LinkedIn',
-    whatsapp: 'แชทกับเราบน WhatsApp', email: 'อีเมลถึง ', cookieNotice: 'ประกาศคุกกี้'
+    whatsapp: 'แชทกับเราบน WhatsApp', email: 'อีเมลถึง ', cookieNotice: 'ประกาศคุกกี้',
+    marketEyebrow: 'ตามตลาด', marketTitle: 'สินค้าเดียวกัน สำหรับทุกตลาด', marketIntro: 'สินค้าเดียวกันเขียนแยกตามตลาด — เลือกภาษาที่คุณขาย',
   }
 };
 
@@ -349,6 +361,51 @@ function landingUrlPath(page) {
   return lang === 'en' ? 'landing/' + d.slug : lang + '/landing/' + d.slug;
 }
 
+
+/** Landing pages of the same product in every language, for the
+ *  "By market" block (internal links between the 9 variants of a product). */
+function marketLinks(allPages, page) {
+  const group = page.data.hreflang_group || page.data.slug;
+  const { languages } = i18n.loadLanguages();
+  const order = languages.map((l) => l.code);
+  return allPages
+    .filter((p) => (p.data.hreflang_group || p.data.slug) === group)
+    .sort((a, b) => order.indexOf(a.data.lang || 'en') - order.indexOf(b.data.lang || 'en'))
+    .map((p) => {
+      const lng = p.data.lang || 'en';
+      const up = landingUrlPath(p);
+      // Root-relative: works from /landing/x, /de/landing/x and cloned pages.
+      const href = '/' + up + '.html';
+      const self = p === page ? ' aria-current="page"' : '';
+      return '<a class="card card--link" href="' + href + '"' + self + ' style="display:block;padding:18px 20px;text-decoration:none">' +
+        '<span class="card__tag">' + esc(lng.toUpperCase()) + '</span>' +
+        '<h3 style="margin:6px 0 4px;font-size:1rem">' + esc(p.data.h1 || p.data.title) + '</h3>' +
+        '</a>';
+    })
+    .join('\n        ');
+}
+
+/** "By market" section: the same product in the other markets/languages. */
+function marketSection(ctx, page, allPages) {
+  const d = page.data;
+  const lang = d.lang || 'en';
+  const t = T[lang] || T.en;
+  const links = marketLinks(allPages, page);
+  if (!links) return '';
+  return (
+    '\n  <section class="section section--warm">\n' +
+    '    <div class="container">\n' +
+    '      <div class="section-head">\n' +
+    '        <span class="eyebrow">' + esc(t.marketEyebrow) + '</span>\n' +
+    '        <h2>' + esc(t.marketTitle) + '</h2>\n' +
+    '        <p>' + esc(t.marketIntro) + '</p>\n' +
+    '      </div>\n' +
+    '      <div class="grid grid--3">\n        ' + links + '\n      </div>\n' +
+    '    </div>\n' +
+    '  </section>\n'
+  );
+}
+
 /** Apply per-language chrome labels + hreflang alternates to a rendered page. */
 function finalizeLanding(ctx, allPages, page, html) {
   const lang = page.data.lang || 'en';
@@ -356,6 +413,9 @@ function finalizeLanding(ctx, allPages, page, html) {
   html = html.replace(/\n?<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, '');
   const alts = landingAlternates(ctx, allPages, page);
   html = html.replace('</head>', alts + '\n</head>');
+  // Internal links to the same product's pages in other languages.
+  const market = marketSection(ctx, page, allPages);
+  if (market) html = html.replace('</main>', market + '</main>');
   return html;
 }
 

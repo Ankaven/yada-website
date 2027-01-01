@@ -40,6 +40,24 @@ Clínicas y mayoristas compran consumibles cada mes: el proveedor que desaparece
 
 **La consistencia es el producto.** Fijar una especificación una vez y volver a pedir la misma referencia al mismo pack — sin formación, sin stock extra.
 
+## Qué pide realmente una clínica
+
+**Kits bucodentales desechables.** Espejo, sonda, pinzas y babero juntos para la higiene un paciente-un kit. La clínica quiere constancia: mismo contenido, mismo pedido, cada mes.
+
+**Sets de exploración.** Sets de instrumentos de un solo uso para cribado y revisiones.
+
+**Consumibles blandos.** Rollos de algodón, gasas y baberos. Voluminosos, pedidos en cantidad, y el artículo que impulsa el ciclo de reposición.
+
+**Envasado para la clínica.** Granel en bolsa para stock o kits preparados para el sillón. El formato decide si la gerente vuelve a pedir.
+
+## Por qué la constancia gana al precio en pedidos mensuales
+
+**Estabilidad de especificación.** Una clínica que pide cada mes no puede asumir un pack, conteo o instrumento distinto cada vez. La constancia entre lotes es el verdadero producto.
+
+**Documentación.** Documentos CE/RoHS y de materiales por mercado; etiquetas y papeles siguen las normas del destino para suministros de un solo uso.
+
+**Control de muestra.** Contenido del kit contra la lista, integridad de sellado y embalaje, calidad de fibra de algodón y gasa, y peso por bolsa.
+
 > Condiciones: EXW, FOB, CIF y puerta a puerta. Documentación (CE/RoHS) a solicitud. Muestras antes de la producción.
 
 Leer a continuación: [Guía de compra de consumibles dentales](https://www.jyyada.com/es/blog/dental-clinic-consumables-sourcing-guide) y [Proceso OEM, MOQ y plazo](https://www.jyyada.com/es/blog/oem-process-moq-lead-time).

@@ -40,6 +40,24 @@ Floss picks remove the technique barrier of string floss. For retail brands, the
 
 **Materials and sustainability.** Beyond standard PP handles, corn-starch or bamboo variants are available — tell us the direction you want and we will confirm what is feasible at your quantity.
 
+## The three pick structures, and what each is for
+
+**Single-line.** A flat pick with the thread run across the prongs. Cheapest to mould and the most common in value packs. The thread quality and prong width decide how often it snaps.
+
+**Dual-line.** Two threads or a crossed thread across the prong tips, giving better contact at the gum line and a firmer cleaning action. The usual choice for the mid and premium tiers.
+
+**Serrated tail.** The pointed end doubles as a toothpick for food debris. It turns one pick into two jobs and is popular in multipacks for bags and desk drawers.
+
+**Handle and neck.** Food-grade PP with an anti-slip texture; the neck can be angled to reach the molars. Handle colour and the logo can be moulded into the grip, not just printed on the pack.
+
+## Pack format and carton planning
+
+**Pack sizes and cartons.** Counts from 30 to 200 pieces per pack are standard. A polybag, box, blister card, travel case or bulk carton changes how many units fit the master carton — the carton plan is set at the same time as the pack, not after.
+
+**Thread and flavour.** Nylon or UHMWPE thread, waxed or unwaxed, with flavouring available. Confirm the filament with the sample so the wax and flavour are not changed after print.
+
+**Rounded corners and edges.** The pick is held by hand near the teeth — sharp corners or flashing on the parting line cause returns and complaints. Ask for the mould flash to be trimmed in the pre-shipment inspection.
+
 > Shipping terms: EXW, FOB, CIF and door-to-door. Documentation (CE/RoHS) available on request. Samples before a production run.
 
 Read next: [Floss picks vs string floss SKU range guide](https://www.jyyada.com/blog/floss-picks-vs-string-floss) and [Eco oral care in 2027](https://www.jyyada.com/blog/eco-oral-care-2027-pla-bamboo-refill).

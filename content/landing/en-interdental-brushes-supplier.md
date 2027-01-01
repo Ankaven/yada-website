@@ -40,6 +40,24 @@ Interdental brushes are the fastest-growing part of interdental care in Europe a
 
 **Sizing sells.** A clear colour-coded size range plus an on-pack sizing chart is the single most useful thing you can put on the pack, and it reduces returns.
 
+## Sizing: the range is the product
+
+**Colour-coded sizes.** Interdental brushes only work when the size matches the gap. A full size range from fine to extra-wide, colour-coded and printed with a size table on the pack, is what lets a patient pick correctly at the shelf without a dentist.
+
+**Straight, angled, flexible neck.** Straight for front gaps; angled and flexible-neck for the molars and behind bridges. The neck construction is the difference between a usable and an awkward brush.
+
+**Bristle and wire.** Soft nylon filaments on a stainless or coated wire. Coated wire is the usual upgrade story for patients with metal sensitivity or implants.
+
+**Hygienic caps and multipacks.** Travel caps and mixed-size multipacks reduce the 'which size was I?' problem and are what makes a repeat purchase.
+
+## Who buys them and what the pack must say
+
+**Channels.** Dental practices dispense them as part of periodontal care; pharmacies sell them as a self-select range. Both need the size chart on the pack and on the shelf edge.
+
+**Private label.** Blister card, pouch, box or mixed-size multipack with the branding on the pack or the carton.
+
+**Sample check.** Diameter and colour consistency across the batch, how the bristle keeps its shape after use, and whether the wire tip is capped to avoid scratching.
+
 > Shipping terms: EXW, FOB, CIF and door-to-door. Documentation (CE/RoHS) available on request. Samples before a production run.
 
 Read next: [Interdental brushes market trends 2026](https://www.jyyada.com/blog/interdental-brushes-market-trends-2026) and [Dental floss materials guide](https://www.jyyada.com/blog/dental-floss-materials-guide).

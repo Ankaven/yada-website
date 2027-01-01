@@ -40,6 +40,24 @@ Mouthwash is the item that lifts basket value and completes an oral care range. 
 
 **Liquid is a bundle item.** Mouthwash pairs naturally with floss and brushes; three-item bundles move slower stock without discounting.
 
+## Formulation and bottle choices that matter for a range
+
+**Alcohol-free is the default expectation.** Easier to position for family and children's use in most markets. Alcohol-based formulations still have a place where a 'strong' positioning sells.
+
+**Fluoride and actives.** Fluoride, herbal or cosmetic formulations. Any fluoride or plaque claim is market-specific — the ingredient panel and the claim wording are set together, before artwork.
+
+**Sizes.** 100 ml travel to 1000 ml family and clinic. The bottle size decides the carton count and how the range is merchandised: small for travel sets, large for family and clinic supply.
+
+**Closure.** Flip cap, screw cap or measuring cup. The measuring cup is the pharmacy and clinic favourite.
+
+## Flavour, colour and the label
+
+**Flavour and colour.** Mint, spearmint, mild or custom — and the liquid colour follows the flavour story.
+
+**Label or direct print.** Printed label with market-specific panels or direct print on the bottle. Ingredient lists, warnings and any fluoride claims are set per destination before the first print run.
+
+**Bundle logic.** Mouthwash pairs naturally with floss and brushes; a three-item bundle moves slower stock without discounting. Set the bundle at the same time as the bottle, not as an afterthought.
+
 > Shipping terms: EXW, FOB, CIF and door-to-door. Documentation (CE/RoHS) available on request. Samples before a production run.
 
 Read next: [What drives OEM MOQ and lead time](https://www.jyyada.com/blog/oem-moq-lead-time-what-drives-it) and [OEM process, MOQ and lead time](https://www.jyyada.com/blog/oem-process-moq-lead-time).

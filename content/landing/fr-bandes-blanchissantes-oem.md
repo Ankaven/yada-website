@@ -40,6 +40,24 @@ Les bandes blanchissantes sont une catégorie à marge élevée et très sensibl
 
 **L'adhérence fait vendre.** La plainte la plus fréquente est une bande qui glisse. Évaluez l'adhérence au stade échantillon, pas sur l'étagère.
 
+## La formule est la décision de conformité
+
+**Peroxyde d'hydrogène (HP).** L'actif classique : mécanisme clair, données cliniques, et une concentration qui décide des marchés où le vendre. Beaucoup de marchés plafonnent le peroxyde grand public et exigent une mention d'avertissement.
+
+**PAP (acide phtalimidoperoxycaproïque).** Actif sans peroxyde, profil de sensibilité plus doux, voie d'entrée pour les marchés qui limitent le peroxyde. Les allégations d'efficacité doivent rester dans le cadre du marché.
+
+**Sans peroxyde (non oxydant).** Voie cosmétique pour les marchés les plus stricts. Le récit blanchissant est plus difficile ; on vend la douceur et la tolérance.
+
+**Le marché d'abord, la formule ensuite.** Actif, concentration et allégations se fixent ensemble, avant le visuel. Une bande vendue sur deux marchés requiert souvent deux étiquettes.
+
+## Où les bandes échouent en linéaire, et comment le tester
+
+**Adhérence.** La bande qui glisse des incisives est le premier motif de réclamation. La géométrie — épaisseur, forme, enveloppement du contact — compte plus que l'actif dans le rapport d'essai.
+
+**Goût et taille.** La bande reste en place quelques minutes : goût et ajustement comptent. Tester les formules peroxyde et sans peroxyde si la gamme vise plusieurs marchés.
+
+**Linéaire et coffret.** Sachet, boîte ou kit : le kit (bandes plus nuancier) est habituel en dispensation clinique, le sachet convient au linéaire pharmacie. L'ordre des échantillons dans le carton se fixe avec le pack.
+
 > Conditions : EXW, FOB, CIF et porte-à-porte. Documentation (CE/RoHS) sur demande. Échantillons avant lancement.
 
 À lire aussi : [Check-list conformité bandes blanchissantes](https://www.jyyada.com/fr/blog/teeth-whitening-strips-compliance) et [HP vs PAP : guide acheteur bandes blanchissantes](https://www.jyyada.com/fr/blog/hp-vs-pap-whitening-strips-buyers-guide).

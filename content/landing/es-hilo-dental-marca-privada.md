@@ -40,6 +40,30 @@ Para una marca de retail, el metro más barato no es el criterio: lo es un surti
 
 **Idiomas.** ¿Escribe en español? Escríbanos: las consultas en español, inglés o chino las atiende el mismo equipo.
 
+## Elegir el filamento: nailon, PTFE, UHMWPE o expansiva
+
+**Nailon (multifilamento).** El valor por defecto para marca propia de supermercado y retail de precio: el nailon encerado de menta es económico y tolera las variaciones de producción. Al ser multifilamento puede deshilacharse o romperse en una restauración afilada.
+
+**PTFE (monofilamento).** Un filamento único y liso que se desliza entre contactos estrechos sin deshilacharse. Un escalón de precio y de confort — la opción premium habitual en farmacia.
+
+**UHMWPE.** Más resistente que el nailon con grosor parecido, con acabado de baja fricción — el paso intermedio.
+
+**Seda expansible.** Cinta plana o tejida que se ensancha al pasar el contacto y limpia el lateral del diente. El formato más pedido en canal clínico y dental porque encaja con el consejo de usarla una vez al día a la altura de la encía.
+
+## Puntos a cerrar antes de la muestra
+
+**Filamento y acabado.** Multifilamento o monofilamento; encerado, ligeramente encerado o sin encerar; con recubrimiento (blanqueador, flúor, hierbas) o liso. El recubrimiento va en la lista de ingredientes: confírmelo antes del diseño.
+
+**Longitud y dispensador.** De 25 m a 100 m son las longitudes habituales. Bobina con cortador, caja dispensadora, estuche de viaje y rollo a granel existen; el formato decide el número por caja máster y la unidad de exposición.
+
+**Embalaje.** Blíster, caja plegable, bolsa o expositor. Las cajas impresas y los blísters tienen mínimos y utillaje mayores que una bolsa neutra — para un primer lote de prueba, la bolsa neutra es posible antes de pedir el formato impreso.
+
+**Aroma y declaración.** Menta, hierbabuena, fruta o sin aroma. Cualquier declaración de salud (flúor, blanqueamiento) es específica del mercado y debe aprobarse antes de imprimir.
+
+## Qué cubre una ronda de muestras
+
+**Primero la muestra, después el arte.** Las muestras se fabrican con el filamento y el formato elegidos antes del primer tiraje impreso: agarre, cortador y ajuste de la caja se comprueban antes de invertir en planchas. La mayoría de compradores prueban dos o tres SKU (nailon encerado, PTFE y una expansible) antes de pedir profundidad.
+
 > Condiciones: EXW, FOB, CIF y puerta a puerta. Documentación (CE/RoHS) a solicitud. Muestras antes de la producción.
 
 Leer a continuación: [Cómo elegir proveedor de seda dental de marca privada](https://www.jyyada.com/es/blog/private-label-dental-floss-partner) y [Seda dental sin PFAS para compradores de la UE](https://www.jyyada.com/es/blog/pfas-free-dental-floss-europe-compliance).

@@ -40,6 +40,24 @@ Eco ranges need a pick that matches the claim on the pack. Corn-starch handles a
 
 **Pair it with the standard pick.** Most buyers launch the biodegradable SKU next to the standard pick as a premium eco line, then grow it once it sells.
 
+## What makes the pick genuinely biodegradable
+
+**Handle.** Moulded from a corn-starch (PLA-based) blend rather than petroleum plastic. The handle is the bulk of the product, so this single choice carries most of the claim.
+
+**Floss.** Vegan, mint-flavoured filament. Waxed or unwaxed options; both are compatible with the starch handle.
+
+**Packaging.** Recycled kraft paper bag or kraft box in 50-piece packs. Recycled paper completes the story — a biodegradable handle inside a plastic bag would not support the wording on the pack.
+
+**Claim wording.** Compostability and biodegradation claims are regulated per market. Tell us the destination before print so the words on the pack match what that market will accept.
+
+## Why this range sells in a retail and pharmacy channel
+
+**Retail placement.** Works alongside the standard picks as the eco step-up rather than a replacement: same shelf, higher price, a reason to choose. 50 pieces per bag or box is the common trial count.
+
+**Logos and colours.** Private-label print on the bag or box, or a moulded logo on the handle. Kerbside-disposal notes and multilingual copy are set with the pack design.
+
+**What to check on the sample.** Handle flex and surface finish of the starch moulding, the floss knot, the kraft paper print, and the claim wording on the back panel.
+
 > Shipping terms: EXW, FOB, CIF and door-to-door. Documentation (CE/RoHS) available on request. Samples before a production run.
 
 Read next: [Eco oral care in 2027: PLA, bamboo and refill](https://www.jyyada.com/blog/eco-oral-care-2027-pla-bamboo-refill) and [Floss picks vs string floss](https://www.jyyada.com/blog/floss-picks-vs-string-floss).

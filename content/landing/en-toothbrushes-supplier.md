@@ -40,6 +40,28 @@ Toothbrushes are the volume entry point of an oral care range. Buyers rarely com
 
 **Bristles and handle decide retention.** The bristle pattern sets feel and durability; the handle decides whether the customer keeps using it.
 
+## The brush range you should be able to quote
+
+**Adult.** Soft and medium filaments, full and compact head sizes. The volume SKU for any oral care range.
+
+**Sensitive.** Extra-soft bristles and a smaller head for consumers with gum sensitivity — priced above the standard brush.
+
+**Orthodontic.** A groove or notch cut into the bristle field to clear brackets. A dental-clinic item as much as a retail one.
+
+**Kids.** Smaller heads, softer bristles, colour and character direction. Sets and multipacks are the usual format.
+
+**Electric replacement heads.** A separate, higher-value SKU for the replacement-head market — check the head handle interface before quoting.
+
+## Bristle, handle and how to spec them
+
+**Bristle pattern.** The arrangement of the bristle tufts drives feel and cleaning; a multi-level or angled pattern is the difference between a cheap brush and a mid-tier one.
+
+**Handle.** Grip shape and thumb rest; material and colour. Logo can be moulded, printed or on the card.
+
+**Card and carton.** Blister card, pouch or box. Retail cards carry the copy — languages, claims and any recycling mark — set per destination market.
+
+**Sample check.** Pull-out force of the bristles, filament softness, and whether the head fits the handle interface for a replacement-head SKU.
+
 > Shipping terms: EXW, FOB, CIF and door-to-door. Documentation (CE/RoHS) available on request. Samples before a production run.
 
 Read next: [OEM process, MOQ and lead time](https://www.jyyada.com/blog/oem-process-moq-lead-time) and [Hotel and travel oral care kits](https://www.jyyada.com/blog/hotel-travel-oral-care-kits-private-label).

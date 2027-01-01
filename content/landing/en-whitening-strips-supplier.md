@@ -40,6 +40,24 @@ Whitening strips are a high-margin category with real compliance sensitivity. Ac
 
 **Adhesion sells.** The most common complaint is a strip that slides off. Evaluate adhesion at sample stage, not on the shelf.
 
+## The formulation choice is the compliance decision
+
+**Hydrogen peroxide (HP).** The classic active: clear mechanism, a history of clinical evidence, and a concentration that decides which markets can sell it. Many markets cap peroxide levels for consumer use and require a warning panel.
+
+**PAP (phthalimidoperoxycaproic acid).** A peroxide-free active, lower sensitivity profile, and a route into markets that restrict peroxide. Efficacy claims must stay within what that market allows.
+
+**Peroxide-free (non-oxidising).** Cosmetic route for markets with the tightest rules. Telling a strong whitening story is harder, so it is usually sold on comfort and gentleness.
+
+**Decide market, then formulation.** The active ingredient, concentration and claims are set together, before artwork. A strip sold into two different markets often needs two different labels.
+
+## Where strips fail on the shelf, and how to test for it
+
+**Adhesion.** A strip that slips off the front teeth is the top complaint. The strip geometry — thickness, shape, how it wraps the contact — matters more than the active in the trial report.
+
+**Taste and size.** Whitening strips are used for minutes at a time, so taste and fit matter. Sample both peroxide and peroxide-free formulations if the range is meant for several markets.
+
+**Shelf and sampler order.** Pouch, box or retail kit: the retail kit (strips plus a shade guide) is usual for clinic dispensing; a pouch suits a pharmacy shelf. The sampler order in the carton is set together with the pack.
+
 > Shipping terms: EXW, FOB, CIF and door-to-door. Documentation available on request. Samples before a production run.
 
 Read next: [Teeth whitening strips compliance checklist](https://www.jyyada.com/blog/teeth-whitening-strips-compliance) and [HP vs PAP whitening strips buyer's guide](https://www.jyyada.com/blog/hp-vs-pap-whitening-strips-buyers-guide).

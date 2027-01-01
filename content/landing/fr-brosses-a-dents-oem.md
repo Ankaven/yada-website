@@ -40,6 +40,28 @@ La brosse à dents est le point d'entrée en volume d'une gamme d'hygiène bucco
 
 **Poils et manche décident de la fidélité.** La forme des poils fixe le toucher et la durabilité ; le manche décide si le client continue.
 
+## La gamme de brosses que vous devriez pouvoir proposer
+
+**Adulte.** Poils souples et moyens, têtes pleine et compacte — la référence de volume de toute gamme bucco-dentaire.
+
+**Sensible.** Poils extra-souples et petite tête pour gencives sensibles — positionnée au-dessus de la brosse standard.
+
+**Orthodontie.** Une encoche dans le champ de poils pour dégager les attaches — article de cabinet autant que de retail.
+
+**Enfant.** Têtes plus petites, poils plus doux, couleur et univers personnage ; les sets et multipacks sont le format courant.
+
+**Têtes de rechange électriques.** Une référence distincte à plus forte valeur — vérifier l'interface avec le manche avant de chiffrer.
+
+## Poils, manche et cahier des charges
+
+**Motif de poils.** L'agencement des touffes fait le ressenti et le nettoyage ; un motif à niveaux ou incliné sépare la brosse d'entrée de gamme de la brosse milieu de gamme.
+
+**Manche.** Forme de préhension et repos-pouce, matériau et couleur. Logo moulé, imprimé ou sur la carte.
+
+**Carte et carton.** Blister, sachet ou boîte ; les textes — langues, allégations, mention de tri — se fixent par marché de destination.
+
+**Contrôle échantillon.** Force d'extraction des poils, douceur des fibres et ajustement de la tête pour une référence tête de rechange.
+
 > Conditions : EXW, FOB, CIF et porte-à-porte. Documentation (CE/RoHS) sur demande. Échantillons avant lancement.
 
 À lire aussi : [Process OEM, MOQ et délais](https://www.jyyada.com/fr/blog/oem-process-moq-lead-time) et [Kits bucco-dentaires hôtels et voyages](https://www.jyyada.com/fr/blog/hotel-travel-oral-care-kits-private-label).

@@ -40,6 +40,24 @@ Interdentalbürsten sind in Europa und Ostasien der am schnellsten wachsende Tei
 
 **Größe verkauft.** Eine klare farbcodierte Größenreihe mit Größen-Tabelle auf der Packung ist das Nützlichste und senkt Rücksendungen.
 
+## Die Größen: die Serie ist das Produkt
+
+**Farbcodierte Größen.** Interdentalbürsten wirken nur bei passender Größe. Eine komplette Serie von fein bis extrabreit, farbcodiert und mit Größentabelle auf der Packung, erlaubt die Wahl am Regal ohne Zahnarzt.
+
+**Gerade, abgewinkelt, flexibler Hals.** Gerade für vordere Zahnzwischenräume, abgewinkelt und flexibel für Backenzähne und hinter Brücken. Die Halskonstruktion entscheidet über brauchbar oder umständlich.
+
+**Borsten und Draht.** Weiche Nylonborsten auf Edelstahl- oder beschichtetem Draht. Beschichteter Draht ist der übliche Upgrade-Grund für Patienten mit Metallempfindlichkeit oder Implantaten.
+
+**Hygienekappen und Multipacks.** Reisekappen und Größengemische lösen das „Welche Größe war das“-Problem und fördern den Wiederkauf.
+
+## Wer kauft, und was auf die Packung muss
+
+**Kanäle.** Zahnarztpraxen geben sie im Rahmen der Parodontitispflege ab; Apotheken führen sie als Selbstwahl-Serie. Beide brauchen die Größentabelle auf Packung und Regalabstoßer.
+
+**Private Label.** Blister, Beutel, Box oder Mehgrößen-Multipack mit Branding auf Packung oder Karton.
+
+**Musterprüfung.** Durchmesser- und Farbtreue über die Charge, Formstabilität der Borsten nach Gebrauch und ob die Drahtspitze abgedeckt ist.
+
 > Lieferung: EXW, FOB, CIF und door-to-door. Dokumentation (CE/RoHS) auf Anfrage. Muster vor Serienauftrag möglich.
 
 Weiterlesen: [Markttrends Interdentalbürsten 2026](https://www.jyyada.com/de/blog/interdental-brushes-market-trends-2026) und [Ratgeber Zahnseide-Materialien](https://www.jyyada.com/de/blog/dental-floss-materials-guide).
