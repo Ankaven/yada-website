@@ -50,8 +50,6 @@ const T = {
     legal: 'Rechtliches', rights: 'Alle Rechte vorbehalten.', isBrandOf: 'ist eine Marke von',
     accept: 'Akzeptieren', essential: 'Nur essenziell', facebook: 'YADA Oral Care auf Facebook', linkedin: 'YADA Oral Care auf LinkedIn',
     whatsapp: 'Chatten Sie mit uns auf WhatsApp', email: 'E-Mail an ', cookieNotice: 'Cookie-Hinweis',
-    marketEyebrow: '시장별', marketTitle: '같은 제품, 각 시장에 맞춰', marketIntro: '같은 제품을 판매 지역 언어로 안내합니다. 판매하실 국가를 선택하세요.',
-    marketEyebrow: '市場別', marketTitle: '同じ製品を各市場向けに', marketIntro: '同じ製品を販売先の言語でご用意しています。販売する国を選んでください。',
     marketEyebrow: 'Nach Markt', marketTitle: 'Dasselbe Produkt für jeden Markt', marketIntro: 'Dieselbe Produktseite in der Sprache Ihres Zielmarkts — wählen Sie das Land, in dem Sie verkaufen.',
   },
   jp: {
@@ -61,7 +59,8 @@ const T = {
     founder: '創業ストーリー', privacy: 'プライバシーポリシー', terms: '利用規約', map: 'Google マップで所在地を見る',
     legal: '法的情報', rights: '無断転載・複製を禁じます。', isBrandOf: 'は次のブランドです：',
     accept: '同意する', essential: '必須のみ', facebook: 'Facebook の YADA Oral Care', linkedin: 'LinkedIn の YADA Oral Care',
-    whatsapp: 'WhatsApp でチャット', email: 'メール送信：', cookieNotice: 'Cookie に関するお知らせ'
+    whatsapp: 'WhatsApp でチャット', email: 'メール送信：', cookieNotice: 'Cookie に関するお知らせ',
+    marketEyebrow: '市場別', marketTitle: '同じ製品を各市場向けに', marketIntro: '同じ製品を販売先の言語でご用意しています。販売する国を選んでください。'
   },
   ko: {
     home: '홈', products: '제품', quality: '품질', about: '회사 소개', blog: '블로그', contact: '문의하기',
@@ -70,7 +69,8 @@ const T = {
     founder: '창업 스토리', privacy: '개인정보처리방침', terms: '이용약관', map: 'Google 지도에서 위치 보기',
     legal: '법적 고지', rights: '모든 권리 보유.', isBrandOf: '는 다음의 브랜드입니다:',
     accept: '수락', essential: '필수만', facebook: 'Facebook의 YADA Oral Care', linkedin: 'LinkedIn의 YADA Oral Care',
-    whatsapp: 'WhatsApp으로 채팅하기', email: '이메일 보내기: ', cookieNotice: '쿠키 안내'
+    whatsapp: 'WhatsApp으로 채팅하기', email: '이메일 보내기: ', cookieNotice: '쿠키 안내',
+    marketEyebrow: '시장별', marketTitle: '같은 제품, 각 시장에 맞춰', marketIntro: '같은 제품을 판매 지역 언어로 안내합니다. 판매하실 국가를 선택하세요.'
   },
   fr: {
     home: 'Accueil', products: 'Produits', quality: 'Qualité', about: 'À propos', blog: 'Blog', contact: 'Contact',
