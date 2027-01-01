@@ -700,3 +700,82 @@ p:last-child { margin-bottom: 0; }
 /* Thai / Japanese / Korean: slightly looser line-height for tall glyph stacks */
 html[lang="th"] body { line-height: 1.75; }
 html[lang="ja"] body, html[lang="ko"] body { line-height: 1.72; }
+
+/* ==========================================================================
+   Floating share + back-to-top toolbar
+   ========================================================================== */
+.floating-bar {
+  position: fixed; z-index: 180;
+  inset-inline-end: 22px; bottom: 22px;
+  display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
+  pointer-events: none;
+}
+.floating-bar > * { pointer-events: auto; }
+.floating-bar__btns { display: flex; flex-direction: column; gap: 10px; }
+.float-btn {
+  width: 46px; height: 46px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--line-strong); background: #fff; color: var(--ink-800);
+  box-shadow: 0 10px 26px -12px rgba(17, 24, 39, .45);
+  cursor: pointer; transition: transform .16s ease, background .16s ease, color .16s ease, border-color .16s ease;
+}
+.float-btn svg { width: 20px; height: 20px; }
+.float-btn:hover { background: var(--brand-50); border-color: var(--brand); color: var(--brand-700); transform: translateY(-2px); }
+.float-btn--top { background: var(--brand); border-color: var(--brand); color: #fff; }
+.float-btn--top:hover { background: var(--brand-600); border-color: var(--brand-600); color: #fff; }
+.float-btn[aria-expanded="true"] { background: var(--brand-100); border-color: var(--brand); color: var(--brand-700); }
+
+.floating-bar__share {
+  width: min(320px, calc(100vw - 40px));
+  background: #fff; border: 1px solid var(--line); border-radius: 16px;
+  box-shadow: 0 24px 50px -20px rgba(17, 24, 39, .45);
+  padding: 16px 16px 12px;
+}
+.floating-bar__share[hidden] { display: none; }
+.floating-bar__title { margin: 0 0 12px; font-size: .82rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-500); }
+.share-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.share-btn {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  min-height: 78px; padding: 10px 4px; border-radius: 12px;
+  border: 1px solid var(--line); background: var(--cream); color: var(--ink-700);
+  font-size: .74rem; font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none;
+  cursor: pointer; transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease, background .16s ease;
+}
+.share-btn svg { width: 20px; height: 20px; }
+.share-btn:hover { transform: translateY(-2px); border-color: var(--brand); background: #fff; box-shadow: var(--shadow-sm); }
+.share-mark {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; font-size: .62rem; font-weight: 800; letter-spacing: -.01em;
+}
+.share-btn--wa { background: #e8f9ee; color: #128c4a; border-color: #bfe9cf; }
+.share-btn--fb { background: #e8f0ff; color: #1877f2; border-color: #c3d8ff; }
+.share-btn--tw { background: #f2f2f2; color: #111; border-color: #dcdcdc; }
+.share-btn--li { background: #e9f2fb; color: #0a66c2; border-color: #c3dbf5; }
+.share-btn--tg { background: #e8f4fc; color: #1d93d2; border-color: #bfe0f5; }
+.share-btn--pin { background: #fdecec; color: #c8102e; border-color: #f6c6cb; }
+.share-btn--rd { background: #fff0e6; color: #d93a00; border-color: #ffd2b8; }
+.share-btn--vk { background: #eaf1fb; color: #0077ff; border-color: #c2d7f5; }
+.share-btn--line { background: #e9fbf0; color: #06c755; border-color: #b9eccb; }
+.share-btn--zhihu { background: #e9f1ff; color: #1a6fe0; border-color: #c3d6f7; }
+.share-btn--mail { background: #f3f0fb; color: #5b46c4; border-color: #d8d0f0; }
+.share-btn--copy { background: #fff7e8; color: #9a5b00; border-color: #f2dcb3; }
+.share-btn:hover { background: #fff; }
+.share-copied { margin: 10px 0 0; min-height: 1em; font-size: .8rem; color: var(--brand-700); text-align: center; }
+.share-copied:empty { display: none; }
+
+@media (max-width: 620px) {
+  .floating-bar { inset-inline-end: 12px; bottom: 12px; }
+  .float-btn { width: 44px; height: 44px; }
+}
+@media print { .floating-bar { display: none !important; } }
+[dir="rtl"] .floating-bar { align-items: flex-start; }
+
+/* ==========================================================================
+   Product category filter (products index)
+   ========================================================================== */
+.chip--all { font-weight: 650; }
+.chip[aria-current="true"],
+.chip.is-active { background: var(--brand); border-color: var(--brand); color: #fff; }
+.chip[aria-current="true"]:hover,
+.chip.is-active:hover { background: var(--brand-600); border-color: var(--brand-600); color: #fff; }
+.product-category[hidden] { display: none !important; }

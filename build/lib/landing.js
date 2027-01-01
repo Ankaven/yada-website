@@ -50,6 +50,7 @@ const T = {
     legal: 'Rechtliches', rights: 'Alle Rechte vorbehalten.', isBrandOf: 'ist eine Marke von',
     accept: 'Akzeptieren', essential: 'Nur essenziell', facebook: 'YADA Oral Care auf Facebook', linkedin: 'YADA Oral Care auf LinkedIn',
     whatsapp: 'Chatten Sie mit uns auf WhatsApp', email: 'E-Mail an ', cookieNotice: 'Cookie-Hinweis',
+    share: 'Diese Seite teilen', top: 'Nach oben', copy: 'Link kopieren', copied: 'Link kopiert!', copyFail: 'Kopieren fehlgeschlagen — Link gedrückt halten und manuell kopieren.', close: 'Schließen',
     marketEyebrow: 'Nach Markt', marketTitle: 'Dasselbe Produkt für jeden Markt', marketIntro: 'Dieselbe Produktseite in der Sprache Ihres Zielmarkts — wählen Sie das Land, in dem Sie verkaufen.',
   },
   jp: {
@@ -60,6 +61,7 @@ const T = {
     legal: '法的情報', rights: '無断転載・複製を禁じます。', isBrandOf: 'は次のブランドです：',
     accept: '同意する', essential: '必須のみ', facebook: 'Facebook の YADA Oral Care', linkedin: 'LinkedIn の YADA Oral Care',
     whatsapp: 'WhatsApp でチャット', email: 'メール送信：', cookieNotice: 'Cookie に関するお知らせ',
+    share: 'このページをシェア', top: 'ページの先頭へ', copy: 'リンクをコピー', copied: 'リンクをコピーしました！', copyFail: 'コピーできませんでした。リンクを長押ししてコピーしてください。', close: '閉じる',
     marketEyebrow: '市場別', marketTitle: '同じ製品を各市場向けに', marketIntro: '同じ製品を販売先の言語でご用意しています。販売する国を選んでください。'
   },
   ko: {
@@ -70,6 +72,7 @@ const T = {
     legal: '법적 고지', rights: '모든 권리 보유.', isBrandOf: '는 다음의 브랜드입니다:',
     accept: '수락', essential: '필수만', facebook: 'Facebook의 YADA Oral Care', linkedin: 'LinkedIn의 YADA Oral Care',
     whatsapp: 'WhatsApp으로 채팅하기', email: '이메일 보내기: ', cookieNotice: '쿠키 안내',
+    share: '이 페이지 공유', top: '맨 위로', copy: '링크 복사', copied: '링크가 복사되었습니다!', copyFail: '복사하지 못했습니다. 링크를 길게 눌러 복사하세요.', close: '닫기',
     marketEyebrow: '시장별', marketTitle: '같은 제품, 각 시장에 맞춰', marketIntro: '같은 제품을 판매 지역 언어로 안내합니다. 판매하실 국가를 선택하세요.'
   },
   it: {
@@ -80,6 +83,7 @@ const T = {
     legal: 'Note legali', rights: 'Tutti i diritti riservati.', isBrandOf: 'è un marchio di',
     accept: 'Accetta', essential: 'Solo essenziali', facebook: 'YADA Oral Care su Facebook', linkedin: 'YADA Oral Care su LinkedIn',
     whatsapp: 'Chatta con noi su WhatsApp', email: 'Email a ', cookieNotice: 'Avviso cookie',
+    share: 'Condividi questa pagina', top: 'Torna su', copy: 'Copia link', copied: 'Link copiato!', copyFail: 'Copia non riuscita: tieni premuto il link per copiarlo.', close: 'Chiudi',
     marketEyebrow: 'Per mercato', marketTitle: 'Lo stesso prodotto per ogni mercato', marketIntro: 'Lo stesso prodotto scritto per ogni mercato: scegli la lingua in cui vendi.'
   },
   fr: {
@@ -90,6 +94,7 @@ const T = {
     legal: 'Mentions légales', rights: 'Tous droits réservés.', isBrandOf: 'est une marque de',
     accept: 'Accepter', essential: 'Essentiels uniquement', facebook: 'YADA Oral Care sur Facebook', linkedin: 'YADA Oral Care sur LinkedIn',
     whatsapp: 'Discuter avec nous sur WhatsApp', email: 'E-mail à ', cookieNotice: 'Avis relatif aux cookies',
+    share: 'Partager cette page', top: 'Retour en haut', copy: 'Copier le lien', copied: 'Lien copié !', copyFail: 'Copie impossible — appuyez longuement sur le lien pour le copier.', close: 'Fermer',
     marketEyebrow: 'Par marché', marketTitle: 'Le même produit pour chaque marché', marketIntro: 'Le même produit rédigé pour chaque marché — choisissez la langue dans laquelle vous vendez.',
   },
   es: {
@@ -100,6 +105,7 @@ const T = {
     legal: 'Aviso legal', rights: 'Todos los derechos reservados.', isBrandOf: 'es una marca de',
     accept: 'Aceptar', essential: 'Solo esenciales', facebook: 'YADA Oral Care en Facebook', linkedin: 'YADA Oral Care en LinkedIn',
     whatsapp: 'Chatea con nosotros en WhatsApp', email: 'Correo a ', cookieNotice: 'Aviso de cookies',
+    share: 'Compartir esta página', top: 'Volver arriba', copy: 'Copiar enlace', copied: '¡Enlace copiado!', copyFail: 'No se pudo copiar: mantén pulsado el enlace para copiarlo.', close: 'Cerrar',
     marketEyebrow: 'Por mercado', marketTitle: 'El mismo producto para cada mercado', marketIntro: 'El mismo producto redactado para cada mercado: elija el idioma en el que vende.',
   },
   ru: {
@@ -110,6 +116,7 @@ const T = {
     legal: 'Правовая информация', rights: 'Все права защищены.', isBrandOf: 'является брендом',
     accept: 'Принять', essential: 'Только необходимые', facebook: 'YADA Oral Care в Facebook', linkedin: 'YADA Oral Care в LinkedIn',
     whatsapp: 'Написать нам в WhatsApp', email: 'Письмо на ', cookieNotice: 'Уведомление о файлах cookie',
+    share: 'Поделиться страницей', top: 'Наверх', copy: 'Скопировать ссылку', copied: 'Ссылка скопирована!', copyFail: 'Не удалось скопировать — удерживайте ссылку, чтобы скопировать её.', close: 'Закрыть',
     marketEyebrow: 'По рынкам', marketTitle: 'Один продукт — для каждого рынка', marketIntro: 'Тот же продукт на языке вашего рынка — выберите страну, где вы продаёте.',
   },
   ar: {
@@ -120,6 +127,7 @@ const T = {
     legal: 'معلومات قانونية', rights: 'كل الحقوق محفوظة.', isBrandOf: 'علامة تجارية تابعة لـ',
     accept: 'موافق', essential: 'الأساسية فقط', facebook: 'YADA Oral Care على فيسبوك', linkedin: 'YADA Oral Care على لينكدإن',
     whatsapp: 'تحدث معنا على واتساب', email: 'أرسل بريدًا إلى ', cookieNotice: 'إشعار ملفات تعريف الارتباط',
+    share: 'شارك هذه الصفحة', top: 'العودة إلى الأعلى', copy: 'نسخ الرابط', copied: 'تم نسخ الرابط!', copyFail: 'تعذّر النسخ — اضغط مطولاً على الرابط لنسخه.', close: 'إغلاق',
     marketEyebrow: 'حسب السوق', marketTitle: 'نفس المنتج لكل سوق', marketIntro: 'نفس المنتج مكتوبًا لكل سوق — اختر اللغة التي تبيع بها.',
   },
   th: {
@@ -130,6 +138,7 @@ const T = {
     legal: 'ข้อมูลทางกฎหมาย', rights: 'สงวนลิขสิทธิ์ทั้งหมด.', isBrandOf: 'เป็นแบรนด์ของ',
     accept: 'ยอมรับ', essential: 'จำเป็นเท่านั้น', facebook: 'YADA Oral Care บน Facebook', linkedin: 'YADA Oral Care บน LinkedIn',
     whatsapp: 'แชทกับเราบน WhatsApp', email: 'อีเมลถึง ', cookieNotice: 'ประกาศคุกกี้',
+    share: 'แชร์หน้านี้', top: 'กลับขึ้นด้านบน', copy: 'คัดลอกลิงก์', copied: 'คัดลอกลิงก์แล้ว!', copyFail: 'คัดลอกไม่สำเร็จ — กดค้างที่ลิงก์เพื่อคัดลอก', close: 'ปิด',
     marketEyebrow: 'ตามตลาด', marketTitle: 'สินค้าเดียวกัน สำหรับทุกตลาด', marketIntro: 'สินค้าเดียวกันเขียนแยกตามตลาด — เลือกภาษาที่คุณขาย',
   }
 };
@@ -208,6 +217,18 @@ function localizeChrome(html, lang, ctx) {
   rep(/aria-label="Chat with us on WhatsApp"/, 'aria-label="' + t.whatsapp + '"');
   rep(/aria-label="Email /, 'aria-label="' + t.email);
   rep(/(data-cookie role="region" aria-label=")[^"]*(")/, '$1' + t.cookieNotice + '$2');
+  // Floating share + back-to-top toolbar labels.
+  if (t.share) {
+    rep(/(<p class="floating-bar__title" data-share-title>)(<\/p>)/, '$1' + t.share + '$2');
+    rep('data-floating-share role="dialog" aria-modal="false"', 'data-floating-share role="dialog" aria-modal="false" aria-label="' + t.share + '"');
+    rep('data-share-toggle aria-expanded', 'data-share-toggle aria-label="' + t.share + '" title="' + t.share + '" aria-expanded');
+    rep('data-back-to-top data-top-btn', 'data-back-to-top data-top-btn aria-label="' + t.top + '" title="' + t.top + '"');
+    rep(/(<button class="share-btn share-btn--copy" type="button" data-share="copy">[\s\S]*?<span>)[^<]*(<\/span>)/, '$1' + t.copy + '$2');
+    const shareJson = JSON.stringify({ copy: t.copy, copied: t.copied, copyFail: t.copyFail, emailSubject: 'YADA Oral Care', title: t.share, close: t.close, top: t.top }).replace(/</g, '\\u003c');
+    const shareTag = '<script>window.yadaShareText=' + shareJson + ';</script>';
+    if (html.indexOf('yadaShareText') !== -1) html = html.replace(/<script>window\.yadaShareText=\{[\s\S]*?\};<\/script>/, () => shareTag);
+    else html = html.replace('</body>', () => shareTag + '\n</body>');
+  }
   return html;
 }
 

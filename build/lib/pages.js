@@ -254,16 +254,21 @@ function productsIndex(ctx) {
   // Group products into shopper-facing categories (all floss formats under
   // "Floss", standard + biodegradable picks under "Floss picks", ...). The
   // product-level `tag` distinguishes SKUs inside the category.
+  // Category names are normalised (trim, single spaces, no trailing dots) so
+  // the chip row, the category heading and the filter keys always agree.
+  const cleanCat = (v) => String(v || '').replace(/\s+/g, ' ').trim().replace(/[.,;:]+$/, '');
   const categories = [];
   ctx.products.forEach((p) => {
-    const name = p.data.category || p.data.tag || 'Products';
+    const name = cleanCat(p.data.category) || cleanCat(p.data.tag) || 'Products';
     let c = categories.find((x) => x.name === name);
     if (!c) { c = { name, id: 'cat-' + slugify(name), items: [] }; categories.push(c); }
     c.items.push(p);
   });
 
+  // Filter keys are attribute values, never percent-encoded: the chip text and
+  // the id="cat-..." anchor both come from the same slugified key.
   const chips = categories
-    .map((c) => '<a class="chip" href="#' + esc(c.id) + '">' + esc(c.name) + '</a>')
+    .map((c) => '<a class="chip" href="#' + esc(c.id) + '" data-cat="' + esc(c.id) + '">' + esc(c.name) + '</a>')
     .join('\n        ');
 
   // Landing guide of the same product (English variant): products → guides,
@@ -322,7 +327,7 @@ function productsIndex(ctx) {
       Whitening: 'Teeth whitening under your brand: whitening strips, purple colour-correcting strips, whitening toothpaste, whitening mouthwash and whitening kits — peroxide or peroxide-free, private label and OEM/ODM.'
     };
     return (
-      '  <div class="product-category" id="' + esc(c.id) + '">\n' +
+      '  <div class="product-category" id="' + esc(c.id) + '" data-cat="' + esc(c.id) + '">\n' +
       '    <div class="container category-head">\n' +
       '      <span class="eyebrow">Category</span>\n' +
       '      <h2>' + esc(c.name) + '</h2>\n' +
@@ -355,16 +360,19 @@ function productsIndex(ctx) {
       description: 'Every category below is available under your own brand (private label / OEM / ODM) or from our YADA range. Specifications are a starting point — we customise material, format, packaging and packing to fit your market and price point.',
       actions:
         '<a class="btn btn--primary" href="contact.html#enquiry">Request a quotation</a>\n' +
-        '        <a class="btn btn--ghost" href="#dental-floss">Browse categories</a>'
+        '        <a class="btn btn--ghost" href="#products-list">Browse categories</a>'
     }) +
     '\n  <section class="section" style="padding:34px 0">\n' +
     '    <div class="container">\n' +
-    '      <nav aria-label="Product categories" class="chip-row">\n' +
+    '      <nav aria-label="Product categories" class="chip-row" data-product-cats>\n' +
+    '        <a class="chip chip--all" href="#products-list" data-cat="all" aria-current="true">All products</a>\n' +
     '        ' + chips + '\n' +
     '      </nav>\n' +
     '    </div>\n' +
     '  </section>\n\n' +
+    '  <div class="product-list" id="products-list" data-product-list>\n' +
     blocks +
+    '  </div>\n' +
     '\n  <section class="section section--alt">\n' +
     '    <div class="container">\n' +
     '      <div class="section-head section-head--center">\n' +

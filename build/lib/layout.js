@@ -25,7 +25,17 @@ const ICONS = {
   spark: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg>',
   facebook: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.7h2.6l.4-3h-3V8.4c0-.9.3-1.5 1.5-1.5h1.6V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>',
   whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.6 2 2.2 6.4 2.2 11.8c0 1.8.5 3.5 1.4 5L2 22l5.3-1.4c1.4.8 3.1 1.2 4.7 1.2 5.4 0 9.8-4.4 9.8-9.8S17.4 2 12.04 2zm5.7 13.9c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-2-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.5-4.7-5.6-4.9-.2-.2-1.3-1.8-1.3-3.4s.8-2.4 1.1-2.7c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6.3.7 1 2.4 1.1 2.6.1.2.1.4 0 .6-.1.2-.2.4-.4.6-.1.1-.3.4-.4.5-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.9.9 2.2 1.1.3.1.5.2.6.3.1.2.1.8-.1 1.5z"/></svg>',
-  linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H4v11h2.94v-11zM5.47 4a1.72 1.72 0 1 0 0 3.44 1.72 1.72 0 0 0 0-3.44zM20 13.4c0-3-1.6-4.4-3.74-4.4-1.72 0-2.5.95-2.93 1.62V8.5h-2.94v11h2.94v-6.1c0-1.6.3-3.16 2.3-3.16 1.97 0 2 1.84 2 3.26v6h2.94v-6.1z"/></svg>'
+  linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H4v11h2.94v-11zM5.47 4a1.72 1.72 0 1 0 0 3.44 1.72 1.72 0 0 0 0-3.44zM20 13.4c0-3-1.6-4.4-3.74-4.4-1.72 0-2.5.95-2.93 1.62V8.5h-2.94v11h2.94v-6.1c0-1.6.3-3.16 2.3-3.16 1.97 0 2 1.84 2 3.26v6h2.94v-6.1z"/></svg>',
+  x: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2.1l7.3-8.4L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>',
+  telegram: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.4 2.9 11.6c-1 .4-1 1.9 0 2.3l4.5 1.4 1.7 5.3c.2.8 1.2 1 1.8.4l2.4-2.3 4.5 3.3c.7.5 1.6.1 1.8-.7l3-15c.2-1-.8-1.9-1.7-1.5zM7.9 14.4l9.3-6.1c.4-.3.9.1.6.5l-7.4 7.1-.3 3.1-1.2-3.9c-.1-.3 0-.7.4-.9z"/></svg>',
+  pinterest: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.7 19.3c-.1-.8-.2-2.1 0-3l1.2-5.2s-.3-.6-.3-1.5c0-1.5.9-2.6 2-2.6.9 0 1.4.7 1.4 1.6 0 1-.6 2.4-.9 3.8-.3 1.1.4 2 1.7 2 2.1 0 3.6-2.2 3.6-5.3 0-2.2-1.6-3.8-4.4-3.8-3 0-4.9 2.2-4.9 4.7 0 .9.3 1.6.8 2.1.2.3.2.4.1.7l-.2.9c-.1.3-.3.4-.6.3-1.3-.6-2.1-2.4-2.1-3.9 0-3.2 2.3-6.2 6.9-6.2 3.6 0 6.4 2.6 6.4 5.9 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2-.6-2.3-1.2l-.7 2.6c-.2.8-.8 1.9-1.2 2.6A10 10 0 0 0 12 2z"/></svg>',
+  reddit: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.1 8.6a2.1 2.1 0 0 0-3.9-.7c-1.3-.1-2.7 0-3.9.4a2.1 2.1 0 0 0-3.8 1.2c0 .5.2 1 .5 1.4-.5.6-.8 1.3-.8 2 0 2.1 2.5 3.8 5.8 3.8s5.8-1.7 5.8-3.8c0-.6-.2-1.2-.6-1.7.4-.4.6-.9.6-1.5 0-.4-.1-.8-.3-1.1zM9.5 12.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm5 2.4c-.6.4-1.4.6-2.5.6s-1.9-.2-2.5-.6c-.2-.1-.4 0-.5.2-.1.2 0 .4.2.5.7.5 1.7.7 2.8.7s2.1-.2 2.8-.7c.2-.1.3-.3.2-.5s-.3-.3-.5-.2zm.5-2.4a1 1 0 1 1 0-2 1 1 0 0 1 0 2zM12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"/></svg>',
+  tumblr: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.6 21c-2.6 0-4.5-1.3-4.5-4.4v-5.2H7.7V8.7c2.2-.7 3.3-2.6 3.6-4.7h2.4v4.5h3.3v2.7h-3.3v4.6c0 1.3.6 1.9 1.5 1.9.5 0 1-.2 1.4-.5l.9 2.4c-.8.6-1.7 1.2-2.9 1.2z"/></svg>',
+  copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>',
+  link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1.1l2.1-2.1a5 5 0 0 0-7.1-7.1L11 5"/><path d="M14 11a5 5 0 0 0-7.1-.1L4.8 13a5 5 0 0 0 7.1 7.1L13 19"/></svg>',
+  share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>',
+  up: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>'
 };
 
 function icon(name) {
@@ -208,6 +218,57 @@ function socialLinks(social, email) {
   return out.join('\n          ');
 }
 
+/* ---------- Floating share + back-to-top toolbar (all pages) ---------- */
+// Rendered with data-share-* attributes so main.js can fill in the current
+// page URL at click time (no per-page JS needed). Labels are plain English
+// are set in main.js from the current language (html lang) or the
+// window.yadaShareText object injected per language by the build.
+function floatingBar(ctx, prefix) {
+  const hrefFor = {
+    whatsapp: 'https://wa.me/', facebook: 'https://www.facebook.com/', x: 'https://twitter.com/',
+    linkedin: 'https://www.linkedin.com/', telegram: 'https://t.me/', pinterest: 'https://www.pinterest.com/',
+    reddit: 'https://www.reddit.com/', vk: 'https://vk.com/', line: 'https://line.me/',
+    email: 'mailto:'
+  };
+  const b = (key, attr, icon, label, extra) =>
+    '      <a class="share-btn share-btn--' + attr + '" data-share="' + key + '" href="' + hrefFor[key] + '"' + (extra || '') + '>' + icon + '<span>' + label + '</span></a>\n';
+  return (
+    '<div class="floating-bar" data-floating-bar>\n' +
+    '  <div class="floating-bar__share" id="share-menu" data-floating-share role="dialog" aria-modal="false" hidden>\n' +
+    '    <p class="floating-bar__title" data-share-title></p>\n' +
+    '    <div class="share-grid">\n' +
+    b('whatsapp', 'wa', ICONS.whatsapp, 'WhatsApp', ' target="_blank" rel="noopener noreferrer"') +
+    b('facebook', 'fb', ICONS.facebook, 'Facebook', ' target="_blank" rel="noopener noreferrer"') +
+    '      <a class="share-btn share-btn--tw" data-share="x" href="https://twitter.com/" target="_blank" rel="noopener noreferrer">' + ICONS.x + '<span>X</span></a>\n' +
+    b('linkedin', 'li', ICONS.linkedin, 'LinkedIn', ' target="_blank" rel="noopener noreferrer"') +
+    b('telegram', 'tg', ICONS.telegram, 'Telegram', ' target="_blank" rel="noopener noreferrer"') +
+    b('pinterest', 'pin', ICONS.pinterest, 'Pinterest', ' target="_blank" rel="noopener noreferrer"') +
+    b('reddit', 'rd', ICONS.reddit, 'Reddit', ' target="_blank" rel="noopener noreferrer"') +
+    '      <a class="share-btn share-btn--vk" data-share="vk" href="https://vk.com/" target="_blank" rel="noopener noreferrer"><span class="share-mark" aria-hidden="true">VK</span><span>VK</span></a>\n' +
+    b('email', 'mail', ICONS.mail, 'Email') +
+    '      <a class="share-btn share-btn--line" data-share="line" href="https://line.me/" target="_blank" rel="noopener noreferrer"><span class="share-mark" aria-hidden="true">LINE</span><span>LINE</span></a>\n' +
+    '      <button class="share-btn share-btn--copy" type="button" data-share="copy">' + ICONS.copy + '<span>Copy link</span></button>\n' +
+    '    </div>\n' +
+    '    <p class="share-copied" data-share-copied role="status" aria-live="polite"></p>\n' +
+    '  </div>\n' +
+    '  <div class="floating-bar__btns">\n' +
+    '    <button class="float-btn" type="button" data-share-toggle aria-expanded="false" aria-controls="share-menu" data-share-btn>' + ICONS.share + '</button>\n' +
+    '    <button class="float-btn float-btn--top" type="button" data-back-to-top data-top-btn>' + ICONS.up + '</button>\n' +
+    '  </div>\n' +
+    '</div>\n\n'
+  );
+}
+
+/** English share-toolbar strings for main.js (translated clones override this
+ *  with their own dictionary values; the keys are the same). */
+function shareTextJs() {
+  return {
+    copy: 'Copy link', copied: 'Link copied!',
+    copyFail: 'Copy failed — long-press the link to copy it.',
+    emailSubject: 'YADA Oral Care', title: 'Share this page', close: 'Close', top: 'Back to top'
+  };
+}
+
 function footer(ctx, depth) {
   const site = ctx.site;
   const contact = ctx.contact;
@@ -239,6 +300,7 @@ function footer(ctx, depth) {
 
   return (
     '</main>\n\n' +
+    floatingBar(ctx, prefix) +
     '<footer class="site-footer">\n' +
     '  <div class="container">\n' +
     '    <div class="footer-grid">\n' +
@@ -297,6 +359,7 @@ function footer(ctx, depth) {
     '    <button class="btn btn--outline btn--sm" type="button" data-cookie-choice="essential">Essential only</button>\n' +
     '  </div>\n' +
     '</div>\n\n' +
+    '<script>window.yadaShareText=' + JSON.stringify(shareTextJs()) + ';</script>\n' +
     '<script src="' + prefix + 'assets/js/main.js?v=' + cssVersion() + '" defer></script>\n' +
     '</body>\n</html>\n'
   );
@@ -466,6 +529,7 @@ module.exports = {
   head,
   header,
   footer,
+  floatingBar,
   brandBlock,
   socialLinks,
   breadcrumb,

@@ -936,6 +936,26 @@ function buildLanguages(ctx) {
           r.html = r.html.replace(/<section class="section section--alt" id="buying-guides">[\s\S]*?<\/section>/, () => localeBlock);
         }
       }
+      // Share toolbar UI strings: the markup is English, main.js needs the
+      // translated sentences for the clipboard status / email subject / title.
+      if (rel === 'products.html' || rel === 'index.html') {
+        try {
+          const dictShare = i18n.loadDict(lang.code) || {};
+          const shareTxt = {
+            copy: dictShare['Copy link'] || 'Copy link',
+            copied: dictShare['Link copied!'] || 'Link copied!',
+            copyFail: dictShare['Copy failed — long-press the link to copy it.'] || 'Copy failed — long-press the link to copy it.',
+            emailSubject: dictShare['YADA Oral Care'] || 'YADA Oral Care',
+            title: dictShare['Share this page'] || 'Share this page',
+            close: dictShare['Close'] || 'Close',
+            top: dictShare['Back to top'] || 'Back to top'
+          };
+          const txtScript = '<script>window.yadaShareText=' + JSON.stringify(shareTxt).replace(/</g, '\\u003c') + ';</script>';
+          // Replace the English inline object emitted by layout.js (all pages carry one).
+          r.html = r.html.replace(/<script>window\.yadaShareText=\{[\s\S]*?\};<\/script>/, () => txtScript);
+          if (r.html.indexOf('yadaShareText') === -1) r.html = r.html.replace('</body>', () => txtScript + '\n</body>');
+        } catch (e) { /* optional */ }
+      }
       const outFile = path.join(DIST, lang.code, rel);
       fs.mkdirSync(path.dirname(outFile), { recursive: true });
       fs.writeFileSync(outFile, r.html);
